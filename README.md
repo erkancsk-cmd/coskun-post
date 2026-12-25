@@ -1,2 +1,3 @@
-# coskun-post
-coskun-post
+# Coşkun Post verisi
+
+Uygulama bu dosyaları okur.
