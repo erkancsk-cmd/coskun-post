@@ -1,7 +1,7 @@
 {
- "kod": 3,
- "ad": "1.2",
- "not": "Deneme güncellemesi. İçerik aynı, yalnızca güncelleme sınanıyor.",
- "dosya": "surum/coskun-post-3.apk",
- "sha256": "e6a5e46ed079aeb5c2b032cde927e9b0de84d0b8eb0ebe15e92fd55570ebb9e6"
+ "kod": 4,
+ "ad": "1.3",
+ "not": "İstanbul hava durumu ve trafiği, Twitter gündemi, Karanlık Seçki eklendi.",
+ "dosya": "surum/coskun-post-4.apk",
+ "sha256": "a2c8de32f815a7734f04976cca2abfbf95709269bdb088bb47d8619c1ded97e2"
 }
