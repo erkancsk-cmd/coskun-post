@@ -1,7 +1,7 @@
 {
- "kod": 2,
- "ad": "1.1",
- "not": "",
- "dosya": "",
- "sha256": ""
+ "kod": 3,
+ "ad": "1.2",
+ "not": "Deneme güncellemesi. İçerik aynı, yalnızca güncelleme sınanıyor.",
+ "dosya": "surum/coskun-post-3.apk",
+ "sha256": "e6a5e46ed079aeb5c2b032cde927e9b0de84d0b8eb0ebe15e92fd55570ebb9e6"
 }
