@@ -1,0 +1,712 @@
+{
+ "updated": "2026-12-21",
+ "week": {
+  "label": "14–20 Aralık 2026",
+  "note": "JustWatch bazı günlerde yalnızca ilk 10 eklemeyi gösteriyor (özellikle 15–17 Aralık, TV+'ta 14–15 Aralık); bu yüzden liste eksik olabilir.",
+  "items": [
+   {
+    "t": "Servant",
+    "s": 4,
+    "o": "Servant",
+    "p": "tv",
+    "k": "Dizi",
+    "g": "korku",
+    "top": 1,
+    "n": "M. Night Shyamalan imzalı psikolojik korku. Bebeğini kaybeden bir çiftin evine gelen genç bakıcı etrafında dönen, kapalı ve tekinsiz bir hikâye. Dört sezonun tamamı 16 Aralık'ta eklendi."
+   },
+   {
+    "t": "Gizemli Nehir",
+    "o": "Mystic River",
+    "p": "nf",
+    "k": "Film",
+    "g": "suc",
+    "top": 1,
+    "n": "Clint Eastwood'un yönettiği, çocukluk travmasını bir cinayet soruşturmasına bağlayan ağır bir suç draması. 16 Aralık'ta eklendi."
+   },
+   {
+    "t": "Shining Girls",
+    "s": 1,
+    "o": "Shining Girls",
+    "p": "tv",
+    "k": "Dizi",
+    "g": "gizem",
+    "top": 1,
+    "n": "Zamanda yolculuk eden bir seri katilin peşine düşen bir kadın. Polisiye ile mistik gerilimin karışımı. 18 Aralık'ta eklendi."
+   },
+   {
+    "t": "Şiddetin Tarihçesi",
+    "o": "A History of Violence",
+    "p": "nf",
+    "k": "Film",
+    "g": "suc",
+    "n": "David Cronenberg'den, sakin bir kasaba adamının geçmişinin peşine düşen bir suç gerilimi. 15 Aralık'ta eklendi."
+   },
+   {
+    "t": "Lisey's Story",
+    "s": 1,
+    "o": "Lisey's Story",
+    "p": "tv",
+    "k": "Dizi",
+    "g": "korku",
+    "n": "Stephen King'in kendi romanından uyarladığı, yazar kocasının ölümünden sonra karanlık bir geçmişle yüzleşen bir kadının hikâyesi. 17 Aralık'ta eklendi."
+   },
+   {
+    "t": "Strike",
+    "o": "Strike",
+    "p": "tv",
+    "k": "Dizi",
+    "g": "suc",
+    "n": "Londralı özel dedektif Cormoran Strike ve ortağı Robin'in cinayet davaları. 5. sezon 15 Aralık'ta eklendi.",
+    "s": 5
+   },
+   {
+    "t": "Gözcüler",
+    "o": "The Watchers",
+    "p": "tv",
+    "k": "Film",
+    "g": "korku",
+    "n": "İrlanda'nın ıssız bir ormanında mahsur kalan ve her gece görünmeyen bir şey tarafından izlenen insanlar. 17 Aralık'ta eklendi."
+   },
+   {
+    "t": "Manhunt",
+    "s": 1,
+    "o": "Manhunt",
+    "p": "tv",
+    "k": "Dizi",
+    "g": "savas",
+    "n": "Lincoln suikastının ardından katilin peşine düşülen 12 günlük av; tarih ile gerilimin buluştuğu bir mini dizi. 18 Aralık'ta eklendi."
+   },
+   {
+    "t": "Çıkış 8",
+    "o": "Exit 8",
+    "p": "tv",
+    "k": "Film",
+    "g": "korku",
+    "n": "Bitmeyen bir metro koridoruna sıkışan bir adamın, ayrıntılardaki tuhaflıkları yakalayarak çıkış aradığı Japon gerilim-korku filmi. 15 Aralık'ta eklendi."
+   },
+   {
+    "t": "Nürnberg",
+    "o": "Nuremberg",
+    "p": "tv",
+    "k": "Film",
+    "g": "savas",
+    "n": "İkinci Dünya Savaşı sonrası Nürnberg mahkemeleri döneminde geçen dram. 15 Aralık'ta eklendi."
+   },
+   {
+    "t": "Nil'de Ölüm",
+    "o": "Death on the Nile",
+    "p": "nf",
+    "k": "Film",
+    "g": "suc",
+    "n": "Agatha Christie uyarlaması, Hercule Poirot'nun Nil gezisindeki cinayet soruşturması. 16 Aralık'ta eklendi."
+   },
+   {
+    "t": "Amerikan Gangsteri",
+    "o": "American Gangster",
+    "p": "pv",
+    "k": "Film",
+    "g": "suc",
+    "n": "Ridley Scott'tan; 1970'lerin New York'unda uyuşturucu imparatorluğu kuran Frank Lucas ile onun peşine düşen dürüst bir polis. 16 Aralık'ta eklendi."
+   },
+   {
+    "t": "Ölümcül İlişki: Pamela Smart'ın Hikâyesi",
+    "o": "A Deadly Affair: The Pamela Smart Story",
+    "p": "nf",
+    "k": "Belgesel",
+    "g": "belgesel",
+    "film": 1,
+    "n": "Kocasının cinayetini genç sevgilisine işletmekle suçlanıp hapis cezası alan Pamela Smart davasını anlatan suç belgeseli. 16 Aralık'ta eklendi."
+   },
+   {
+    "t": "Karantina 2: Terminal",
+    "o": "Quarantine 2: Terminal",
+    "p": "nf",
+    "k": "Film",
+    "g": "korku",
+    "n": "Bir uçakta başlayıp karantinaya alınan bir havalimanı terminaline yayılan salgın korkusu. 17 Aralık'ta eklendi."
+   },
+   {
+    "t": "Prime Target",
+    "o": "Prime Target",
+    "p": "tv",
+    "k": "Dizi",
+    "g": "gizem",
+    "n": "Asal sayılarda bir örüntü bulmaya yaklaşan genç bir matematikçinin, bu keşfi durdurmak isteyen güçlerin hedefi olduğu komplo gerilimi. 16 Aralık'ta eklendi."
+   },
+   {
+    "t": "Chief of War",
+    "o": "Chief of War",
+    "p": "tv",
+    "k": "Dizi",
+    "g": "savas",
+    "n": "Jason Momoa'nın başrolde olduğu, 18. yüzyıl sonunda Hawaii adalarının birleşme savaşlarını anlatan tarihî savaş dizisi. 14 Aralık'ta eklendi."
+   },
+   {
+    "t": "Sharper",
+    "o": "Sharper",
+    "p": "tv",
+    "k": "Film",
+    "g": "suc",
+    "n": "New York'ta birbirine bağlanan dolandırıcılık hikâyeleri; kimin kimi kandırdığının sürekli değiştiği bir suç gerilimi. 18 Aralık'ta eklendi."
+   },
+   {
+    "t": "Söz",
+    "o": "",
+    "p": "pv",
+    "k": "Dizi",
+    "g": "savas",
+    "n": "Türk özel kuvvetlerinden bir timin operasyonlarını anlatan askerî dizi. 20 Aralık'ta eklendi."
+   }
+  ]
+ },
+ "archive": [],
+ "library": [
+  {
+   "t": "Shining Girls",
+   "s": 1,
+   "o": "Shining Girls",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Zamanda yolculuk eden bir seri katilin peşine düşen bir kadın. Polisiye ile mistik gerilimin karışımı."
+  },
+  {
+   "t": "Gizemli Nehir",
+   "o": "Mystic River",
+   "p": "nf",
+   "k": "Film",
+   "g": "suc",
+   "n": "Clint Eastwood'un yönettiği, çocukluk travmasını bir cinayet soruşturmasına bağlayan ağır bir suç draması."
+  },
+  {
+   "t": "Servant",
+   "s": 4,
+   "o": "Servant",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "korku",
+   "n": "M. Night Shyamalan imzalı psikolojik korku. Bebeğini kaybeden bir çiftin evine gelen genç bakıcı etrafında dönen, kapalı ve tekinsiz bir hikâye."
+  },
+  {
+   "t": "Mindhunter",
+   "o": "Mindhunter",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "1970'lerin sonunda seri katillerle görüşerek suç profilleme yöntemini kuran FBI ajanları. True Detective'in ağır tonunu sevene.",
+   "s": 2
+  },
+  {
+   "t": "Gece Yarısı Ayini",
+   "o": "Midnight Mass",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "korku",
+   "n": "Usher Hanesinin Çöküşü'nün yaratıcısı Mike Flanagan'dan; küçük bir ada kasabasına gelen gizemli bir rahip ve inançla korkunun iç içe geçtiği bir hikâye.",
+   "s": 1
+  },
+  {
+   "t": "1899",
+   "o": "1899",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Dark'ın yaratıcılarından; Avrupa'dan Amerika'ya giden bir göçmen gemisinde açıklanamayan olaylar.",
+   "s": 1
+  },
+  {
+   "t": "Bodies",
+   "o": "Bodies",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Londra'da dört farklı dönemde, dört dedektifin aynı cesetle karşılaştığı zaman bükümlü polisiye. Dark izleyicisine yakın.",
+   "s": 1
+  },
+  {
+   "t": "Kingdom",
+   "o": "Kingdom",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "korku",
+   "n": "Joseon dönemi Kore'sinde taht entrikası ile yayılan bir salgının birleştiği tarihî korku.",
+   "s": 2
+  },
+  {
+   "t": "Signal",
+   "o": "Signal",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Farklı zamanlardaki iki polisin bir telsizle haberleşip çözülmemiş davaları kovaladığı Kore polisiyesi. Prime'da da var.",
+   "s": 1
+  },
+  {
+   "t": "Kara Ayna",
+   "o": "Black Mirror",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Teknolojinin karanlık yüzünü anlatan, her bölümü ayrı bir hikâye olan antoloji.",
+   "s": 7
+  },
+  {
+   "t": "The OA",
+   "o": "The OA",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Yıllar sonra ortaya çıkan ve yaşadıklarını anlatmaya başlayan genç bir kadın etrafında mistik bir gizem.",
+   "s": 2
+  },
+  {
+   "t": "3 Cisim Problemi",
+   "o": "3 Body Problem",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Bilim insanlarının açıklanamayan ölümleriyle başlayıp dünya dışı bir temasa uzanan bilimkurgu gizemi.",
+   "s": 1
+  },
+  {
+   "t": "Mr. Mercedes",
+   "o": "Mr. Mercedes",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Stephen King uyarlaması; emekli bir dedektif ile ona meydan okuyan bir katil arasındaki kedi-fare oyunu.",
+   "s": 3
+  },
+  {
+   "t": "Prestij",
+   "o": "The Prestige",
+   "p": "nf",
+   "k": "Film",
+   "g": "gizem",
+   "n": "Christopher Nolan'dan, iki rakip sihirbazın takıntıya dönüşen rekabeti. TV+'ta da var."
+  },
+  {
+   "t": "Batı Cephesinde Yeni Bir Şey Yok",
+   "o": "All Quiet on the Western Front",
+   "p": "nf",
+   "k": "Film",
+   "g": "savas",
+   "n": "Birinci Dünya Savaşı'nda cepheye giden genç bir Alman askerinin gözünden savaşın çıplak yüzü."
+  },
+  {
+   "t": "Dunkirk",
+   "o": "Dunkirk",
+   "p": "nf",
+   "k": "Film",
+   "g": "savas",
+   "n": "Nolan'ın, İkinci Dünya Savaşı'ndaki Dunkirk tahliyesini kara, deniz ve hava üzerinden anlattığı filmi. TV+'ta da var."
+  },
+  {
+   "t": "II. Dünya Savaşı: Düşman Hatlarının Arkasında",
+   "o": "",
+   "p": "nf",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "İkinci Dünya Savaşı üzerine belgesel dizi; Ön Cepheden'i sevdiysen sıradaki aday.",
+   "s": 1
+  },
+  {
+   "t": "Bir Katilin İfadeleri: Ted Bundy",
+   "o": "Conversations with a Killer: The Ted Bundy Tapes",
+   "p": "nf",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "Ted Bundy'nin kendi ses kayıtları üzerinden kurulan suç belgeseli.",
+   "s": 1
+  },
+  {
+   "t": "Night Stalker: Bir Seri Katili Yakalamak",
+   "o": "Night Stalker",
+   "p": "nf",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "1985'te Los Angeles'ı korkutan seri katilin peşindeki dedektiflerin anlatımıyla.",
+   "s": 1
+  },
+  {
+   "t": "Bir Katil Yaratmak",
+   "o": "Making a Murderer",
+   "p": "nf",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "Steven Avery davası üzerinden adalet sistemini sorgulayan suç belgeseli.",
+   "s": 2
+  },
+  {
+   "t": "MH370: Kaybolan Uçak",
+   "o": "MH370: The Plane That Disappeared",
+   "p": "nf",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "İz bırakmadan kaybolan Malaysia Airlines uçağı ve etrafındaki teoriler.",
+   "s": 1
+  },
+  {
+   "t": "Unabomber: In His Own Words",
+   "o": "Unabomber - In His Own Words",
+   "p": "nf",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "Ted Kaczynski'nin kendi anlatımıyla Unabomber dosyası.",
+   "s": 1
+  },
+  {
+   "t": "Fringe",
+   "o": "Fringe",
+   "p": "pv",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "FBI'ın açıklanamayan, sınır bilimi vakalarına bakan özel birimi. X-Files'ı sevene en yakın seçenek.",
+   "s": 5
+  },
+  {
+   "t": "Şeytanın Saati",
+   "o": "The Devil's Hour",
+   "p": "pv",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Her gece tam 03.33'te uyanan bir kadın ve bir dizi cinayet arasındaki tekinsiz bağ.",
+   "s": 3
+  },
+  {
+   "t": "Fargo",
+   "o": "Fargo",
+   "p": "pv",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Her sezonu ayrı bir suç hikâyesi olan, kara mizahlı antoloji. Prime'da 4 sezon listeleniyor.",
+   "s": 4
+  },
+  {
+   "t": "The Strain",
+   "o": "The Strain",
+   "p": "pv",
+   "k": "Dizi",
+   "g": "korku",
+   "n": "Guillermo del Toro'dan, New York'ta vampirlik salgınına dönüşen bir virüs. Disney+'ta da var.",
+   "s": 4
+  },
+  {
+   "t": "Bosch",
+   "o": "Bosch",
+   "p": "pv",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Los Angeles'lı inatçı cinayet dedektifi Harry Bosch'un davaları; klasik, ağır polisiye.",
+   "s": 7
+  },
+  {
+   "t": "Sınırın Ötesi",
+   "o": "Outer Range",
+   "p": "pv",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Arazisinde dibi görünmeyen gizemli bir boşluk bulan bir çiftçi; western ile mistiğin karışımı.",
+   "s": 2
+  },
+  {
+   "t": "Yüksek Şatodaki Adam",
+   "o": "The Man in the High Castle",
+   "p": "pv",
+   "k": "Dizi",
+   "g": "savas",
+   "n": "Mihver devletlerinin İkinci Dünya Savaşı'nı kazandığı alternatif bir Amerika.",
+   "s": 4
+  },
+  {
+   "t": "Kardeşler Takımı",
+   "o": "Band of Brothers",
+   "p": "pv",
+   "k": "Dizi",
+   "g": "savas",
+   "n": "İkinci Dünya Savaşı'nda Easy Bölüğü'nün Normandiya'dan Almanya'ya yolculuğu. TV+'ta da var.",
+   "s": 1
+  },
+  {
+   "t": "Pasifik",
+   "o": "The Pacific",
+   "p": "pv",
+   "k": "Dizi",
+   "g": "savas",
+   "n": "Kardeşler Takımı'nın yapımcılarından; Pasifik cephesinde savaşan deniz piyadeleri. TV+'ta da var.",
+   "s": 1
+  },
+  {
+   "t": "İlgi Alanı",
+   "o": "The Zone of Interest",
+   "p": "pv",
+   "k": "Film",
+   "g": "savas",
+   "n": "Auschwitz komutanının, kampın duvarının hemen yanındaki aile hayatı. Dehşeti göstermeden hissettiren bir film. TV+'ta da var."
+  },
+  {
+   "t": "Ted Bundy: Bir Katile Tutulmak",
+   "o": "Ted Bundy: Falling for a Killer",
+   "p": "pv",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "Bundy hikâyesini, hayatındaki kadınların gözünden anlatan belgesel dizi.",
+   "s": 1
+  },
+  {
+   "t": "Killing Grounds: The Gilgo Beach Murders",
+   "o": "",
+   "p": "pv",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "Long Island'daki Gilgo Beach cinayetleri üzerine suç belgeseli.",
+   "s": 1
+  },
+  {
+   "t": "11 Eylül: Facianın Tanıkları",
+   "o": "",
+   "p": "dp",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "11 Eylül üzerine belgesel dizi; Dönüm Noktası'nı sevdiysen.",
+   "s": 1
+  },
+  {
+   "t": "Lost",
+   "o": "Lost",
+   "p": "dp",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Uçak kazası sonrası gizemli bir adada mahsur kalanlar. Mistik gizem dizilerinin klasiği.",
+   "s": 6
+  },
+  {
+   "t": "Amerikan Korku Hikâyeleri",
+   "o": "American Horror Story",
+   "p": "dp",
+   "k": "Dizi",
+   "g": "korku",
+   "n": "Her sezonu ayrı bir korku hikâyesi anlatan antoloji.",
+   "s": 13
+  },
+  {
+   "t": "Alien: Earth",
+   "o": "Alien: Earth",
+   "p": "dp",
+   "k": "Dizi",
+   "g": "korku",
+   "n": "Alien evreninin Dünya'da geçen dizisi; bilimkurgu korkusu.",
+   "s": 1
+  },
+  {
+   "t": "The Killing",
+   "o": "The Killing",
+   "p": "dp",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Seattle'da tek bir cinayetin sezon boyunca adım adım çözüldüğü yağmurlu, ağır polisiye.",
+   "s": 4
+  },
+  {
+   "t": "Kriminal",
+   "o": "Criminal Minds",
+   "p": "dp",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "FBI'ın davranış analiz biriminin seri katil profilleri; Mindhunter'ın daha klasik, bölüm bölüm hâli.",
+   "s": 19
+  },
+  {
+   "t": "Altıncı His",
+   "o": "The Sixth Sense",
+   "p": "dp",
+   "k": "Film",
+   "g": "korku",
+   "n": "M. Night Shyamalan'ın ölüleri gördüğünü söyleyen bir çocuk ve psikoloğu üzerine klasik gerilimi."
+  },
+  {
+   "t": "Stanford Hapishane Deneyi: Gerçeği Açığa Çıkarmak",
+   "o": "",
+   "p": "dp",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "Ünlü psikoloji deneyinin perde arkası.",
+   "s": 1
+  },
+  {
+   "t": "The Outsider",
+   "o": "The Outsider",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "korku",
+   "n": "Stephen King uyarlaması; bir çocuk cinayetini soruşturan dedektifin doğaüstü bir şeyle karşılaştığı polisiye. True Detective sevene çok yakın.",
+   "s": 1
+  },
+  {
+   "t": "Şahsiyet",
+   "o": "",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Alzheimer teşhisi konan emekli bir adliye memurunun, unutmadan önce adaletini kendi eliyle sağlamaya karar vermesi. TV+'ta 2 sezon olarak listeleniyor.",
+   "s": 2
+  },
+  {
+   "t": "Sharp Objects",
+   "o": "Sharp Objects",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Memleketindeki cinayetleri haber yapmak için dönen bir gazetecinin kendi geçmişiyle yüzleşmesi.",
+   "s": 1
+  },
+  {
+   "t": "Mare of Easttown",
+   "o": "Mare of Easttown",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Küçük bir kasabada bir cinayeti soruşturan, kişisel yükleri ağır bir dedektif.",
+   "s": 1
+  },
+  {
+   "t": "The Leftovers",
+   "o": "The Leftovers",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Dünya nüfusunun yüzde ikisinin aniden yok olmasının ardından geride kalanlar. Mistik ve ağır.",
+   "s": 3
+  },
+  {
+   "t": "Karnaval",
+   "o": "Carnivàle",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "Büyük Buhran döneminde gezici bir karnaval ve iyi ile kötü arasındaki mistik savaş.",
+   "s": 2
+  },
+  {
+   "t": "Severance",
+   "o": "Severance",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "gizem",
+   "n": "İş ve özel hayat anılarını ameliyatla ayıran çalışanlar ve şirketin karanlık sırrı.",
+   "s": 2
+  },
+  {
+   "t": "Luther",
+   "o": "Luther",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Idris Elba'nın canlandırdığı, sınırda yaşayan Londralı dedektifin karanlık davaları.",
+   "s": 5
+  },
+  {
+   "t": "O: Derry'e Hoş Geldiniz",
+   "o": "It: Welcome to Derry",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "korku",
+   "n": "Stephen King'in O romanının dünyasında, Derry kasabasının geçmişine dönen dizi.",
+   "s": 1
+  },
+  {
+   "t": "Babylon Berlin",
+   "o": "Babylon Berlin",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "1929 Berlin'inde bir polis komiserinin, dönemin çalkantısı içinde yürüttüğü soruşturmalar.",
+   "s": 5
+  },
+  {
+   "t": "The Night Of",
+   "o": "The Night Of",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Bir gecede cinayet zanlısına dönüşen genç bir adam ve dava süreci. Prime'da da var.",
+   "s": 1
+  },
+  {
+   "t": "The Wire",
+   "o": "The Wire",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Baltimore'da uyuşturucu ticaretini polis ve suç dünyasının iki yanından anlatan dizi.",
+   "s": 5
+  },
+  {
+   "t": "Çernobil",
+   "o": "Chernobyl",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "savas",
+   "n": "1986 Çernobil felaketini anlatan mini dizi; belgesel gerçekliğinde bir gerilim.",
+   "s": 1
+  },
+  {
+   "t": "Generation Kill",
+   "o": "Generation Kill",
+   "p": "tv",
+   "k": "Dizi",
+   "g": "savas",
+   "n": "2003 Irak işgalinde bir deniz piyadesi birliğinin günleri.",
+   "s": 1
+  },
+  {
+   "t": "1917",
+   "o": "1917",
+   "p": "tv",
+   "k": "Film",
+   "g": "savas",
+   "n": "Sam Mendes'ten, Birinci Dünya Savaşı'nda hayati bir mesajı cepheden geçirmeye çalışan iki asker."
+  },
+  {
+   "t": "What Happened on September 11",
+   "o": "What Happened on September 11",
+   "p": "tv",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "11 Eylül üzerine belgesel film.",
+   "film": 1
+  },
+  {
+   "t": "Fireball: Visitors From Darker Worlds",
+   "o": "Fireball: Visitors From Darker Worlds",
+   "p": "tv",
+   "k": "Belgesel",
+   "g": "belgesel",
+   "n": "Werner Herzog'dan, Dünya'ya düşen göktaşları ve insanların onlara yüklediği anlamlar üzerine belgesel.",
+   "film": 1
+  }
+ ],
+ "w": {
+  "1899": 1,
+  "3-body-problem": 1,
+  "american-horror-story": 13,
+  "band-of-brothers": 1,
+  "black-mirror": 7,
+  "bodies": 1,
+  "chernobyl": 1,
+  "dunkirk": 0,
+  "fargo": 4,
+  "fringe": 5,
+  "lost": 6,
+  "mh370-the-plane-that-disappeared": 1,
+  "midnight-mass": 1,
+  "mindhunter": 2,
+  "night-stalker": 1,
+  "sahsiyet": 2,
+  "the-man-in-the-high-castle": 4,
+  "the-oa": 2,
+  "the-prestige": 0,
+  "the-sixth-sense": 0,
+  "unabomber-in-his-own-words": 1
+ }
+}
