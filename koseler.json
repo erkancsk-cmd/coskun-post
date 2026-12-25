@@ -4,8 +4,46 @@
    {
     "k": "Hükümete yakın",
     "n": "Hükümete yakın muhafazakârlar",
-    "o": "Likoğlu soruyor: Para yurt dışına nasıl çıktı?",
+    "o": "Selvi: İmamoğlu'nun diploma haberi bilerek sızdırıldı.",
     "t": [
+     {
+      "i": "diploma",
+      "h": "İmamoğlu'nun ikinci diplomasını kim sızdırdı?",
+      "p": "İmamoğlu'nun Brüksel'deki bir üniversiteden aldığı ikinci diploma tartışılıyor.\n**Selvi**, haberin bilerek sızdırıldığını savunuyor. Ona göre bu sızıntı İmamoğlu'nu adaylık yarışından uzaklaştırıp Özgür Özel'in önünü açtı. Sızdıranın adını kesin olarak veremeyeceğini söylüyor, kulis bilgilerinin çoğunda da kaynak belirtmiyor. İmamoğlu için “küresel güçlerin adamı” diyor; bu, yazarın kendi nitelemesi.\n**Erdoğan**'ın sözünü de aktarıyor: Cumhurbaşkanı, diplomaların sahtekârlıkla alındığını öne sürüyor.",
+      "y": [
+       [
+        "İmamoğlu'nun diplomasını kim sızdırdı krizi",
+        "Abdulkadir Selvi",
+        "Hürriyet",
+        "24 Aralık",
+        "",
+        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/imamoglunun-diplomasini-kim-sizdirdi-krizi-43424839"
+       ]
+      ]
+     },
+     {
+      "i": 1,
+      "h": "Fon vurgunu: Para nereye gitti, denetim nerede aksadı?",
+      "p": "Hükümete yakın iki yazar da yanıt vermeden soru soruyor.\n**Böhürler**, bütçe görüşmelerinde fon konusunun öne çıktığını yazıyor. Denetimin hangi aşamada aksadığını ve bunun vatandaşa maliyetini soruyor.\n**Likoğlu**, iddianamelerin yaklaştığını belirtip paranın İngiltere'ye nasıl gittiğini ve buna kimin kefil olduğunu soruyor. Kanıt sunmuyor.",
+      "y": [
+       [
+        "“Bütçe” ve magazin",
+        "Ayşe Böhürler",
+        "Yeni Şafak",
+        "24 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/ayse-bohurler/butce-ve-magazin-4885583"
+       ],
+       [
+        "Fon vurgunu 2018'in intikamı mı?",
+        "Hüseyin Likoğlu",
+        "Yeni Şafak",
+        "23 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/huseyin-likoglu/fon-vurgunu-2018in-intikami-mi-4885248"
+       ]
+      ]
+     },
      {
       "i": 0,
       "h": "Muhalefet kendi içinde bölünüyor",
@@ -36,33 +74,18 @@
         "https://www.yenisafak.com/yazarlar/mehmet-seker/fena-cuvalladilar-4884736"
        ]
       ]
-     },
-     {
-      "i": 1,
-      "h": "Fon vurgununun dış bağlantısı",
-      "p": "Likoğlu, iddianamelerin yaklaştığını belirtip paranın İngiltere'ye nasıl gittiğini ve buna kimin kefil olduğunu soruyor. Kanıt sunmuyor, soru soruyor.",
-      "y": [
-       [
-        "Fon vurgunu 2018'in intikamı mı?",
-        "Hüseyin Likoğlu",
-        "Yeni Şafak",
-        "23 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/huseyin-likoglu/fon-vurgunu-2018in-intikami-mi-4885248"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "İktidara mesafeli",
     "n": "İktidara mesafeli muhafazakârlar",
-    "o": "Kiras soruyor: Fon vurgununun konuşulması neden engelleniyor?",
+    "o": "Beki: Vurguncu korunursa kolay para da cazip olur.",
     "t": [
      {
       "i": 2,
-      "h": "Fon vurgununda şeffaflık yok",
-      "p": "**Kiras**, kapatılan hesapları ve erişime engellenen yazıları örnek gösterip hükümetin sorunu çözmek yerine tartışmayı bastırdığını savunuyor.\n**Beki**, soruşturmanın söz verildiği kadar derine inmediğini, 2027 bütçesinin de fedakârlığı çalışan ve emekliden istediğini yazıyor.\n**Oğur**, fon olayındaki bir şirket grubunun ortaklık yapısını incelediği yazısının mahkeme kararıyla engellendiğini anlatıyor. Ona göre bu yasaklar gazetecileri kendi kendini sansürlemeye itiyor.",
+      "h": "Fon vurgununu örtmek toplumu da bozuyor",
+      "p": "**Kiras**, kapatılan hesapları ve erişime engellenen yazıları örnek gösterip hükümetin sorunu çözmek yerine tartışmayı bastırdığını savunuyor.\n**Beki**, vurguncuların korunmasıyla yasa dışı bahsin yayılması arasında bağ kuruyor. Ona göre dürüst çalışanın eline geçen azaldıkça ve vurguncu cezasız kaldıkça kumar cazipleşiyor. Devletin bahse karşı kampanyasını gerekli buluyor ama yeterli saymıyor.",
       "y": [
        [
         "Kriz böyle mi yönetilir?",
@@ -73,35 +96,27 @@
         "https://karar.com/yazarlar/ibrahim-kiras/kriz-boyle-mi-yonetilir-1610316"
        ],
        [
-        "Vurguncunun üstüne S-400'le mi gidilecekti?",
+        "Vurguncuları korumanın sanal bahisle mücadeleye etkisi",
         "Akif Beki",
         "Karar",
-        "18 Aralık",
+        "24 Aralık",
         "",
-        "https://www.karar.com/yazarlar/akif-beki/vurguncunun-ustune-s-400le-mi-gidilecekti-1610251"
-       ],
-       [
-        "Bir hiç uğruna Ya Rab!",
-        "Yıldıray Oğur",
-        "Karar",
-        "13 Aralık",
-        "",
-        "https://www.karar.com/yazarlar/yildiray-ogur/bir-hic-ugruna-ya-rab-1610184"
+        "https://www.karar.com/yazarlar/akif-beki/vurgunculari-korumanin-sanal-bahisle-mucadeleye-etkisi-1610320"
        ]
       ]
      },
      {
-      "i": 3,
-      "h": "Kılıçdaroğlu, DEM'le ittifak mı arıyor?",
-      "p": "Kılıçdaroğlu, CHP kurultayını geçersiz sayan mahkeme kararıyla partinin başına dönmüştü. Bu karara “mutlak butlan” deniyor, Beki de bu yönetime “butlancılar” diyor.\n**Beki**, Kılıçdaroğlu'nun yalnızlığını kırmak için DEM Parti'yle ittifak aradığını düşünüyor. Ona göre bu, barış sürecinden çok iktidara yarar, çünkü DEM'i YENİ Parti'den koparır.",
+      "i": "secim",
+      "h": "Seçim 2027'de değil, Nisan 2028'de olur",
+      "p": "**Sert**, erken seçim beklemiyor. Ona göre Erdoğan elindeki yönetme yetkisini riske atmak istemez, geçmişteki erken seçimler de hep bir zorunluluktan doğdu. Yine de emekliler arasında ciddi destek kaybı olduğunu, Erdoğan'ın onların durumunu düzeltmek için 2027'nin sonunu beklemeyebileceğini yazıyor. Seçim 2028'de yapılsa bile 2027'deki her kararın sandık hesabıyla değerlendirileceğini düşünüyor.",
       "y": [
        [
-        "Butlancılar DEM'le ittifaka mı oynuyor?",
-        "Akif Beki",
+        "Asgari ücret ve seçim takvimi",
+        "Osman Sert",
         "Karar",
-        "22 Aralık",
+        "24 Aralık",
         "",
-        "https://karar.com/yazarlar/akif-beki/butlancilar-demle-ittifaka-mi-oynuyor-1610296"
+        "https://www.karar.com/yazarlar/osman-sert1/asgari-ucret-ve-secim-takvimi-1610319"
        ]
       ]
      },
@@ -126,13 +141,36 @@
    {
     "k": "Laik muhalefet",
     "n": "Laik muhalefet",
-    "o": "Balbay soruyor: Fon vurgununun siyasi sorumlusu kim?",
+    "o": "Zeyrek: Kılıçdaroğlu, Erdoğan'ın övgüsüne neden itiraz etmiyor?",
     "t": [
+     {
+      "i": "meclis",
+      "h": "Erdoğan'ın “organik muhalefet” dediği Kılıçdaroğlu mu?",
+      "p": "**Erdoğan**, 23 Aralık'ta AK Parti grubunda 2026'nın “proje muhalefet” yerine “organik bir muhalefet” oluşmasında dönüm noktası olduğunu söyledi.\n**Zeyrek**, bu sözle Kılıçdaroğlu'nun kastedildiğini düşünüyor. Ona göre CHP'deki değişim kendiliğinden olmadı, kurultayı geçersiz sayan tartışmalı yargı kararıyla (“mutlak butlan”) yaratıldı. Erdoğan'ın geçmişte Kılıçdaroğlu için kullandığı ağır sözleri yıl yıl sıralıyor ve bu nitelemeye önce Kılıçdaroğlu'nun itiraz etmesi gerektiğini yazıyor.",
+      "y": [
+       [
+        "Organik muhalefet!",
+        "Deniz Zeyrek",
+        "Nefes",
+        "25 Aralık",
+        "",
+        "https://www.nefes.com.tr/yazarlar/deniz-zeyrek/organik-muhalefet-173413"
+       ]
+      ]
+     },
      {
       "i": 4,
       "h": "Yolsuzluğun siyasi sorumluluğu",
-      "p": "**Balbay**, fon vurgununun iktidarı yıprattığını ve AKP'nin Erdoğan'ın sorumluluğu olmadığına halkı inandırmaya çalıştığını yazıyor.\n**Terkoğlu**, Çanakkale'deki tarihi alan ihalelerine ilişkin iddiaları işliyor. Dosyanın birkaç çalışana yıkılıp sulandırılabileceği uyarısını yapıyor.\n**Kalkandelen**, fon vurgununa karışanların tam listesinin açıklanmamasını eleştiriyor. Ona göre bugüne kadar çıkan birkaç isim, arkadaki geniş ağı korumak için feda edildi.",
+      "p": "**Muratoğlu**, paranın izinin açıklanmadığını yazıyor. Adalet Bakanı Akın Gürlek'in verdiği rakamları karşılaştırıyor: Üç fon grubunda 187,7 milyar lira kazanç saptandı, iade hesaplarına 47,3 milyar lira aktarıldı. Kalan yaklaşık 140 milyar liranın nerede olduğunu ve kazananların listesinin neden yayımlanmadığını soruyor.\n**Balbay**, fon vurgununun iktidarı yıprattığını ve AKP'nin Erdoğan'ın sorumluluğu olmadığına halkı inandırmaya çalıştığını yazıyor.\n**Terkoğlu**, Çanakkale'deki tarihi alan ihalelerine ilişkin iddiaları işliyor. Dosyanın birkaç çalışana yıkılıp sulandırılabileceği uyarısını yapıyor.",
       "y": [
+       [
+        "Yüze kadar saydık, vurguncuları açıklayın artık!",
+        "Murat Muratoğlu",
+        "Nefes",
+        "25 Aralık",
+        "",
+        "https://www.nefes.com.tr/yazarlar/murat-muratoglu/yuze-kadar-saydik-vurgunculari-aciklayin-artik-173415"
+       ],
        [
         "En büyük umut: Umut arayan millet!",
         "Mustafa Balbay",
@@ -148,14 +186,6 @@
         "21 Aralık",
         "",
         "https://cumhuriyet.com.tr/yazarlar/baris-terkoglu/dur-soyguncu-bilmeden-caldigin-bu-toprak-2566665"
-       ],
-       [
-        "Feda edilenler ve gizlenenler!",
-        "Zülal Kalkandelen",
-        "Cumhuriyet",
-        "4 Aralık",
-        "",
-        "https://www.cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/feda-edilenler-ve-gizlenenler-2561796"
        ]
       ]
      },
@@ -187,8 +217,38 @@
    {
     "k": "Milliyetçiler",
     "n": "Milliyetçiler",
-    "o": "Süreç, milliyetçi kesimi ikiye bölüyor.",
+    "o": "Bulut: Ankara, Trump'ın İsrail sözüne neden sessiz?",
     "t": [
+     {
+      "i": "dunya",
+      "h": "Erdoğan, Trump'ın İsrail sözüne yanıt versin",
+      "p": "Trump, Florida'da İsrail Başbakanı Eisenkot'la görüşürken Erdoğan'ın kendi yanında, dolayısıyla İsrail'in de yanında olduğunu söyledi. **Bulut**, Ankara'nın bu söze sessiz kaldığını yazıyor. Dervişoğlu ile Özel'in de Erdoğan'dan yanıt istediğini hatırlatıyor.",
+      "y": [
+       [
+        "Herkes sussa Trump susmuyor!",
+        "Arslan Bulut",
+        "Yeniçağ",
+        "24 Aralık",
+        "",
+        "https://www.yenicaggazetesi.com/herkes-sussa-trump-susmuyor-1099744h.htm"
+       ]
+      ]
+     },
+     {
+      "i": "ticaret",
+      "h": "Avrupa kapıyı daraltıyorsa çare kendi üretimimiz",
+      "p": "AB, desteklerde Avrupa üretimi ürünlere öncelik veren “Made in Europe” kuralını hazırlıyor.\n**Çelik**, bunun Türkiye'deki bazı üretimleri destek dışında bırakabileceğini yazıyor. Ona göre başka ülkelere ekonomik bağımlılık siyasette de hareket alanını daraltıyor. Avrupa'yla ilişkiyi koparmayı değil, bilim, teknoloji ve sanayiyle bu ilişkide ağırlık kazanmayı savunuyor.",
+      "y": [
+       [
+        "Ekonomik bağımlılık ve toplumsal özgüven",
+        "İsmail Mertcan Çelik",
+        "Yeniçağ",
+        "24 Aralık",
+        "",
+        "https://www.yenicaggazetesi.com/ekonomik-bagimlilik-ve-toplumsal-ozguven-1099749h.htm"
+       ]
+      ]
+     },
      {
       "i": "diplomasi",
       "h": "Süreç milliyetçileri ikiye böldü",
@@ -219,44 +279,60 @@
         "https://www.yenicaggazetesi.com/ismail-turk-yazdi-selam-vermek-teslim-olmak-degildir-1099406h.htm"
        ]
       ]
-     },
-     {
-      "i": "para",
-      "h": "MHP çizgisinden hükümete: Fon vurgununda şeffaf olun",
-      "p": "**Çiçek**, vurgunun doğrudan iktidarı ilgilendirdiğini kabul ediyor. Ona göre hükümet bu yükten ancak tam şeffaflık ve kararlılıkla kurtulur, yoksa attığı olumlu adımlar da gölgede kalır.",
-      "y": [
-       [
-        "Yöneten de yönetilen de temiz kalmalı",
-        "Yıldıray Çiçek",
-        "Türkgün",
-        "18 Aralık",
-        "",
-        "https://www.turkgun.com/kose-yazisi/201171/yoneten-de-yonetilen-de-temiz-kalmali"
-       ]
-      ]
-     },
-     {
-      "i": "dunya",
-      "h": "Erdoğan, Trump'ın İsrail sözüne yanıt versin",
-      "p": "Trump, Florida'da İsrail Başbakanı Eisenkot'la görüşürken Erdoğan'ın kendi yanında, dolayısıyla İsrail'in de yanında olduğunu söyledi. **Bulut**, Ankara'nın bu söze sessiz kaldığını yazıyor. Dervişoğlu ile Özel'in de Erdoğan'dan yanıt istediğini hatırlatıyor.",
-      "y": [
-       [
-        "Herkes sussa Trump susmuyor!",
-        "Arslan Bulut",
-        "Yeniçağ",
-        "24 Aralık",
-        "",
-        "https://www.yenicaggazetesi.com/herkes-sussa-trump-susmuyor-1099744h.htm"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Ekonomi",
     "n": "Ekonomi",
-    "o": "Zam kaybı karşıladı, ama asıl dert enflasyon.",
+    "o": "Aktaş: Enflasyon iki yıldır yüzde 30 civarında takılı.",
     "t": [
+     {
+      "i": "faiz",
+      "h": "Enflasyon yüzde 30'da takıldı, 2027 hedefi zor",
+      "p": "Kasımda yıllık enflasyon yüzde 30,08 oldu.\n**Aktaş**, 2027 sonu için öngörülen yüzde 21'e inmenin kolay olmadığını yazıyor. Merkez Bankası'nın aralık anketinde piyasa uzmanları yüzde 24, şirketler yüzde 31,5, vatandaşlar yüzde 43 bekliyor. Gerçeğe en çok şirketlerin yaklaştığını söylüyor. Seçim yaklaşırken faiz politikasının gevşemesini de olası görüyor.\n**Karagöl**, hükümete yakın Yeni Şafak'ta dış etkenleri öne çıkarıyor: İran savaşı ve Hürmüz krizi enerjiyi, ardından ulaşım ve gıdayı pahalandırdı. Ekonominin 25 çeyrektir aralıksız büyüdüğünü hatırlatıyor.\n**Bakır** ise hedefle sonucu karşılaştırıyor: 2026 için hedef yüzde 16'ydı. İş aramaktan vazgeçenleri ve az çalışanları da sayan geniş işsizlik yüzde 31,6.",
+      "y": [
+       [
+        "Ne enflasyon düşüyor ne enflasyon tahmini",
+        "Alaattin Aktaş",
+        "Ekonomim",
+        "25 Aralık",
+        "",
+        "https://www.ekonomim.com/kose-yazisi/ne-enflasyon-dusuyor-ne-enflasyon-tahmini/939672"
+       ],
+       [
+        "2026 yılının ekonomik karnesi",
+        "Erdal Tanas Karagöl",
+        "Yeni Şafak",
+        "24 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/erdal-tanas-karagol/2026-yilinin-ekonomik-karnesi-4885571"
+       ],
+       [
+        "Ekonomide zor yıl: 2026",
+        "Naki Bakır",
+        "Dünya",
+        "23 Aralık",
+        "",
+        "https://dunya.com/kose-yazisi/ekonomide-zor-yil-2026/851871"
+       ]
+      ]
+     },
+     {
+      "i": "gelir",
+      "h": "İşveren daha çok ödüyor, işçinin eline geçmiyor",
+      "p": "**Aydın**, asgari ücretin işverene maliyeti ile işçinin eline geçen para arasındaki farkın açıldığını hesaplıyor. Nedeni sigorta primleri: İmalat dışındaki işverenin prim yükü 2023'te brüt ücretin yüzde 17,5'iydi, 2026'da yüzde 21,75'e çıktı. Eski oranlar geçerli olsaydı, işveren aynı parayı öderken net ücret 36.521 değil 37.842 lira olurdu. Ona göre aradaki fark kamunun kaynak ihtiyacına gidiyor.",
+      "y": [
+       [
+        "Asgari ücret sorunları devam ediyor",
+        "Burcu Aydın",
+        "Ekonomim",
+        "25 Aralık",
+        "",
+        "https://www.ekonomim.com/kose-yazisi/asgari-ucret-sorunlari-devam-ediyor/939694"
+       ]
+      ]
+     },
      {
       "i": "para",
       "h": "Asgari ücrete yapılan zam değil, kaybın iadesi",
@@ -302,52 +378,30 @@
         "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/23/her-100-tlnin-476sini-en-zenginler-aldi"
        ]
       ]
-     },
-     {
-      "i": "faiz",
-      "h": "Faiz 2027'de inebilir mi?",
-      "p": "Merkez Bankası 10 Aralık'ta faizi yüzde 36'da sabit tuttu.\n**Bingöl** indirim için geniş alan görüyor: Bankaların Merkez Bankası'ndan borçlanma maliyeti yüzde 39, 2027 sonu için beklenen enflasyon ise yüzde 25 civarında. Mart ayını kritik sayıyor ama petrol ve döviz rezervinin bozulmaması şartını koyuyor.\n**Bakır** 2026'nın hesabını çıkarıyor: Enflasyon hedefi yüzde 16'ydı, kasımda hâlâ yüzde 30,1'di. İş aramaktan vazgeçenleri ve az çalışanları da sayan geniş işsizlik yüzde 31,6.",
-      "y": [
-       [
-        "Faizde indirim için geniş alan var!",
-        "Ömer Faruk Bingöl",
-        "Türkiye",
-        "15 Aralık",
-        "",
-        "https://www.turkiyegazetesi.com.tr/kose-yazilari/omer-faruk-bingol/faizde-indirim-icin-genis-alan-var-1835887"
-       ],
-       [
-        "Ekonomide zor yıl: 2026",
-        "Naki Bakır",
-        "Dünya",
-        "23 Aralık",
-        "",
-        "https://dunya.com/kose-yazisi/ekonomide-zor-yil-2026/851871"
-       ]
-      ]
-     },
-     {
-      "i": "ticaret",
-      "h": "Avrupa'nın yeni kuralı Türk otomobiline zarar verebilir",
-      "p": "AB, kamu ihalesi ve desteklerde Avrupa üretimi ürünlere öncelik vermeye hazırlanıyor. Taslakta Türkiye otomotivde avantajlı ülkeler arasında değil.\n**Güngör** kararın siyasi olduğunu savunuyor, çünkü Avrupa'nın kendi şirketlerine de zarar verebilir. Taslak böyle geçerse Türkiye'nin Gümrük Birliği'ne dayanarak hukuk yoluna gidebileceğini ve karşılık verebileceğini yazıyor.",
-      "y": [
-       [
-        "AB kararı ekonomik mi, siyasi mi?",
-        "Dilek Güngör",
-        "Sabah",
-        "16 Aralık",
-        "",
-        "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/16/ab-karari-ekonomik-mi-siyasi-mi"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Kültür sanat",
     "n": "Kültür sanat",
-    "o": "Gazze filmleri ve İstanbul Tiyatro Festivali.",
+    "o": "İstanbul'daki Picasso sergisi için sahte eser kuşkusu.",
     "t": [
+     {
+      "i": "adalet",
+      "h": "İstanbul'da sergilenen Picasso'lar sahte miydi?",
+      "b": "2024 sonbaharında Kültür Bakanlığı'nın Kültür Yolu Festivali'nde Picasso, Warhol ve Leonardo da Vinci sergileri açılmıştı. Belçika polisinin başlattığı bir soruşturma var. Bu sergileri Belçikalı Jean-Christophe Hubert'in düzenlediği ve onun sahte eser şebekesinin önde gelen ismi olduğu öne sürülüyor. Hubert birkaç ay önce öldü.",
+      "p": "**Berkan**, şebekenin asıl kazancının sahte eserleri satmaktan değil, sergilere kiralamaktan gelmiş olabileceğini düşünüyor. Bakanlığın istemeden bu aldatmacaya aracı olduğunu yazıyor. Teftiş başlatılmasını ve sergilerin gelmesine aracılık eden İstanbul Lale Vakfı'nın bilgi vermesini istiyor.",
+      "y": [
+       [
+        "Bir sahte sanat yolsuzluğumuz eksikti, o da oldu",
+        "İsmet Berkan",
+        "Karar",
+        "24 Aralık",
+        "",
+        "https://www.karar.com/yazarlar/ismet-berkan/bir-sahte-sanat-yolsuzlugumuz-eksikti-o-da-oldu-1610311"
+       ]
+      ]
+     },
      {
       "i": 13,
       "h": "Gazze filme alınmalı, ama acı tüketim malzemesi olmadan",
@@ -361,22 +415,6 @@
         "23 Aralık",
         "",
         "https://www.yenisafak.com/yazarlar/yasin-aktay/gazzeden-sonra-sinema-mumkun-mu-4885287"
-       ]
-      ]
-     },
-     {
-      "i": 14,
-      "h": "Tiyatro festivalinin yıldızı kuklalarla oynanan Nora",
-      "b": "30. İstanbul Tiyatro Festivali 22 Ekim-3 Aralık arasında yapıldı. Ibsen'in “Bir Bebek Evi” oyunu, evliliğinde bir süs bebeği gibi yaşadığını fark eden Nora'yı anlatır.",
-      "p": "**Gürün**, Fransız-Norveç topluluğu Plexus Polaire'in gerçek insan boyundaki kuklalarla sahnelediği yorumu öne çıkarıyor. Kuklaları Nora'nın iç dünyası, sahnedeki dev örümceği de direnişinin simgesi olarak okuyor.",
-      "y": [
-       [
-        "İstanbul Tiyatro Festivali: Bir Bebek Evi",
-        "Dikmen Gürün",
-        "Cumhuriyet",
-        "8 Aralık",
-        "",
-        "https://www.cumhuriyet.com.tr/yazarlar/dikmen-gurun/istanbul-tiyatro-festivali-bir-bebek-evi-2562912"
        ]
       ]
      }
@@ -543,37 +581,21 @@
    {
     "k": "Trump'ı destekleyen",
     "n": "Trump'ı destekleyen muhafazakârlar",
-    "o": "Panik yapmayın, Trump'ın önünde iki yıl daha var.",
+    "o": "Coulter: Trump çok iyi gidiyor, tek hatası İran savaşı.",
     "t": [
      {
-      "i": 6,
-      "h": "Seçimi kaybettik ama Trump'ın iki yılı boşa geçmek zorunda değil",
-      "b": "Kasım 2026'daki ara seçimde Trump'ın partisi Cumhuriyetçiler, Kongre'deki çoğunluğu Demokratlara kaptırdı. Parti içinde bazıları “Trump artık istediğini yaptıramaz, 2028 başkanlık seçimini de kaybederiz” diyor. Aşağıdaki üç yazar bu karamsarlığa karşı çıkıyor.",
-      "p": "**Hanson** eski başkan Reagan'ı örnek veriyor. Reagan'ın da 1987'de halk desteği düşüktü ve Kongre rakip partideydi, yine de Sovyetler Birliği'yle füze anlaşması yaptı. Trump da dış politikayı yönetebilir, kararname çıkarabilir, yasaları veto edebilir.\n**Frankel** bu gücün İran savaşını bitirmek ve sert göç politikası için kullanılmasını istiyor.\n**Schlichter** yenilgiyi seçim hilesine değil zayıf adaylara bağlıyor. Partililere 2028 kavgasını bırakıp kim aday olursa onu desteklemelerini söylüyor.",
+      "i": "genel",
+      "h": "Trump'ın ikinci dönemi başarılı, tek büyük hata İran savaşı",
+      "b": "ABD'de devlet, kadınlara ve azınlıklara ait şirketlere kamu işlerinde uzun yıllar öncelik tanıdı. Amaç geçmişteki ayrımcılığı gidermekti. Trump, Ocak 2025'te devletle iş yapan şirketlere yönelik bu tür zorunlulukları kaldırdı. Ekim 2025'te havalimanı işlerindeki benzer program da sona erdi.",
+      "p": "**Coulter**, Trump'ın başarılarını sıralayacağı bir yazı dizisine başlıyor. En çok bu öncelik programlarının kaldırılmasını övüyor, çünkü onları beyazlara karşı ayrımcılık sayıyor. İran savaşını ise açık bir hata olarak görüyor. Alaycı ve abartılı bir dil kullanıyor, bazı iddialarına dayanak göstermiyor.",
       "y": [
        [
-        "Reagan'ın geri dönüşü Trump'ın geleceği için ne söylüyor?",
-        "Victor Davis Hanson",
-        "Daily Signal",
-        "10 Aralık",
+        "Aramızda kalsın: Trump epey iyi gidiyor",
+        "Ann Coulter",
+        "The American Conservative",
+        "24 Aralık",
         "",
-        "https://www.dailysignal.com/2026/12/10/hanson-reagans-comeback-trumps-future/"
-       ],
-       [
-        "2028 için paniği bırakın, işinize odaklanın",
-        "Kurt Schlichter",
-        "Townhall",
-        "17 Aralık",
-        "",
-        "https://townhall.com/columnists/kurtschlichter/2026/12/17/stop-panicking-about-2028-and-focus-n2688160"
-       ],
-       [
-        "Trump, Demokrat Kongre'ye rağmen mirasını nasıl sağlamlaştırır?",
-        "Jeremy Frankel",
-        "Townhall",
-        "17 Aralık",
-        "",
-        "https://townhall.com/columnists/jeremyfrankel/2026/12/17/how-president-trump-can-cement-his-legacy-even-with-a-democrat-congress-n2688223"
+        "https://www.theamericanconservative.com/psst-trumps-been-pretty-great/"
        ]
       ]
      },
@@ -600,14 +622,54 @@
         "https://www.theamericanconservative.com/mr-secretary-will-we-or-wont-we-attack-cuba/"
        ]
       ]
+     },
+     {
+      "i": "para",
+      "h": "Demokratların harcama planı hayatı ucuzlatmaz",
+      "b": "Demokratlar Kasım 2026 seçiminde seçmene hayat pahalılığını azaltma sözü verdi. 3 Ocak'ta Kongre'nin iki kanadında da çoğunluğu devralıyorlar.",
+      "p": "**Epstein**, Demokratların bu sözü tutamayacağını savunuyor. Ona göre parti, zaten parası yetmeyen sosyal yardım sistemine trilyonlarca dolarlık yeni harcama ekleyecek. Fiyatların 2021'den bu yana toplam yüzde 28 arttığını yazıyor ve bundan büyük ölçüde eski başkan Biden ile Demokratları sorumlu tutuyor.",
+      "y": [
+       [
+        "Demokratların ekonomi planları “ucuzluk” sözlerini boşa çıkaracak",
+        "Julian Epstein",
+        "New York Post",
+        "23 Aralık",
+        "Açıklama, gazetenin bülten özetinden derlendi.",
+        "https://nypost.com/2026/12/23/opinion/democrats-economic-schemes-will-shatter-affordability-vows/"
+       ]
+      ]
      }
     ]
    },
    {
     "k": "Trump'a mesafeli",
     "n": "Trump'a mesafeli muhafazakârlar",
-    "o": "Trump hem savaşı hem davalarını kötü yönetiyor.",
+    "o": "Lincicome: Vance konut krizinde yanlış suçluyu gösteriyor.",
     "t": [
+     {
+      "i": 9,
+      "h": "Trump'tan sonra kim? Vance'in ekonomi söylemi tartışılıyor",
+      "b": "Anayasa gereği Trump 2028'de yeniden aday olamıyor. Adı en çok geçenler Başkan Yardımcısı JD Vance, Dışişleri Bakanı Marco Rubio ve Florida Valisi Ron DeSantis. Vance 1 Aralık'taki konuşmasında servet eşitsizliğini gerçek bir sorun saydı, ev satın alan Wall Street şirketlerini ve serbest ticareti eleştirdi.",
+      "p": "**Lincicome**, serbest piyasayı savunan Cato Enstitüsü'nde ekonomist. Vance'in pahalı konutun suçunu Wall Street'e ve göçmenlere attığını, devletin payını ise görmezden geldiğini yazıyor. Ona göre evleri asıl pahalandıran imar kısıtlamaları ile inşaat malzemesine konan gümrük vergileri.\n**Catoggio**, DeSantis'in bu yarıştaki yerini soruyor. Aynı hafta basında DeSantis'in yakın çevresine “aday olmayacağım” dediği yazıldı, ekibi bunu yalanladı. Catoggio'nun vardığı sonuç yazının ücretli bölümünde kalıyor.",
+      "y": [
+       [
+        "Vance'in iki adımlık halkçılık dansı",
+        "Scott Lincicome",
+        "The Dispatch",
+        "23 Aralık",
+        "",
+        "https://thedispatch.com/newsletter/dispatch-markets/vance-populism-blame-capitalism-globalism/"
+       ],
+       [
+        "Üçüncü adam",
+        "Nick Catoggio",
+        "The Dispatch",
+        "23 Aralık",
+        "Ücretli yazı; açıklama, girişinden ve haberlerden derlendi.",
+        "https://thedispatch.com/newsletter/boilingfrogs/ron-desantis-2028-presidential-run-vance-rubio"
+       ]
+      ]
+     },
      {
       "i": 7,
       "h": "İran savaşı kötü yönetildi, ama birden çekilmek daha kötü olur",
@@ -645,30 +707,6 @@
         "21 Aralık",
         "Ücretli yazı; açıklama, girişinden ve haberlerden derlendi.",
         "https://thedispatch.com/newsletter/wanderland/trump-epstein-qanon-nemesis"
-       ]
-      ]
-     },
-     {
-      "i": 9,
-      "h": "Trump'tan sonra partinin başına kim geçecek?",
-      "b": "Anayasa gereği Trump 2028'de yeniden aday olamıyor. Cumhuriyetçiler yeni bir isim seçecek. Adı en çok geçenler Başkan Yardımcısı JD Vance, Dışişleri Bakanı Marco Rubio ve Florida Valisi Ron DeSantis.",
-      "p": "**Goldberg**, Vance'i sağcı bir Obama'ya benzetiyor. Sebebi, Vance'in servet eşitsizliğinden ve herkese sağlık hizmetinden söz etmesi; Goldberg bunu serbest piyasadan uzaklaşma sayıyor.\n**Catoggio**, DeSantis'in bu yarıştaki yerini soruyor. Aynı hafta basında DeSantis'in yakın çevresine “aday olmayacağım” dediği yazıldı, ekibi bunu yalanladı. Catoggio'nun vardığı sonuç yazının ücretli bölümünde kalıyor.",
-      "y": [
-       [
-        "Vance, Cumhuriyetçi bir Barack Obama gibi yarışıyor",
-        "Jonah Goldberg",
-        "AEI",
-        "9 Aralık",
-        "",
-        "https://www.aei.org/commentary/vance-is-running-as-a-republican-barack-obama/"
-       ],
-       [
-        "Üçüncü adam",
-        "Nick Catoggio",
-        "The Dispatch",
-        "23 Aralık",
-        "Ücretli yazı; açıklama, girişinden ve haberlerden derlendi.",
-        "https://thedispatch.com/newsletter/boilingfrogs/ron-desantis-2028-presidential-run-vance-rubio"
        ]
       ]
      }
@@ -748,21 +786,21 @@
    {
     "k": "Sol kanat",
     "n": "Demokratların solu",
-    "o": "Kazandınız, artık çekingen davranmayın.",
+    "o": "Sağlıkta herkese devlet sigortası, ücrette 25 dolar taban.",
     "t": [
      {
-      "i": "savas",
-      "h": "Demokratlar, savaşın bütçesini kesme fırsatını geri çevirdi",
-      "b": "ABD'de geçici bütçe 11 Aralık'ta bitiyordu. Yenisi geçmezse devlet daireleri kapanacaktı. Savaşa karşı çıkan bazı Demokratlar, yeni bütçeye “İran savaşına para harcanamaz” maddesini koymak istedi. Parti yönetimi, devletin kapanmasını önlemek gerektiğini söyleyip bütçeyi bu madde olmadan destekledi. Senato bütçeyi 82'ye 14 oyla geçirdi, böylece savaşın masrafları 19 Mart 2027'ye kadar karşılanabilecek.",
-      "p": "**Marcetic**, Demokrat Parti yönetimini ikiyüzlülükle suçluyor: Seçmene savaşa karşı olduklarını söylüyorlar, ama savaşın bütçesine onay veriyorlar. Ona göre bu bir işaret. Parti yönetimi önümüzdeki iki yılda da sol kanattaki vekillerin isteklerinin önünü kesecek.",
+      "i": "saglik",
+      "h": "2028 seçimini sağlık masrafları belirleyecek",
+      "b": "“Obamacare” diye bilinen yasa, işyerinden sigortası olmayanların devlet desteğiyle özel sigorta almasını sağlıyor. Araştırma kuruluşu KFF'ye göre, sigortasını kendisi satın alanların sayısı bir yılda 25,2 milyondan 20 milyona düştü (Eylül 2025-Eylül 2026).",
+      "p": "**Heideman**, artan sağlık masraflarının Obamacare'le kurulan orta yolu çökerttiğini savunuyor. Demokratların, özel sigortanın yerine herkesi kapsayan tek bir devlet sigortasını (“Medicare for All”) hemen gündeme almasını istiyor. Almazlarsa 2028'de başkanlığı kazansalar bile bu sorunun altında kalabileceklerini düşünüyor.",
       "y": [
        [
-        "Demokratlar kendi savaş karşıtı hamlelerini nasıl öldürdü?",
-        "Branko Marcetic",
+        "2028 seçimini sağlık hizmetleri belirleyecek",
+        "Paul Heideman",
         "Jacobin",
-        "15 Aralık",
-        "",
-        "https://jacobin.com/2026/12/jeffries-schumer-iran-funding-shutdown"
+        "23 Aralık",
+        "Sayfanın tamamı açılmadı; açıklama, yazının okunabilen bölümünden derlendi.",
+        "https://jacobin.com/2026/12/health-care-costs-presidency-democrats"
        ]
       ]
      },
@@ -770,7 +808,7 @@
       "i": "para",
       "h": "Asgari ücreti 25 dolar yapın, Trump'ın önüne koyun",
       "b": "ABD'de ülke genelinde geçerli asgari ücret saatte 7,25 dolar ve bunu belirleyen yasa 2007'den kalma. Garson gibi bahşişle çalışanlarda taban 2,13 dolar, bu rakam 1991'den beri değişmedi. Birçok eyalet kendi içinde daha yüksek ücret uyguluyor.",
-      "p": "**Jayaraman**, bahşişle çalışanları da kapsayan 25 dolarlık ücretin yasalaştırılıp Trump'a gönderilmesini istiyor. Daha düşük bir rakamın, Trump'ın oyunu almaya çalıştığı işçileri dışarıda bırakacağını söylüyor.\n**vanden Heuvel** ve **Nichols**, ara seçim sonucunu açık bir halk desteği sayıyor. Demokratlardan sağlık kesintileri, yapay zekâ ve İran savaşı konusunda cesur olmalarını istiyor, Senato'da liderliğe yeniden Schumer'ın seçilmesini ise yanlış buluyorlar.",
+      "p": "**Jayaraman**, bahşişle çalışanları da kapsayan 25 dolarlık ücretin yasalaştırılıp Trump'a gönderilmesini istiyor. Daha düşük bir rakamın, Trump'ın oyunu almaya çalıştığı işçileri dışarıda bırakacağını söylüyor.",
       "y": [
        [
         "Demokratlar 25 dolarlık asgari ücreti Trump'ın masasına koymalı",
@@ -779,14 +817,6 @@
         "23 Aralık",
         "",
         "https://www.thenation.com/article/politics/democrats-minimum-wage-affordability-crisis/"
-       ],
-       [
-        "Demokratların elinde halkın verdiği yetki var",
-        "Katrina vanden Heuvel ve John Nichols",
-        "The Nation",
-        "15 Aralık",
-        "",
-        "https://www.thenation.com/article/society/congress-mandate-democrats-el-sayed/"
        ]
       ]
      }
