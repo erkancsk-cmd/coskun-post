@@ -4,20 +4,35 @@
    {
     "k": "Hükümete yakın",
     "n": "Hükümete yakın muhafazakârlar",
-    "o": "Selvi: İmamoğlu'nun diploma haberi bilerek sızdırıldı.",
+    "o": "Selvi: YENİ Parti'de adaylık hesabı karıştı.",
     "t": [
      {
-      "i": "diploma",
-      "h": "İmamoğlu'nun ikinci diplomasını kim sızdırdı?",
-      "p": "İmamoğlu'nun Brüksel'deki bir üniversiteden aldığı ikinci diploma tartışılıyor.\n**Selvi**, haberin bilerek sızdırıldığını savunuyor. Ona göre bu sızıntı İmamoğlu'nu adaylık yarışından uzaklaştırıp Özgür Özel'in önünü açtı. Sızdıranın adını kesin olarak veremeyeceğini söylüyor, kulis bilgilerinin çoğunda da kaynak belirtmiyor. İmamoğlu için “küresel güçlerin adamı” diyor; bu, yazarın kendi nitelemesi.\n**Erdoğan**'ın sözünü de aktarıyor: Cumhurbaşkanı, diplomaların sahtekârlıkla alındığını öne sürüyor.",
+      "i": "secim",
+      "h": "İmamoğlu aday olamazsa YENİ Parti kimi çıkaracak?",
+      "p": "**Selvi**, İmamoğlu'nun cumhurbaşkanlığı yarışından düştüğünü savunuyor. Ona göre partinin tek gündemi ve varlık nedeni İmamoğlu olduğu için bütün hesaplar karıştı.\nÖzgür **Özel**'in Mansur Yavaş ile İmamoğlu'nu iki güçlü seçenek olarak andığını, “Erdoğan'ı yenecek bir aday çıkarmalıyız” dediğini aktarıyor. Özel'in kendisinin aday olup olmayacağının da tartışıldığını yazıyor, ama bu tartışmayı kimden duyduğunu belirtmiyor.",
       "y": [
        [
-        "İmamoğlu'nun diplomasını kim sızdırdı krizi",
+        "YENİ Parti'de cumhurbaşkanlığı hesapları karıştı",
         "Abdulkadir Selvi",
         "Hürriyet",
-        "24 Aralık",
+        "25 Aralık",
         "",
-        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/imamoglunun-diplomasini-kim-sizdirdi-krizi-43424839"
+        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/yeni-partide-cumhurbaskanligi-hesaplari-karisti-43426143"
+       ]
+      ]
+     },
+     {
+      "i": "dunya",
+      "h": "İsrail'in yeni başbakanı yumuşak konuşuyor, sahada durum aynı",
+      "p": "**Bostan**, Eisenkot'un dilinin Netanyahu'dan yumuşak olduğunu, ama İsrail'in ana stratejisinin değişmediğini savunuyor. Batı Şeria'da yeni konutların önünün açılmasını, Suriye ve Lübnan'ın güneyinde süren saldırıları örnek gösteriyor. Avrupa Birliği'nin İsrail'le ilişkileri düzeltmekte acele etmesinin İsrail'i cesaretlendirebileceğini yazıyor. Türkiye-İsrail ilişkilerinin şimdilik daha fazla gerilmesini beklemiyor, hızlı bir düzelmeyi de gerçekçi bulmuyor.",
+      "y": [
+       [
+        "Şu İsrail meselesini yeniden konuşalım",
+        "Yahya Bostan",
+        "Yeni Şafak",
+        "25 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/yahya-bostan/su-israil-meselesini-yeniden-konusalim-4885883"
        ]
       ]
      },
@@ -43,45 +58,29 @@
         "https://www.yenisafak.com/yazarlar/huseyin-likoglu/fon-vurgunu-2018in-intikami-mi-4885248"
        ]
       ]
-     },
-     {
-      "i": 0,
-      "h": "Muhalefet kendi içinde bölünüyor",
-      "p": "Bu haftanın en baskın konusu CHP ile YENİ Parti'nin ayrışması.\n**Selvi**, Özel'in izleme komisyonuna üye vermemesinin DEM Parti'yi kızdırdığını ve bundan Ümit Özdağ'ın yararlandığını yazıyor.\n**Aktaş**, CHP'yi sürecin destekçisi, YENİ Parti'yi yönünü yitirmiş olarak anlatıyor.\n**Şeker**, İmamoğlu için toplanan imza çuvallarını iki partinin de sahiplenmediğini alaya alıyor: Özel'in 25,1 milyon dediği imzaların çuvallarda yaklaşık 2,5 milyon olduğunun söylendiğini aktarıyor.",
-      "y": [
-       [
-        "Ümit Özdağ'ın Özgür Özel'e kurduğu tuzak",
-        "Abdulkadir Selvi",
-        "Hürriyet",
-        "23 Aralık",
-        "",
-        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/umit-ozdagin-ozgur-ozele-kurdugu-tuzak-43423599"
-       ],
-       [
-        "Yeni Parti ile CHP siyaseti DEM yolunda ayrıştı",
-        "İhsan Aktaş",
-        "Yeni Şafak",
-        "22 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/ihsan-aktas/yeni-parti-ile-cumhuriyet-halk-partisi-siyaseti-dem-yolunda-ayristi-4884710"
-       ],
-       [
-        "Fena çuvalladılar",
-        "Mehmet Şeker",
-        "Yeni Şafak",
-        "22 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/mehmet-seker/fena-cuvalladilar-4884736"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "İktidara mesafeli",
     "n": "İktidara mesafeli muhafazakârlar",
-    "o": "Beki: Vurguncu korunursa kolay para da cazip olur.",
+    "o": "Bayramoğlu: Türkiye, Erdoğan dönemini nasıl hatırlayacak?",
     "t": [
+     {
+      "i": "genel",
+      "h": "Devlet geçmişi bastırsa da toplum sonunda hatırlar",
+      "p": "**Bayramoğlu**, bir ülkenin ne kadar demokratik olduğunun, hatırladığı geçmiş ile gerçekte yaşananlar arasındaki mesafeden anlaşıldığını yazıyor. Örneği 1916 Ankara yangını: Tarihçi **Ali Birinci**'nin, Ermeni ve Rum mahallelerinin tümüyle yandığı, Müslüman mahallelerinin görece az zarar gördüğü yönündeki tespitini aktarıyor. Yazar, yangınların etnik ve dinsel temizlik için kullanılmış olabileceğini ve bunun bilinmesi gerektiğini savunuyor. Yazıyı, Erdoğan döneminin ileride nasıl hatırlanacağını sorarak bitiriyor.",
+      "y": [
+       [
+        "Toplum hatırlar",
+        "Ali Bayramoğlu",
+        "Karar",
+        "24 Aralık",
+        "",
+        "https://www.karar.com/yazarlar/ali-bayramoglu/toplum-hatirlar-1610313"
+       ]
+      ]
+     },
      {
       "i": 2,
       "h": "Fon vurgununu örtmek toplumu da bozuyor",
@@ -119,30 +118,60 @@
         "https://www.karar.com/yazarlar/osman-sert1/asgari-ucret-ve-secim-takvimi-1610319"
        ]
       ]
-     },
-     {
-      "i": 21,
-      "h": "Kılıçdaroğlu: İmamoğlu'nun ikinci diploması neden şimdi açıklandı?",
-      "b": "Cumhurbaşkanı adayı olmak için üniversite mezunu olmak gerekiyor. İmamoğlu'nun İstanbul Üniversitesi diploması iptal edilmişti. İmamoğlu bunun üzerine Brüksel'deki bir üniversiteden ikinci bir diploma aldı. Ankara Başsavcılığı bu diplomayı da soruşturuyor.",
-      "p": "Başlıktaki söz **Kemal Kılıçdaroğlu**'na ait. Diyarbakır ziyaretinde, aralarında **Oğur**'un da olduğu gazetecilere konuştu. Dediği şu: Diploma alınmış olabilir, ama ortada seçim yok. Bir kenarda tutulur, seçim zamanı “adayımız bu, diploması da bu” diye sunulurdu. Şimdi gündeme getirilmesini doğru bulmuyor.",
-      "y": [
-       [
-        "Ortada bir seçim yokken diploma neden açıklandı",
-        "Yıldıray Oğur",
-        "Karar",
-        "22 Aralık",
-        "Sayfası açılmadı; açıklama haberlerden derlendi.",
-        "https://karar.com/yazarlar/yildiray-ogur/ortada-bir-secim-yokken-diploma-neden-aciklandi-1610294"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Laik muhalefet",
     "n": "Laik muhalefet",
-    "o": "Zeyrek: Kılıçdaroğlu, Erdoğan'ın övgüsüne neden itiraz etmiyor?",
+    "o": "Balbay: Fon soruşturmasında bir “Kavcıoğlu listesi” konuşuluyor.",
     "t": [
+     {
+      "i": 4,
+      "h": "Fon vurgununda sorumlular açıklanmıyor",
+      "p": "**Balbay**, fon vurgununun üstünün örtülmeye çalışıldığını savunuyor. Hakkında soruşturma izni verilen Kavcıoğlu'nun, kendisine talimat verenleri sıraladığı bir listesi olduğunun konuşulduğunu yazıyor. Bunun söylenti olduğunu kendisi de belirtiyor, doğrulayan bir kaynak göstermiyor.\n**Muratoğlu**, paranın izinin açıklanmadığını yazıyor. Adalet Bakanı Akın Gürlek'in verdiği rakamları karşılaştırıyor: Üç fon grubunda 187,7 milyar lira kazanç saptandı, iade hesaplarına 47,3 milyar lira aktarıldı. Kalan yaklaşık 140 milyar liranın nerede olduğunu ve kazananların listesinin neden yayımlanmadığını soruyor.\n**Terkoğlu**, Çanakkale'deki tarihi alan ihalelerine ilişkin iddiaları işliyor. Dosyanın birkaç çalışana yıkılıp sulandırılabileceği uyarısını yapıyor.",
+      "y": [
+       [
+        "Kavcıoğlu'nun listesi!",
+        "Mustafa Balbay",
+        "Cumhuriyet",
+        "26 Aralık",
+        "",
+        "https://www.cumhuriyet.com.tr/yazarlar/mustafa-balbay/kavcioglu-nun-listesi-2568129"
+       ],
+       [
+        "Yüze kadar saydık, vurguncuları açıklayın artık!",
+        "Murat Muratoğlu",
+        "Nefes",
+        "25 Aralık",
+        "",
+        "https://www.nefes.com.tr/yazarlar/murat-muratoglu/yuze-kadar-saydik-vurgunculari-aciklayin-artik-173415"
+       ],
+       [
+        "Dur soyguncu bilmeden çaldığın bu toprak...",
+        "Barış Terkoğlu",
+        "Cumhuriyet",
+        "21 Aralık",
+        "",
+        "https://cumhuriyet.com.tr/yazarlar/baris-terkoglu/dur-soyguncu-bilmeden-caldigin-bu-toprak-2566665"
+       ]
+      ]
+     },
+     {
+      "i": "dunya",
+      "h": "Trump'ın Erdoğan sözü, AKP'nin dış politikasını doğruluyor",
+      "p": "Trump, İsrail Başbakanı Eisenkot'la görüştükten sonra Erdoğan'ın “İsrail'in tarafında” olduğunu söyledi.\n**Öymen**'e göre bu söz zaten bilinen bir gerçeği doğruluyor. AKP'nin yıllardır ABD'nin çıkarına uygun bir dış politika izlediğini savunuyor ve örnek olarak 14 madde sıralıyor. Bunların arasında İsveç ve Finlandiya'nın NATO üyeliği ile PKK'yla yürütülen süreç de var. Maddeler yazarın kendi yorumu, yazıda kaynak göstermiyor.",
+      "y": [
+       [
+        "Erdoğan ve İsrail",
+        "Örsan K. Öymen",
+        "Cumhuriyet",
+        "26 Aralık",
+        "",
+        "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen/erdogan-ve-israil-2568130"
+       ]
+      ]
+     },
      {
       "i": "meclis",
       "h": "Erdoğan'ın “organik muhalefet” dediği Kılıçdaroğlu mu?",
@@ -157,80 +186,26 @@
         "https://www.nefes.com.tr/yazarlar/deniz-zeyrek/organik-muhalefet-173413"
        ]
       ]
-     },
-     {
-      "i": 4,
-      "h": "Yolsuzluğun siyasi sorumluluğu",
-      "p": "**Muratoğlu**, paranın izinin açıklanmadığını yazıyor. Adalet Bakanı Akın Gürlek'in verdiği rakamları karşılaştırıyor: Üç fon grubunda 187,7 milyar lira kazanç saptandı, iade hesaplarına 47,3 milyar lira aktarıldı. Kalan yaklaşık 140 milyar liranın nerede olduğunu ve kazananların listesinin neden yayımlanmadığını soruyor.\n**Balbay**, fon vurgununun iktidarı yıprattığını ve AKP'nin Erdoğan'ın sorumluluğu olmadığına halkı inandırmaya çalıştığını yazıyor.\n**Terkoğlu**, Çanakkale'deki tarihi alan ihalelerine ilişkin iddiaları işliyor. Dosyanın birkaç çalışana yıkılıp sulandırılabileceği uyarısını yapıyor.",
-      "y": [
-       [
-        "Yüze kadar saydık, vurguncuları açıklayın artık!",
-        "Murat Muratoğlu",
-        "Nefes",
-        "25 Aralık",
-        "",
-        "https://www.nefes.com.tr/yazarlar/murat-muratoglu/yuze-kadar-saydik-vurgunculari-aciklayin-artik-173415"
-       ],
-       [
-        "En büyük umut: Umut arayan millet!",
-        "Mustafa Balbay",
-        "Cumhuriyet",
-        "24 Aralık",
-        "",
-        "https://www.cumhuriyet.com.tr/yazarlar/mustafa-balbay/en-buyuk-umut-umut-arayan-millet-2567626"
-       ],
-       [
-        "Dur soyguncu bilmeden çaldığın bu toprak...",
-        "Barış Terkoğlu",
-        "Cumhuriyet",
-        "21 Aralık",
-        "",
-        "https://cumhuriyet.com.tr/yazarlar/baris-terkoglu/dur-soyguncu-bilmeden-caldigin-bu-toprak-2566665"
-       ]
-      ]
-     },
-     {
-      "i": 5,
-      "h": "YENİ Parti komisyona girmeli miydi?",
-      "p": "**Balbay**, üye vermemenin AKP'nin yeni anayasa planını bozduğunu düşünüyor.\n**Kalkandelen**, CHP'yi de YENİ Parti'yi de eleştiriyor. Ona göre asıl yapılması gereken çerçeve yasaya baştan hayır demekti, komisyona girmemek bunu telafi etmez.\n**Erkin**, Kılıçdaroğlu'yla Diyarbakır ve Mardin'e giden gazetecilerden. Gezinin YENİ Parti'yi sürece katılmaya zorladığını yazıyor. Mardin'in DEM'li siyasetçisi **Ahmet Türk**'ün sözünü de aktarıyor: Türk, CHP'nin komisyona girmesini olumlu buluyor, aynı adımı YENİ Parti'den de istiyor.",
-      "y": [
-       [
-        "İzleme komisyonu, CHP ve YENİ Parti",
-        "Zülal Kalkandelen",
-        "Cumhuriyet",
-        "23 Aralık",
-        "",
-        "https://www.cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/izleme-komisyonu-chp-ve-yeni-parti-2567314"
-       ],
-       [
-        "Diyarbakır-Mardin gezisindeki ayrıntı: “Süreç” sandalyesinin dördüncü ayağı",
-        "Aytunç Erkin",
-        "Nefes",
-        "23 Aralık",
-        "",
-        "https://www.nefes.com.tr/yazarlar/aytunc-erkin/diyarbakir-mardin-gezisindeki-ayrinti-surec-sandalyesinin-dorduncu-ayagi-172943"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Milliyetçiler",
     "n": "Milliyetçiler",
-    "o": "Bulut: Ankara, Trump'ın İsrail sözüne neden sessiz?",
+    "o": "Bulut: Delil yoksa casusluk davasında tutukluluk neden sürüyor?",
     "t": [
      {
-      "i": "dunya",
-      "h": "Erdoğan, Trump'ın İsrail sözüne yanıt versin",
-      "p": "Trump, Florida'da İsrail Başbakanı Eisenkot'la görüşürken Erdoğan'ın kendi yanında, dolayısıyla İsrail'in de yanında olduğunu söyledi. **Bulut**, Ankara'nın bu söze sessiz kaldığını yazıyor. Dervişoğlu ile Özel'in de Erdoğan'dan yanıt istediğini hatırlatıyor.",
+      "i": "adalet",
+      "h": "Casusluk davasında delil yoksa tutukluluk neden sürüyor?",
+      "p": "Casusluk davasında mahkeme, 14 aydır tutuklu olan gazeteci Merdan Yanardağ'ı ev hapsi şartıyla tahliye etti. Ekrem İmamoğlu, Necati Özkan ve Hüseyin Gün'ün tutukluluğu sürüyor, dava 16 Mart 2027'ye ertelendi.\n**Bulut**, delil gösterilmeden insanların casuslukla suçlandığını savunuyor. TELE1'e el konmasının yol açtığı zararı kimin gidereceğini soruyor. Beraatle biten Askerî Casusluk davasını da hatırlatıyor.",
       "y": [
        [
-        "Herkes sussa Trump susmuyor!",
+        "Hani adalet mülkün temeliydi?",
         "Arslan Bulut",
         "Yeniçağ",
-        "24 Aralık",
+        "25 Aralık",
         "",
-        "https://www.yenicaggazetesi.com/herkes-sussa-trump-susmuyor-1099744h.htm"
+        "https://www.yenicaggazetesi.com/hani-adalet-mulkun-temeliydi-1099883h.htm"
        ]
       ]
      },
@@ -285,8 +260,39 @@
    {
     "k": "Ekonomi",
     "n": "Ekonomi",
-    "o": "Aktaş: Enflasyon iki yıldır yüzde 30 civarında takılı.",
+    "o": "Vergide iki şikâyet: Yük adil dağılmıyor, kurallar da belirsiz.",
     "t": [
+     {
+      "i": "gelir",
+      "h": "Vergi yükü adil dağılmıyor, kurallar da belirsiz",
+      "p": "**Ağırel**, dürüst vergi ödeyenin hacizle karşılaştığını, büyük borçlulara ise aynı sertliğin gösterilmediğini savunuyor. Ona göre bütçeden ödenen faiz de yoksuldan zengine para aktarıyor.\n**Aydoğmuş** bir vergi uzmanı ve konuya şirketler açısından bakıyor: Kurumlar vergisi, yani şirket kazancından alınan vergi, sektöre göre değişiyor, idare aynı konuda farklı uygulamalar yapabiliyor. Yatırımcının indirimden çok, ne ödeyeceğini önceden bilmeye ihtiyaç duyduğunu yazıyor.\n**Güngör**, TÜİK verilerini aktarıyor: En zengin yüzde 20, toplam gelirin yüzde 47,6'sını alıyor. En yoksul yüzde 20'nin payı yüzde 6,3. Ona göre asıl sorun, verginin çoğunun KDV gibi alışverişte ödenen dolaylı vergilerden toplanması, çünkü zengin de yoksul da aynı oranı ödüyor. Hükümete yakın Sabah'ta yazıyor ve Türk-İş'in “az kazanandan az, çok kazanandan çok vergi” talebinin hayata geçmesini istiyor.",
+      "y": [
+       [
+        "Vergisini ödeyenle ödemeyen bir mi?",
+        "Murat Ağırel",
+        "Cumhuriyet",
+        "26 Aralık",
+        "",
+        "https://www.cumhuriyet.com.tr/yazarlar/murat-agirel/vergisini-odeyenle-odemeyen-bir-mi-2568133"
+       ],
+       [
+        "Vergi sistemini anlayan beri gelsin!",
+        "Mahmut Aydoğmuş",
+        "Nefes",
+        "26 Aralık",
+        "",
+        "https://www.nefes.com.tr/yazarlar/mahmut-aydogmus/vergi-sistemini-anlayan-beri-gelsin-173651"
+       ],
+       [
+        "Her 100 TL'nin 47.6'sını en zenginler aldı!",
+        "Dilek Güngör",
+        "Sabah",
+        "23 Aralık",
+        "",
+        "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/23/her-100-tlnin-476sini-en-zenginler-aldi"
+       ]
+      ]
+     },
      {
       "i": "faiz",
       "h": "Enflasyon yüzde 30'da takıldı, 2027 hedefi zor",
@@ -363,21 +369,6 @@
         "https://www.evrensel.net/yazi/100636/asgari-ucret-cipasi"
        ]
       ]
-     },
-     {
-      "i": "gelir",
-      "h": "Gelir adaletsizliğinin kaynağı vergi sistemi",
-      "p": "**Güngör**, TÜİK verilerini aktarıyor: En zengin yüzde 20, toplam gelirin yüzde 47,6'sını alıyor. En yoksul yüzde 20'nin payı yüzde 6,3. Ona göre asıl sorun, verginin çoğunun KDV gibi alışverişte ödenen dolaylı vergilerden toplanması, çünkü zengin de yoksul da aynı oranı ödüyor. Hükümete yakın Sabah'ta yazıyor ve Türk-İş'in “az kazanandan az, çok kazanandan çok vergi” talebinin hayata geçmesini istiyor.",
-      "y": [
-       [
-        "Her 100 TL'nin 47.6'sını en zenginler aldı!",
-        "Dilek Güngör",
-        "Sabah",
-        "23 Aralık",
-        "",
-        "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/23/her-100-tlnin-476sini-en-zenginler-aldi"
-       ]
-      ]
      }
     ]
    },
@@ -405,7 +396,7 @@
      {
       "i": 13,
       "h": "Gazze filme alınmalı, ama acı tüketim malzemesi olmadan",
-      "b": "İstanbul'da 1. Uluslararası Filistin Film Festivali yapılıyor. 24 film, 25 Aralık'a kadar AKM Yeşilçam Sineması'nda ücretsiz gösteriliyor.",
+      "b": "İstanbul'da 1. Uluslararası Filistin Film Festivali düzenlendi. 24 film, 25 Aralık'a kadar AKM Yeşilçam Sineması'nda ücretsiz gösterildi.",
       "p": "**Aktay**, “Bu kadar acıdan sonra sanat yapılabilir mi?” sorusuna evet diyor. Ona göre sorun görüntü azlığı değil, hangi görüntünün izleyiciye ulaşacağına algoritmaların ve propagandanın karar vermesi. Festivali, Filistinlilerin hikâyelerini kendilerinin anlatması olarak görüyor.",
       "y": [
        [
@@ -423,8 +414,23 @@
    {
     "k": "Yapay zekâ",
     "n": "Yapay zekâ",
-    "o": "Makine hızla öğreniyor, insana ne kalıyor?",
+    "o": "Üstün: Yapay zekâ kimin adına karar verecek?",
     "t": [
+     {
+      "i": "robot",
+      "h": "Yapay zekâyı kim yönetirse gücü de o elinde tutar",
+      "p": "**Üstün**, yeni Dune filminden yola çıkıyor. Dune evreninde güç, herkesin peşinde olduğu değerli bir maddeyi, baharatı elinde tutandadır. Yazar bugün çiplerin ve bunların üretildiği Tayvan'ın benzer bir yerde durduğunu düşünüyor. Devletlerin birkaç teknoloji şirketinin yapay zekâ modellerine bağımlı kalmasını egemenlik sorunu sayıyor. Ona göre asıl soru, yapay zekânın kimin adına ve hangi amaçla karar vereceği.",
+      "y": [
+       [
+        "Dune, teknoloji ve iktidar mücadelesi",
+        "Kadir Üstün",
+        "Yeni Şafak",
+        "25 Aralık",
+        "",
+        "https://yenisafak.com/yazarlar/kadir-ustun/dune-teknoloji-ve-iktidar-mucadelesi-4885874"
+       ]
+      ]
+     },
      {
       "i": 15,
       "h": "Yapay zekâ matematiğin en büyük sorusunu çözdüyse insana ne kalıyor?",
@@ -443,18 +449,9 @@
      },
      {
       "i": 16,
-      "h": "Yapay zekâ kullanmak çabuk öğrenilir, karakter öğrenilmez",
-      "b": "Dünya Ekonomik Forumu 1.500'den fazla büyük işverene hangi becerileri aradığını sordu. İlk sırada yapay zekâyı kullanabilmek çıktı. Rapora göre ileri düzeye gelmek için yaklaşık 20 saat yetiyor.",
-      "p": "**Saydam**, dayanıklılık, merak ve liderliğin 20 saatte değil ailede ve kültürle kazanıldığını söylüyor. Yerli yapay zekânın bu değerleri de taşımasını istiyor.\n**Aytulu**, 300 yılı aşmış aile işletmelerini örnek veriyor: Hız çağında ayakta kalmanın yolu sebat ve geleneği bırakmadan uyum sağlamak.",
+      "h": "Hız çağında ayakta kalmanın yolu sebat ve uyum",
+      "p": "**Aytulu**, 300 yılı aşmış aile işletmelerini örnek veriyor. Ona göre yapay zekâyla her şeyin hızlandığı bir dönemde ayakta kalmanın yolu sebat etmek ve geleneği bırakmadan değişime uyum sağlamak.",
       "y": [
-       [
-        "Yapay zekâ 20 saat, insan bir ömür…",
-        "Ali Saydam",
-        "Yeni Şafak",
-        "17 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/ali-saydam/yapay-zeka-20-saat-insan-bir-omur-4883548"
-       ],
        [
         "Yapay zekâ çağında 300'ler kulübünün mesajı",
         "Gökçe Aytulu",
@@ -542,14 +539,22 @@
    {
     "k": "İsrail basını",
     "n": "İsrail basını",
-    "o": "Türkiye düşman olmasın, ama Suriye'ye de yerleşmesin.",
+    "o": "İki yazar: Türkiye ile İsrail yeniden yakınlaşmalı.",
     "t": [
      {
       "i": "dunya",
       "h": "Yeni başbakan Türkiye'yle arayı düzeltebilir mi?",
       "b": "Gadi Eisenkot 10 Aralık'ta Netanyahu'nun yerine İsrail başbakanı oldu.",
-      "p": "**Magid**, Eisenkot'un 22 Aralık'taki sözlerini aktarıyor: Türkiye'yi düşmana çevirmek İsrail'in çıkarına değil, ama Suriye de Türkiye'nin güdümüne girmemeli.\n**Bob**, göreve başlamadan önce yazdığı analizde Eisenkot'un Türk askerini İsrail sınırına yakın istemeyeceğini, Suriye'nin kuzeyinde ise daha esnek olabileceğini öngörüyor. Türkiye'nin F-35 almasını İsrail için risk sayıyor.",
+      "p": "**Schoffman** ve **Sevimlisoy** yakınlaşmayı savunuyor. İki ülkenin Suriye'de, Lübnan'da ve İran'ın etkisine karşı ortak çıkarları olduğunu yazıyorlar. Önerileri: resmî olmayan görüşmeler, karşılıklı güvenlik taahhütleri, doğrudan uçuşlar ve öğrenci değişimi. İstanbul'da yaşayan Sevimlisoy, eski bir MHP İstanbul yöneticisi.\n**Magid**, Eisenkot'un 22 Aralık'taki sözlerini aktarıyor: Türkiye'yi düşmana çevirmek İsrail'in çıkarına değil, ama Suriye de Türkiye'nin güdümüne girmemeli.",
       "y": [
+       [
+        "İsrail ile Türkiye yakınlaşmalı",
+        "Coby Schoffman ve Alp Sevimlisoy",
+        "Jerusalem Post",
+        "24 Aralık",
+        "",
+        "https://www.jpost.com/opinion/article-919304"
+       ],
        [
         "Eisenkot, Türkiye'yle yeni bir başlangıç istiyor",
         "Jacob Magid",
@@ -557,14 +562,6 @@
         "23 Aralık",
         "Sayfası açılmadı; açıklama haberlerden derlendi.",
         "https://www.timesofisrael.com/liveblog_entry/eisenkot-calls-for-turkey-reset-undecided-on-stance-toward-qatar/"
-       ],
-       [
-        "Eisenkot ve Türkiye: F-35, Suriye, Gazze ve Akdeniz masada",
-        "Yonah Jeremy Bob",
-        "Jerusalem Post",
-        "9 Aralık",
-        "",
-        "https://www.jpost.com/israel-news/defense-news/article-917664"
        ]
       ]
      }
@@ -581,13 +578,29 @@
    {
     "k": "Trump'ı destekleyen",
     "n": "Trump'ı destekleyen muhafazakârlar",
-    "o": "Coulter: Trump çok iyi gidiyor, tek hatası İran savaşı.",
+    "o": "Hammer: Demokratlar Yüksek Mahkeme'yi yasayla değiştiremez.",
     "t": [
      {
+      "i": "adalet",
+      "h": "Demokratlar Yüksek Mahkeme'ye süre sınırı koyamaz",
+      "b": "ABD Yüksek Mahkemesi'nin dokuz üyesi ömür boyu görev yapıyor ve çoğunluk muhafazakârlarda. Demokrat senatör Elissa Slotkin, üyelerin görevini 18 yılla veya 75 yaşla sınırlayan bir yasa tasarısı sundu. Hammer'a göre tasarı yasalaşırsa üç muhafazakâr üye, John Roberts, Clarence Thomas ve Samuel Alito, yerlerine yenileri onaylanınca ayrılmak zorunda kalır.",
+      "p": "**Hammer**, tasarının anayasaya aykırı olduğunu savunuyor. Ona göre bir yargıç görevinden ancak Kongre'nin azil süreciyle alınabilir, süre sınırı için de anayasayı değiştirmek gerekir. Tasarının Senato'da takılacağını, geçse bile Trump'ın veto edeceğini düşünüyor. Slotkin'in bu adımı partisinin soluna hoş görünmek için attığını öne sürüyor.",
+      "y": [
+       [
+        "Kongre'deki Demokratlar Yüksek Mahkeme'ye savaş açmaya hazırlanıyor",
+        "Josh Hammer",
+        "Townhall",
+        "25 Aralık",
+        "",
+        "https://townhall.com/columnists/joshhammer/2026/12/25/democrats-in-congress-are-planning-to-wage-war-on-the-supreme-court-n2688673"
+       ]
+      ]
+     },
+     {
       "i": "genel",
-      "h": "Trump'ın ikinci dönemi başarılı, tek büyük hata İran savaşı",
-      "b": "ABD'de devlet, kadınlara ve azınlıklara ait şirketlere kamu işlerinde uzun yıllar öncelik tanıdı. Amaç geçmişteki ayrımcılığı gidermekti. Trump, Ocak 2025'te devletle iş yapan şirketlere yönelik bu tür zorunlulukları kaldırdı. Ekim 2025'te havalimanı işlerindeki benzer program da sona erdi.",
-      "p": "**Coulter**, Trump'ın başarılarını sıralayacağı bir yazı dizisine başlıyor. En çok bu öncelik programlarının kaldırılmasını övüyor, çünkü onları beyazlara karşı ayrımcılık sayıyor. İran savaşını ise açık bir hata olarak görüyor. Alaycı ve abartılı bir dil kullanıyor, bazı iddialarına dayanak göstermiyor.",
+      "h": "Trump dönemi iyi gidiyor, ama İran savaşında ayrışıyorlar",
+      "b": "Trump Ocak 2025'te yeniden başkan oldu. İlk işlerinden biri, kamu işlerinde kadınlara ve azınlıklara ait şirketlere öncelik tanıyan zorunlulukları kaldırmaktı. ABD, İsrail'le birlikte 28 Şubat 2026'da İran'a saldırdı ve temmuzdan beri donanmasıyla İran'ın petrol satışını engellemeye çalışıyor.",
+      "p": "**Coulter**, Trump'ın başarılarını sıralayacağı bir yazı dizisine başlıyor. En çok bu öncelik programlarının kaldırılmasını övüyor, çünkü onları beyazlara karşı ayrımcılık sayıyor. İran savaşını ise açık bir hata olarak görüyor. Alaycı ve abartılı bir dil kullanıyor, bazı iddialarına dayanak göstermiyor.\n**Hanson**, 2026'nın Demokratların ve medyanın anlattığından iyi geçtiğini savunuyor. Benzinin ucuzladığını, ekonominin üçüncü çeyrekte yüzde 4,3 büyüdüğünü yazıyor. İran'a uygulanan baskıyı ise başarı sayıyor. Rakamlarının çoğuna kaynak göstermiyor, enflasyon için de iki farklı oran veriyor.",
       "y": [
        [
         "Aramızda kalsın: Trump epey iyi gidiyor",
@@ -596,6 +609,14 @@
         "24 Aralık",
         "",
         "https://www.theamericanconservative.com/psst-trumps-been-pretty-great/"
+       ],
+       [
+        "2026 neden size anlatılandan daha iyi geçti?",
+        "Victor Davis Hanson",
+        "The Daily Signal",
+        "23 Aralık",
+        "",
+        "https://www.dailysignal.com/2026/12/23/hanson-why-2026-better-than-you-told/"
        ]
       ]
      },
@@ -620,22 +641,6 @@
         "23 Aralık",
         "",
         "https://www.theamericanconservative.com/mr-secretary-will-we-or-wont-we-attack-cuba/"
-       ]
-      ]
-     },
-     {
-      "i": "para",
-      "h": "Demokratların harcama planı hayatı ucuzlatmaz",
-      "b": "Demokratlar Kasım 2026 seçiminde seçmene hayat pahalılığını azaltma sözü verdi. 3 Ocak'ta Kongre'nin iki kanadında da çoğunluğu devralıyorlar.",
-      "p": "**Epstein**, Demokratların bu sözü tutamayacağını savunuyor. Ona göre parti, zaten parası yetmeyen sosyal yardım sistemine trilyonlarca dolarlık yeni harcama ekleyecek. Fiyatların 2021'den bu yana toplam yüzde 28 arttığını yazıyor ve bundan büyük ölçüde eski başkan Biden ile Demokratları sorumlu tutuyor.",
-      "y": [
-       [
-        "Demokratların ekonomi planları “ucuzluk” sözlerini boşa çıkaracak",
-        "Julian Epstein",
-        "New York Post",
-        "23 Aralık",
-        "Açıklama, gazetenin bülten özetinden derlendi.",
-        "https://nypost.com/2026/12/23/opinion/democrats-economic-schemes-will-shatter-affordability-vows/"
        ]
       ]
      }
@@ -688,18 +693,10 @@
      },
      {
       "i": 8,
-      "h": "Trump, Carroll davasında da Epstein dosyasında da sorumluluktan kaçıyor",
-      "b": "**Carroll davası:** Yazar E. Jean Carroll, Trump'ın 1990'larda bir mağazada kendisine cinsel saldırıda bulunduğunu söyledi. Trump bunu yalanlarken Carroll'ı hedef aldı. Jüri 2024'te bu sözleri iftira saydı ve Trump'ın Carroll'a 83,3 milyon dolar ödemesine karar verdi. Yüksek Mahkeme 16 Aralık'ta itirazı görüşmeyi kabul etti. Soru şu: Trump o sözleri başkanlık görevi gereği mi söyledi? Öyle sayılırsa Trump'ın yerine devlet davalı olur ve ceza düşebilir.\n**Epstein yasası:** Kongre, çocuklara cinsel istismardan suçlu Jeffrey Epstein hakkındaki belgelerin açıklanmasını zorlayan ikinci bir yasa çıkardı. Trump yasayı veto etti. Kongre 17 Aralık'ta, Cumhuriyetçilerin de oyuyla vetoyu geçersiz kıldı.",
-      "p": "**Williamson** ilk yazısında, iftiranın başkanlık görevi sayılmasını kabul etmiyor. Ona göre bu yapılırsa Carroll'a karşı söylenenlerden hiç kimse sorumlu olmayacak. İkinci yazısında, Epstein meselesinin Trump'ın kendi hareketini içeriden çökerttiğini savunuyor. Tartışmanın kökünde şu var: Trump 2024 kampanyasında belgelerin açıklanmasını desteklemişti, başkan olunca yasayı veto etti.",
+      "h": "Epstein dosyası Trump'ın hareketini içeriden çökertiyor",
+      "b": "Jeffrey Epstein, çocuklara cinsel istismardan suçlu bulunmuş bir finansçıydı. Kongre, onun hakkındaki belgelerin açıklanmasını zorlayan ikinci bir yasa çıkardı, Trump bu yasayı veto etti. Kongre 17 Aralık'ta, Cumhuriyetçilerin de oyuyla vetoyu geçersiz kıldı.",
+      "p": "**Williamson**, Epstein meselesinin Trump'ın kendi hareketini içeriden çökerttiğini savunuyor. Tartışmanın kökünde şu var: Trump 2024 kampanyasında belgelerin açıklanmasını desteklemişti, başkan olunca yasayı veto etti.",
       "y": [
-       [
-        "Trump'ın yalanları giderek daha aptalca",
-        "Kevin D. Williamson",
-        "The Dispatch",
-        "18 Aralık",
-        "Ücretli yazı; açıklama, girişinden ve haberlerden derlendi.",
-        "https://thedispatch.com/article/trump-carroll-immunity-supreme-court/"
-       ],
        [
         "Epstein, Trump'ın kusursuz ve kaçınılmaz belası",
         "Kevin D. Williamson",
@@ -715,53 +712,21 @@
    {
     "k": "Demokratlara yakın",
     "n": "Demokratlara yakın yazarlar",
-    "o": "Trump'la uzlaşmayın, veto etmek zorunda bırakın.",
+    "o": "Krugman: Çip satışını Trump'a bırakmayın, yasayla sınırlayın.",
     "t": [
      {
-      "i": 10,
-      "h": "Demokratlar Trump'la uzlaşmasın, onu köşeye sıkıştırsın",
-      "b": "Demokratlar 3 Ocak'ta Kongre'nin iki kanadında da çoğunluğu devralıyor, ama istedikleri yasayı çıkarmalarının önünde iki engel var. Birincisi Trump'ın vetosu: Bunu aşmak için üçte iki oy gerekiyor, Demokratların tek başına o kadar oyu yok. İkincisi Senato kuralı: 100 üyeden 60'ı “artık oylayalım” demedikçe çoğu yasa oylamaya gelemiyor. Bu yüzden parti, Trump'la uzlaşmakla ona meydan okumak arasında seçim yapmak zorunda.",
-      "p": "**İkisi de çatışma diyor.** Önerdikleri yol aynı: 60 oy engelini kaldırın, halkın sevdiği yasaları çıkarın, Trump veto etsin, 2028'de seçmene bunu anlatın.\n**Reich** herkese devlet sağlık sigortası ve milyarderlere servet vergisi istiyor. Uyarısı, veto varken seçmene “hemen değiştireceğiz” diye söz verilmemesi.\n**Rubin** gümrük vergisi ve savaş yetkisinin başkandan Kongre'ye geri alınmasını, göçmenlik polisi ICE'ın bütçesinin kesilmesini ve Savunma, Adalet ve Sağlık bakanlarının azledilmesini istiyor.",
+      "i": "ticaret",
+      "h": "Çip satışına yasak gelsin, Trump'ın insafına kalmasın",
+      "b": "Gelişmiş çipler yapay zekâda ve silahlarda kullanılıyor. Kongre, bu çiplerin yurt dışına satışını sıkı kurallara bağlayan bir yasayı kabul etti. Temsilciler Meclisi 21 Aralık'ta 331'e 0 oy verdi, Senato'da da itiraz çıkmadı. Trump, yasanın çip şirketlerinin hisselerini düşüreceğini ve büyük bir ticaret savaşı çıkarabileceğini söylüyor.",
+      "p": "**Krugman**, yasayı fazla sert buluyor, özellikle müttefiklere kural dayatmasını eleştiriyor. Yine de hemen yürürlüğe konmasını, sonra düzeltilmesini istiyor. Gerekçesi şu: Trump yönetimi, siyasi bağlantısı güçlü şirketlerin zararına olacak kısıtlamaları uygulamıyor. Bunun sonucunda Nvidia çiplerinin İran'a kadar ulaştığını yazıyor. Trump veto ederse Kongre'nin vetoyu aşmasını istiyor. Çin'in, sanayide kullanılan nadir metallerin satışını kısarak karşılık vermesini bekliyor.",
       "y": [
        [
-        "Demokrasi için hediye listesi",
-        "Jennifer Rubin",
-        "The Contrarian",
-        "21 Aralık",
-        "",
-        "https://www.contrariannews.org/p/a-gift-list-for-democracy"
-       ],
-       [
-        "Pazar düşüncesi: Önümüzdeki savaş",
-        "Robert Reich",
-        "Substack",
-        "13 Aralık",
-        "",
-        "https://robertreich.substack.com/p/sunday-thought-the-war-ahead"
-       ],
-       [
-        "Demokratlar: Fazla söz vermeyin",
-        "Robert Reich",
-        "Substack",
-        "23 Kasım",
-        "",
-        "https://robertreich.substack.com/p/democrats-dont-overpromise"
-       ]
-      ]
-     },
-     {
-      "i": 11,
-      "h": "İnşaatı faiz değil, yapay zekâ yatırımları vuruyor",
-      "b": "ABD Merkez Bankası 9 Aralık'ta faizi çeyrek puan artırdı. Trump ise faizin hızla düşürülmesini istiyor. Konut ve fabrika inşaatındaki gerilemeden yüksek faizi, yani Merkez Bankası'nı sorumlu tutuyor.",
-      "p": "**Krugman** Trump'a katılmıyor. Ekim 2024'ten bu yana konut inşaatı yaklaşık %13, fabrika inşaatı yaklaşık %40 düşmüş, veri merkezi inşaatı %153 artmış. Ona göre veri merkezleri yatırımı kendine çekiyor, diğer sektörlere yer kalmıyor; fabrikalardaki düşüşte Trump'ın gümrük vergileri de etkili.",
-      "y": [
-       [
-        "Yapay zekâ Amerika'nın geri kalanına yer bırakmıyor",
+        "Çipler yüzünden ortalık karıştı",
         "Paul Krugman",
         "Substack",
-        "9 Aralık",
+        "23 Aralık",
         "",
-        "https://paulkrugman.substack.com/p/crowding-out-america"
+        "https://paulkrugman.substack.com/p/the-chips-have-hit-the-fan"
        ]
       ]
      },
@@ -780,13 +745,29 @@
         "https://www.contrariannews.org/p/words-and-phrases-8f2"
        ]
       ]
+     },
+     {
+      "i": 10,
+      "h": "Demokratlar Trump'la uzlaşmasın, onu köşeye sıkıştırsın",
+      "b": "Demokratlar 3 Ocak'ta Kongre'nin iki kanadında da çoğunluğu devralıyor, ama istedikleri yasayı çıkarmalarının önünde iki engel var. Birincisi Trump'ın vetosu: Bunu aşmak için üçte iki oy gerekiyor, Demokratların tek başına o kadar oyu yok. İkincisi Senato kuralı: 100 üyeden 60'ı “artık oylayalım” demedikçe çoğu yasa oylamaya gelemiyor. Bu yüzden parti, Trump'la uzlaşmakla ona meydan okumak arasında seçim yapmak zorunda.",
+      "p": "**Rubin** uzlaşma değil çatışma istiyor: Senato'daki 60 oy engeli kaldırılsın, halkın sevdiği yasalar çıkarılsın, Trump veto ederse seçmen bunu görsün. Gümrük vergisi ve savaş yetkisinin başkandan Kongre'ye geri alınmasını, göçmenlik polisi ICE'ın bütçesinin kesilmesini ve Savunma, Adalet ve Sağlık bakanlarının azledilmesini istiyor.",
+      "y": [
+       [
+        "Demokrasi için hediye listesi",
+        "Jennifer Rubin",
+        "The Contrarian",
+        "21 Aralık",
+        "",
+        "https://www.contrariannews.org/p/a-gift-list-for-democracy"
+       ]
+      ]
      }
     ]
    },
    {
     "k": "Sol kanat",
     "n": "Demokratların solu",
-    "o": "Sağlıkta herkese devlet sigortası, ücrette 25 dolar taban.",
+    "o": "Kornbluh: Küba'ya müdahalenin hukuki dayanağı yok.",
     "t": [
      {
       "i": "saglik",
@@ -817,6 +798,22 @@
         "23 Aralık",
         "",
         "https://www.thenation.com/article/politics/democrats-minimum-wage-affordability-crisis/"
+       ]
+      ]
+     },
+     {
+      "i": "savas",
+      "h": "Küba tehdit değil, müdahale için hukuki dayanak yok",
+      "b": "ABD özel kuvvetleri Ocak 2026'da Venezuela'ya baskın yapıp ülkenin lideri Maduro'yu devirdi. ABD o zamandan beri Küba'ya giden yakıtı da engelliyor. Trump, Küba'da iki yıl içinde “çok çarpıcı ve olumlu” bir şey olacağını, bunun daha erken de gerçekleşebileceğini söyledi.",
+      "p": "**Kornbluh**, Küba'nın ABD için bir güvenlik tehdidi olmadığını, bu yüzden askerî müdahalenin hukuki dayanağı bulunmadığını savunuyor. Dışişleri Bakanı Marco Rubio, Küba'da serbest seçim yapılmamasını gerekçe gösteriyor. Yazara göre bu bir bahane, asıl amaç Küba ekonomisini denetim altına almak. Ablukanın halkı ağır sıkıntıya soktuğunu yazıyor, baskı yerine ilişkilerin düzeltilmesini istiyor.",
+      "y": [
+       [
+        "Trump, Küba'ya saldırı tehdidini büyütüyor",
+        "Peter Kornbluh",
+        "The Nation",
+        "22 Aralık",
+        "",
+        "https://www.thenation.com/article/world/trump-cuba-regime-change-war/"
        ]
       ]
      }
