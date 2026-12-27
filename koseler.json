@@ -4,8 +4,38 @@
    {
     "k": "Hükümete yakın",
     "n": "Hükümete yakın muhafazakârlar",
-    "o": "Selvi: YENİ Parti'de adaylık hesabı karıştı.",
+    "o": "Ersanel: Türkiye üç büyük güç arasında taraf seçmemeli.",
     "t": [
+     {
+      "i": "dunya",
+      "h": "2027'yi ABD, Rusya ve Çin belirler, Türkiye taraf seçmesin",
+      "p": "**Ersanel**, 2027'nin yönünü ABD, Rusya ve Çin liderlerinin bir araya gelmesinin belirleyeceğini düşünüyor. Üçünün her konuda anlaşmayacağını, rekabetin süreceğini de ekliyor. Trump yönetiminin Ukrayna konusundaki dilini Rusya'nın diline yakın buluyor, Avrupa'nın hayal kırıklığı yaşadığını yazıyor. Ona göre Türkiye gibi ülkelerin yapacağı en büyük hata, bu üç güçten birini açıkça tercih etmek.",
+      "y": [
+       [
+        "Sığ stratejistler için 2027'nin kör değneği",
+        "Nedret Ersanel",
+        "Yeni Şafak",
+        "26 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/nedret-ersanel/sig-stratejistler-icin-2027nin-kor-degnegi-4886114"
+       ]
+      ]
+     },
+     {
+      "i": "genel",
+      "h": "Üretimin büyümesi için kayıtlı göçmen işçi gerekiyor",
+      "p": "**Kılıçarslan**, Göç İdaresi'nin raporunu aktarıyor: Türkiye'de 3 milyon 630 bin göçmen var, bunların yaklaşık 2,2 milyonu geçici koruma altındaki Suriyeliler. Yazarın kendi görüşü şu: Üretimin rekabet gücüyle büyümesi için göçmenlerin nüfustaki payı yüzde 8 dolayında olmalı. Evde bakım, kırsal işler ve inşaat gibi yerli işçinin yetmediği alanlarda denetimli ve kayıtlı göçmen çalıştırılmasını öneriyor. İçişleri Bakanı Mustafa Çiftçi dönemindeki göç yönetimini başarılı buluyor.",
+      "y": [
+       [
+        "Türkiye'nin göçmenleri: Avantajlar, dezavantajlar",
+        "İsmail Kılıçarslan",
+        "Yeni Şafak",
+        "26 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/ismail-kilicarslan/turkiyenin-gocmenleri-avantajlar-dezavantajlar-4886093"
+       ]
+      ]
+     },
      {
       "i": "secim",
       "h": "İmamoğlu aday olamazsa YENİ Parti kimi çıkaracak?",
@@ -20,64 +50,41 @@
         "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/yeni-partide-cumhurbaskanligi-hesaplari-karisti-43426143"
        ]
       ]
-     },
-     {
-      "i": "dunya",
-      "h": "İsrail'in yeni başbakanı yumuşak konuşuyor, sahada durum aynı",
-      "p": "**Bostan**, Eisenkot'un dilinin Netanyahu'dan yumuşak olduğunu, ama İsrail'in ana stratejisinin değişmediğini savunuyor. Batı Şeria'da yeni konutların önünün açılmasını, Suriye ve Lübnan'ın güneyinde süren saldırıları örnek gösteriyor. Avrupa Birliği'nin İsrail'le ilişkileri düzeltmekte acele etmesinin İsrail'i cesaretlendirebileceğini yazıyor. Türkiye-İsrail ilişkilerinin şimdilik daha fazla gerilmesini beklemiyor, hızlı bir düzelmeyi de gerçekçi bulmuyor.",
-      "y": [
-       [
-        "Şu İsrail meselesini yeniden konuşalım",
-        "Yahya Bostan",
-        "Yeni Şafak",
-        "25 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/yahya-bostan/su-israil-meselesini-yeniden-konusalim-4885883"
-       ]
-      ]
-     },
-     {
-      "i": 1,
-      "h": "Fon vurgunu: Para nereye gitti, denetim nerede aksadı?",
-      "p": "Hükümete yakın iki yazar da yanıt vermeden soru soruyor.\n**Böhürler**, bütçe görüşmelerinde fon konusunun öne çıktığını yazıyor. Denetimin hangi aşamada aksadığını ve bunun vatandaşa maliyetini soruyor.\n**Likoğlu**, iddianamelerin yaklaştığını belirtip paranın İngiltere'ye nasıl gittiğini ve buna kimin kefil olduğunu soruyor. Kanıt sunmuyor.",
-      "y": [
-       [
-        "“Bütçe” ve magazin",
-        "Ayşe Böhürler",
-        "Yeni Şafak",
-        "24 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/ayse-bohurler/butce-ve-magazin-4885583"
-       ],
-       [
-        "Fon vurgunu 2018'in intikamı mı?",
-        "Hüseyin Likoğlu",
-        "Yeni Şafak",
-        "23 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/huseyin-likoglu/fon-vurgunu-2018in-intikami-mi-4885248"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "İktidara mesafeli",
     "n": "İktidara mesafeli muhafazakârlar",
-    "o": "Bayramoğlu: Türkiye, Erdoğan dönemini nasıl hatırlayacak?",
+    "o": "Mikdat Karaalioğlu: Muhalefet çözüm önerisi de üretmeli.",
     "t": [
      {
-      "i": "genel",
-      "h": "Devlet geçmişi bastırsa da toplum sonunda hatırlar",
-      "p": "**Bayramoğlu**, bir ülkenin ne kadar demokratik olduğunun, hatırladığı geçmiş ile gerçekte yaşananlar arasındaki mesafeden anlaşıldığını yazıyor. Örneği 1916 Ankara yangını: Tarihçi **Ali Birinci**'nin, Ermeni ve Rum mahallelerinin tümüyle yandığı, Müslüman mahallelerinin görece az zarar gördüğü yönündeki tespitini aktarıyor. Yazar, yangınların etnik ve dinsel temizlik için kullanılmış olabileceğini ve bunun bilinmesi gerektiğini savunuyor. Yazıyı, Erdoğan döneminin ileride nasıl hatırlanacağını sorarak bitiriyor.",
+      "i": "meclis",
+      "h": "Muhalefet yalnızca iktidarın nasıl değişeceğini konuşmasın",
+      "p": "**Mikdat Karaalioğlu**, Özbekistan'dan Suudi Arabistan'a, Azerbaycan'dan Irak'a kadar çevredeki birçok ülkenin büyük bir dönüşüm yaşadığını, Türkiye'nin iç siyasetinin ise dar bir gündeme sıkıştığını savunuyor. Muhalefetin çözüm önerisi getirmesini ve siyasi risk almasını istiyor. Muhalif yazarları da Erdoğan eleştirisinin ötesine geçmeye çağırıyor. Hukuk ihlallerini ve yolsuzluğu görmezden gelmediğini belirtiyor.",
       "y": [
        [
-        "Toplum hatırlar",
-        "Ali Bayramoğlu",
+        "Komşular dönüşürken Türkiye'nin iç siyaset patinajı",
+        "Mikdat Karaalioğlu",
         "Karar",
-        "24 Aralık",
+        "27 Aralık",
         "",
-        "https://www.karar.com/yazarlar/ali-bayramoglu/toplum-hatirlar-1610313"
+        "https://karar.com/yazarlar/mikdat-karaalioglu/komsular-donusurken-turkiyenin-ic-siyaset-patinaji-1610347"
+       ]
+      ]
+     },
+     {
+      "i": "genel",
+      "h": "2026 geçen yıla benzedi, kriz hayatın normali oldu",
+      "p": "**Mustafa Karaalioğlu**, ekonomik krizin sekiz yılı aştığını ve toplumun buna alıştırıldığını savunuyor. Enflasyon yıla yüzde 30'la başladı, yüzde 30'la bitiyor. Fon vurgunundaki kayıp için YENİ Parti Genel Başkan Yardımcısı Serkan **Özcan**'ın 6,7 trilyon liralık hesabını aktarıyor. Muhalif isimlerin tutukluluğunu siyaseti yargı eliyle biçimlendirme çabası sayıyor. Ona göre amaç, daha azına razı olan bir toplum yaratmak, çıkış yolu ise sandık.",
+      "y": [
+       [
+        "Ne kadar çok geçen seneye benziyor, değil mi?",
+        "Mustafa Karaalioğlu",
+        "Karar",
+        "26 Aralık",
+        "",
+        "https://www.karar.com/yazarlar/mustafa-karaalioglu/ne-kadar-cok-gecen-seneye-benziyor-degil-mi-1610339"
        ]
       ]
      },
@@ -103,29 +110,44 @@
         "https://www.karar.com/yazarlar/akif-beki/vurgunculari-korumanin-sanal-bahisle-mucadeleye-etkisi-1610320"
        ]
       ]
-     },
-     {
-      "i": "secim",
-      "h": "Seçim 2027'de değil, Nisan 2028'de olur",
-      "p": "**Sert**, erken seçim beklemiyor. Ona göre Erdoğan elindeki yönetme yetkisini riske atmak istemez, geçmişteki erken seçimler de hep bir zorunluluktan doğdu. Yine de emekliler arasında ciddi destek kaybı olduğunu, Erdoğan'ın onların durumunu düzeltmek için 2027'nin sonunu beklemeyebileceğini yazıyor. Seçim 2028'de yapılsa bile 2027'deki her kararın sandık hesabıyla değerlendirileceğini düşünüyor.",
-      "y": [
-       [
-        "Asgari ücret ve seçim takvimi",
-        "Osman Sert",
-        "Karar",
-        "24 Aralık",
-        "",
-        "https://www.karar.com/yazarlar/osman-sert1/asgari-ucret-ve-secim-takvimi-1610319"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Laik muhalefet",
     "n": "Laik muhalefet",
-    "o": "Balbay: Fon soruşturmasında bir “Kavcıoğlu listesi” konuşuluyor.",
+    "o": "İnce: Sorun anayasada değil, ülkeyi yöneten kadroda.",
     "t": [
+     {
+      "i": "adalet",
+      "h": "Sorun anayasa değil, ülkeyi yöneten kadro",
+      "p": "**İnce**, yeni anayasa isteğine karşı çıkıyor. AKP'nin 24 yıllık iktidarındaki başarısızlığı anayasaya değil, kadronun yetersizliğine ve yolsuzluklara bağlıyor. Ona göre iyi yöneticiler kötü bir anayasayla da demokratik bir ülke yönetebilir. 1982 Anayasası'nın sivil siyaseti ve dinî görünürlüğü kısıtlamak için yazıldığı görüşünü aktarıyor ve bunu yalan sayıyor. Laikliğin yeniden tanımlanması isteğine de karşı.",
+      "y": [
+       [
+        "Yeni anayasa dalaveresi",
+        "Özdemir İnce",
+        "Cumhuriyet",
+        "27 Aralık",
+        "",
+        "https://www.cumhuriyet.com.tr/yazarlar/ozdemir-ince/yeni-anayasa-dalaveresi-2568349"
+       ]
+      ]
+     },
+     {
+      "i": "genel",
+      "h": "Silahlı örgütlerden barış öğrenilmez",
+      "p": "**Kalkandelen**, Fethullah Gülen'in yeğeni **Ebuseleme Gülen**'in son videosunu ele alıyor. Yeğenin devletle barışmak istediğini ve bildiklerini yetkililerle paylaşmaya hazır olduğunu söylediğini aktarıyor. Yazar bunu, PKK için konuşulan affın bir benzerini FETÖ'den ayrıldığını söyleyenler için de istemek olarak yorumluyor. PKK'nın ve Öcalan'ın barış söylemini de reddediyor: Ona göre silahlı bir örgütten barış öğrenilmez.",
+      "y": [
+       [
+        "Silahlı terör örgütleri ve barış!",
+        "Zülal Kalkandelen",
+        "Cumhuriyet",
+        "27 Aralık",
+        "",
+        "https://cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/silahli-teror-orgutleri-ve-baris-2568351"
+       ]
+      ]
+     },
      {
       "i": 4,
       "h": "Fon vurgununda sorumlular açıklanmıyor",
@@ -156,79 +178,27 @@
         "https://cumhuriyet.com.tr/yazarlar/baris-terkoglu/dur-soyguncu-bilmeden-caldigin-bu-toprak-2566665"
        ]
       ]
-     },
-     {
-      "i": "dunya",
-      "h": "Trump'ın Erdoğan sözü, AKP'nin dış politikasını doğruluyor",
-      "p": "Trump, İsrail Başbakanı Eisenkot'la görüştükten sonra Erdoğan'ın “İsrail'in tarafında” olduğunu söyledi.\n**Öymen**'e göre bu söz zaten bilinen bir gerçeği doğruluyor. AKP'nin yıllardır ABD'nin çıkarına uygun bir dış politika izlediğini savunuyor ve örnek olarak 14 madde sıralıyor. Bunların arasında İsveç ve Finlandiya'nın NATO üyeliği ile PKK'yla yürütülen süreç de var. Maddeler yazarın kendi yorumu, yazıda kaynak göstermiyor.",
-      "y": [
-       [
-        "Erdoğan ve İsrail",
-        "Örsan K. Öymen",
-        "Cumhuriyet",
-        "26 Aralık",
-        "",
-        "https://www.cumhuriyet.com.tr/yazarlar/orsan-k-oymen/erdogan-ve-israil-2568130"
-       ]
-      ]
-     },
-     {
-      "i": "meclis",
-      "h": "Erdoğan'ın “organik muhalefet” dediği Kılıçdaroğlu mu?",
-      "p": "**Erdoğan**, 23 Aralık'ta AK Parti grubunda 2026'nın “proje muhalefet” yerine “organik bir muhalefet” oluşmasında dönüm noktası olduğunu söyledi.\n**Zeyrek**, bu sözle Kılıçdaroğlu'nun kastedildiğini düşünüyor. Ona göre CHP'deki değişim kendiliğinden olmadı, kurultayı geçersiz sayan tartışmalı yargı kararıyla (“mutlak butlan”) yaratıldı. Erdoğan'ın geçmişte Kılıçdaroğlu için kullandığı ağır sözleri yıl yıl sıralıyor ve bu nitelemeye önce Kılıçdaroğlu'nun itiraz etmesi gerektiğini yazıyor.",
-      "y": [
-       [
-        "Organik muhalefet!",
-        "Deniz Zeyrek",
-        "Nefes",
-        "25 Aralık",
-        "",
-        "https://www.nefes.com.tr/yazarlar/deniz-zeyrek/organik-muhalefet-173413"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Milliyetçiler",
     "n": "Milliyetçiler",
-    "o": "Bulut: Delil yoksa casusluk davasında tutukluluk neden sürüyor?",
+    "o": "Ercilasun soruyor: Süreç kiminle ve neden yürütülüyor?",
     "t": [
-     {
-      "i": "adalet",
-      "h": "Casusluk davasında delil yoksa tutukluluk neden sürüyor?",
-      "p": "Casusluk davasında mahkeme, 14 aydır tutuklu olan gazeteci Merdan Yanardağ'ı ev hapsi şartıyla tahliye etti. Ekrem İmamoğlu, Necati Özkan ve Hüseyin Gün'ün tutukluluğu sürüyor, dava 16 Mart 2027'ye ertelendi.\n**Bulut**, delil gösterilmeden insanların casuslukla suçlandığını savunuyor. TELE1'e el konmasının yol açtığı zararı kimin gidereceğini soruyor. Beraatle biten Askerî Casusluk davasını da hatırlatıyor.",
-      "y": [
-       [
-        "Hani adalet mülkün temeliydi?",
-        "Arslan Bulut",
-        "Yeniçağ",
-        "25 Aralık",
-        "",
-        "https://www.yenicaggazetesi.com/hani-adalet-mulkun-temeliydi-1099883h.htm"
-       ]
-      ]
-     },
-     {
-      "i": "ticaret",
-      "h": "Avrupa kapıyı daraltıyorsa çare kendi üretimimiz",
-      "p": "AB, desteklerde Avrupa üretimi ürünlere öncelik veren “Made in Europe” kuralını hazırlıyor.\n**Çelik**, bunun Türkiye'deki bazı üretimleri destek dışında bırakabileceğini yazıyor. Ona göre başka ülkelere ekonomik bağımlılık siyasette de hareket alanını daraltıyor. Avrupa'yla ilişkiyi koparmayı değil, bilim, teknoloji ve sanayiyle bu ilişkide ağırlık kazanmayı savunuyor.",
-      "y": [
-       [
-        "Ekonomik bağımlılık ve toplumsal özgüven",
-        "İsmail Mertcan Çelik",
-        "Yeniçağ",
-        "24 Aralık",
-        "",
-        "https://www.yenicaggazetesi.com/ekonomik-bagimlilik-ve-toplumsal-ozguven-1099749h.htm"
-       ]
-      ]
-     },
      {
       "i": "diplomasi",
       "h": "Süreç milliyetçileri ikiye böldü",
-      "p": "MHP çizgisindeki Türkgün süreci savunuyor, Yeniçağ yazarları karşı çıkıyor.\n**Çiçek**, İYİ Parti'nin sürece itirazını ikiyüzlülük sayıyor ve partinin geçmişte HDP ile ittifak yaptığını öne sürüyor.\n**Aksoy**, sürecin Türkiye'nin değil ABD'nin çıkarına işlediğini iddia ediyor ve çerçeve yasaya “ihanet yasası” diyor.\n**Türk**, Dervişoğlu'nun Bahçeli ile selamlaşmasını eleştirenlere karşı çıkıyor: Selam vermek teslim olmak değildir.",
+      "p": "MHP çizgisindeki Türkgün süreci savunuyor, Yeniçağ'dan Ercilasun karşı çıkıyor.\n**Ercilasun**, DEM Parti Eş Genel Başkanı Tuncer **Bakırhan**'ın aralık başındaki sözünü aktarıyor: “Vallahi bu devlet bizi yenseydi bu masa kurulmazdı.” Buradan yola çıkıp sürecin, devlet PKK'yı yenemediği için mi yürütüldüğünü soruyor. Öcalan'a siyasi statü verilmesini kabul edilemez buluyor.\n**Çiçek**, İYİ Parti'nin sürece itirazını ikiyüzlülük sayıyor ve partinin geçmişte HDP ile ittifak yaptığını öne sürüyor.\n**Türk**, Dervişoğlu'nun Bahçeli ile selamlaşmasını eleştirenlere karşı çıkıyor: Selam vermek teslim olmak değildir.",
       "y": [
+       [
+        "Efendiler! Nereye gidiyorsunuz?",
+        "Ahmet B. Ercilasun",
+        "Yeniçağ",
+        "27 Aralık",
+        "",
+        "https://www.yenicaggazetesi.com/yenicag-yazari-ahmet-bican-ercilasun-yazdi-efendiler-nereye-gidiyorsunuz-1100138h.htm"
+       ],
        [
         "Dert başka, niyet bambaşka!",
         "Yıldıray Çiçek",
@@ -236,14 +206,6 @@
         "22 Aralık",
         "",
         "https://www.turkgun.com/kose-yazisi/201182/dert-baska-niyet-bambaska"
-       ],
-       [
-        "Amerika batarken, bizi de götürmek istiyor!!",
-        "İlay Aksoy",
-        "Yeniçağ",
-        "21 Aralık",
-        "",
-        "https://www.yenicaggazetesi.com/yenicag-yazari-ilay-aksoy-yazdi-amerika-batarken-bizi-de-goturmek-istiyor-1099329h.htm"
        ],
        [
         "Selam vermek teslim olmak değildir",
@@ -254,14 +216,90 @@
         "https://www.yenicaggazetesi.com/ismail-turk-yazdi-selam-vermek-teslim-olmak-degildir-1099406h.htm"
        ]
       ]
+     },
+     {
+      "i": "adalet",
+      "h": "Hukuk bozulursa devlet yıkılır, töreyi yeniden kurmalı",
+      "p": "**Bulut**, eski Türk geleneğindeki “İl gider, töre kalır” sözünü hatırlatıyor. Töreyi, devlet elden gitse bile milleti ayakta tutan hukuk ve ahlak kuralları olarak tanımlıyor. Son çeyrek yüzyılda milleti ve devleti yıkmaya çalışan bir anlayışın ülkeye egemen olduğunu öne sürüyor, fon vurgununu ve yeni anayasa ısrarını buna bağlıyor. Yargıtay Onursal Başkanı Sami **Selçuk**'un notunu da aktarıyor: Selçuk'a göre “Adalet mülkün temelidir” sözünün doğrusu “Adalet, toplum düzeninin temelidir” olmalı.",
+      "y": [
+       [
+        "Türk töresini yeniden kurmak",
+        "Arslan Bulut",
+        "Yeniçağ",
+        "26 Aralık",
+        "",
+        "https://www.yenicaggazetesi.com/turk-toresini-yeniden-kurmak-1100008h.htm"
+       ]
+      ]
+     },
+     {
+      "i": "secim",
+      "h": "Belediyede partiye değil, yapılan hizmete bakın",
+      "p": "**Çiçek**, belediye başkanlarının siyasi sözleriyle değil hizmetleriyle değerlendirilmesini istiyor. CHP'nin İzmir'de yıllardır hizmetle değil kutuplaşmayla seçim kazandığını öne sürüyor. Özgür **Özel**'in İzmir'i “rekorla geri alacağız” sözüne karşı çıkıyor ve İzmirlileri parti bağlılığıyla değil hizmete bakarak oy vermeye çağırıyor.",
+      "y": [
+       [
+        "Halka hizmet etmeyeni seçmeyin, hizmet edeni baş tacı edin!",
+        "Yıldıray Çiçek",
+        "Türkgün",
+        "25 Aralık",
+        "",
+        "https://www.turkgun.com/kose-yazisi/201192/halka-hizmet-etmeyeni-secmeyin-hizmet-edeni-bas-taci-edin"
+       ]
+      ]
      }
     ]
    },
    {
     "k": "Ekonomi",
     "n": "Ekonomi",
-    "o": "Vergide iki şikâyet: Yük adil dağılmıyor, kurallar da belirsiz.",
+    "o": "Berkan: Dolar kuru seçime kadar tutulur, sonra sıçrar.",
     "t": [
+     {
+      "i": "para",
+      "h": "Kur seçime kadar baskılanır, sonra sıçrar",
+      "p": "Hazine ve Maliye Bakanı Mehmet **Şimşek**, CNN Türk'te “Kurda sıçrama iddiasının ekonomik temeli yok” dedi.\n**Berkan** aynı görüşte değil. Ona göre iktidar, dolar kurunu seçime kadar enflasyonun altında tutmaya çalışacak, sonunda sert bir kur artışı yaşanacak. Şimşek'in, önceki bakan Nurettin Nebati'ye benzemeye başladığını savunuyor. Bu bir öngörü. Yazar, analist Ahmet Baran **Çekim**'in Merkez Bankası'nın döviz açığının 2027'de büyüyebileceğini gösteren hesabını aktarıyor.",
+      "y": [
+       [
+        "Mehmet Şimşek'in Nurettin Nebati'leşmesi",
+        "İsmet Berkan",
+        "Karar",
+        "26 Aralık",
+        "",
+        "https://www.karar.com/yazarlar/ismet-berkan/mehmet-simsekin-nurettin-nebatilesmesi-1610336"
+       ]
+      ]
+     },
+     {
+      "i": "faiz",
+      "h": "Enflasyon yüzde 30'da takıldı, sorunlar 2027'ye kalıyor",
+      "p": "Kasımda yıllık enflasyon yüzde 30,08 oldu.\n**Yılmaz**, hükümete yakın Yeni Şafak'ta 2026 hedeflerinin büyük ölçüde tutmadığını yazıyor. Nedenleri şöyle sıralıyor: İran savaşı, CHP kurultayı için verilen “mutlak butlan” kararı ve fon krizi. 2027'de de enflasyonun yüzde 20'nin altına inmesini zor görüyor, faiz inse bile kredilerin yılın ilk yarısında ucuzlamasını beklemiyor.\n**Aktaş**, 2027 sonu için öngörülen yüzde 21'e inmenin kolay olmadığını yazıyor. Merkez Bankası'nın aralık anketinde piyasa uzmanları yüzde 24, şirketler yüzde 31,5, vatandaşlar yüzde 43 bekliyor.\n**Bakır** hedefle sonucu karşılaştırıyor: 2026 için hedef yüzde 16'ydı. İş aramaktan vazgeçenleri ve az çalışanları da sayan geniş işsizlik yüzde 31,6.",
+      "y": [
+       [
+        "2026 biterken",
+        "Levent Yılmaz",
+        "Yeni Şafak",
+        "26 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/levent-yilmaz/2026-biterken-4886107"
+       ],
+       [
+        "Ne enflasyon düşüyor ne enflasyon tahmini",
+        "Alaattin Aktaş",
+        "Ekonomim",
+        "25 Aralık",
+        "",
+        "https://www.ekonomim.com/kose-yazisi/ne-enflasyon-dusuyor-ne-enflasyon-tahmini/939672"
+       ],
+       [
+        "Ekonomide zor yıl: 2026",
+        "Naki Bakır",
+        "Dünya",
+        "23 Aralık",
+        "",
+        "https://dunya.com/kose-yazisi/ekonomide-zor-yil-2026/851871"
+       ]
+      ]
+     },
      {
       "i": "gelir",
       "h": "Vergi yükü adil dağılmıyor, kurallar da belirsiz",
@@ -294,40 +332,9 @@
       ]
      },
      {
-      "i": "faiz",
-      "h": "Enflasyon yüzde 30'da takıldı, 2027 hedefi zor",
-      "p": "Kasımda yıllık enflasyon yüzde 30,08 oldu.\n**Aktaş**, 2027 sonu için öngörülen yüzde 21'e inmenin kolay olmadığını yazıyor. Merkez Bankası'nın aralık anketinde piyasa uzmanları yüzde 24, şirketler yüzde 31,5, vatandaşlar yüzde 43 bekliyor. Gerçeğe en çok şirketlerin yaklaştığını söylüyor. Seçim yaklaşırken faiz politikasının gevşemesini de olası görüyor.\n**Karagöl**, hükümete yakın Yeni Şafak'ta dış etkenleri öne çıkarıyor: İran savaşı ve Hürmüz krizi enerjiyi, ardından ulaşım ve gıdayı pahalandırdı. Ekonominin 25 çeyrektir aralıksız büyüdüğünü hatırlatıyor.\n**Bakır** ise hedefle sonucu karşılaştırıyor: 2026 için hedef yüzde 16'ydı. İş aramaktan vazgeçenleri ve az çalışanları da sayan geniş işsizlik yüzde 31,6.",
-      "y": [
-       [
-        "Ne enflasyon düşüyor ne enflasyon tahmini",
-        "Alaattin Aktaş",
-        "Ekonomim",
-        "25 Aralık",
-        "",
-        "https://www.ekonomim.com/kose-yazisi/ne-enflasyon-dusuyor-ne-enflasyon-tahmini/939672"
-       ],
-       [
-        "2026 yılının ekonomik karnesi",
-        "Erdal Tanas Karagöl",
-        "Yeni Şafak",
-        "24 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/erdal-tanas-karagol/2026-yilinin-ekonomik-karnesi-4885571"
-       ],
-       [
-        "Ekonomide zor yıl: 2026",
-        "Naki Bakır",
-        "Dünya",
-        "23 Aralık",
-        "",
-        "https://dunya.com/kose-yazisi/ekonomide-zor-yil-2026/851871"
-       ]
-      ]
-     },
-     {
-      "i": "gelir",
-      "h": "İşveren daha çok ödüyor, işçinin eline geçmiyor",
-      "p": "**Aydın**, asgari ücretin işverene maliyeti ile işçinin eline geçen para arasındaki farkın açıldığını hesaplıyor. Nedeni sigorta primleri: İmalat dışındaki işverenin prim yükü 2023'te brüt ücretin yüzde 17,5'iydi, 2026'da yüzde 21,75'e çıktı. Eski oranlar geçerli olsaydı, işveren aynı parayı öderken net ücret 36.521 değil 37.842 lira olurdu. Ona göre aradaki fark kamunun kaynak ihtiyacına gidiyor.",
+      "i": "para",
+      "h": "Asgari ücret zammı kaybı geri verdi, erime yine başlayacak",
+      "p": "Yeni asgari ücret yüzde 30 artışla belirlendi.\n**Aydın**, işverenin ödediği ile işçinin eline geçen arasındaki farkın açıldığını hesaplıyor. Nedeni sigorta primleri: İmalat dışındaki işverenin prim yükü 2023'te brüt ücretin yüzde 17,5'iydi, 2026'da yüzde 21,75'e çıktı. Eski oranlar geçerli olsaydı net ücret 36.521 değil 37.842 lira olurdu.\n**Eğilmez**, yeni ücretin ocaktan itibaren erimeye başlayacağını yazıyor. Tahminine göre 2027'de ortalama açlık sınırı 47.500 lira olacak, ücret bunun 11 bin lira altında kalacak.\n**Aydoğanoğlu** buna “sıfır zam” diyor ve büyüyen pastadan payın işçiye değil sermayeye gittiğini savunuyor.",
       "y": [
        [
         "Asgari ücret sorunları devam ediyor",
@@ -336,21 +343,6 @@
         "25 Aralık",
         "",
         "https://www.ekonomim.com/kose-yazisi/asgari-ucret-sorunlari-devam-ediyor/939694"
-       ]
-      ]
-     },
-     {
-      "i": "para",
-      "h": "Asgari ücrete yapılan zam değil, kaybın iadesi",
-      "p": "Üç yazar da aynı noktada: Yüzde 30'luk artış, işçiyi yalnızca yıl başındaki alım gücüne döndürüyor.\n**Aktaş**, 2026'da asgari ücretlinin alım gücünden toplam 52 bin lira eksildiğini hesaplıyor. Ücret her ay enflasyon kadar artsaydı, yıllık gelir 337 bin değil yaklaşık 400 bin lira olurdu.\n**Eğilmez**, yeni ücretin ocaktan itibaren yine erimeye başlayacağını yazıyor. Tahminine göre 2027'de ortalama açlık sınırı 47.500 lira olacak, ücret bunun 11 bin lira altında kalacak. Ona göre enflasyon kırılmadan hiçbir zam yetmez.\n**Aydoğanoğlu** buna “sıfır zam” diyor ve büyüyen pastadan payın işçiye değil sermayeye gittiğini savunuyor.",
-      "y": [
-       [
-        "Asgari ücret yılbaşı düzeyine getirildi, o kadar",
-        "Alaattin Aktaş",
-        "Ekonomim",
-        "24 Aralık",
-        "",
-        "https://www.ekonomim.com/kose-yazisi/asgari-ucret-yilbasi-duzeyine-getirildi-o-kadar/939449"
        ],
        [
         "Asgari Ücret, Açlık Sınırı ve Gelir Dağılımı",
@@ -375,8 +367,24 @@
    {
     "k": "Kültür sanat",
     "n": "Kültür sanat",
-    "o": "İstanbul'daki Picasso sergisi için sahte eser kuşkusu.",
+    "o": "Lekesiz: Levhalardaki yazıyı okuma becerisini kaybettik.",
     "t": [
+     {
+      "i": "genel",
+      "h": "Hat levhalarını seyrediyoruz, ama artık okuyamıyoruz",
+      "b": "Sâmi Efendi, Osmanlı'nın son döneminin en büyük hattatlarından sayılıyor. Mahmut Sâmi Kanbaş'ın onun hayatını ve eserlerini anlatan kitabı 2026'da Kubbealtı Neşriyat'tan çıktı.",
+      "p": "**Lekesiz**, hat yazısını okuyabilen son kuşağın 1980 kuşağı olduğunu, sonrakilerin bu bağı büyük ölçüde yitirdiğini düşünüyor. Kitabın asıl yeniliğini, levhalardaki yazıyı okuyarak tekniğini açıklamasında buluyor. Kanbaş'ın ileride levhaların anlamına da girmesini umuyor.",
+      "y": [
+       [
+        "Hat Sanatının Büyük Ustası Sâmi Efendi",
+        "Ömer Lekesiz",
+        "Yeni Şafak",
+        "26 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/omer-lekesiz/hat-sanatinin-buyuk-ustasi-sami-efendi-4886092"
+       ]
+      ]
+     },
      {
       "i": "adalet",
       "h": "İstanbul'da sergilenen Picasso'lar sahte miydi?",
@@ -433,7 +441,7 @@
      },
      {
       "i": 15,
-      "h": "Yapay zekâ matematiğin en büyük sorusunu çözdüyse insana ne kalıyor?",
+      "h": "Yapay zekâ Riemann'ı çözdüyse matematikçiye ne kalıyor?",
       "b": "Asal sayıların dağılımıyla ilgili Riemann hipotezi 1859'dan beri kanıtlanamıyordu. Anthropic şirketinde çalışan matematikçi Levent Alpöge, 20 Kasım'da şirketin yapay zekâsı Claude ile bir kanıt bulduğunu açıkladı. Kanıt bilgisayar denetiminden geçti, matematikçiler şimdi onu anlamaya çalışıyor.",
       "p": "**Yılmaz**, matematikçi **Ali Nesin** ile konuşmuş. Nesin önce kıskandığını ve inanmadığını, sonra kabullendiğini anlatıyor. İnsanın en büyük üstünlüğü olan zekâyı makineye bırakmasından kaygılı. Yine de matematiğin işi bir şeyin neden doğru olduğunu anlamak olduğu için matematikçinin gereksizleşmeyeceğini düşünüyor.",
       "y": [
@@ -471,13 +479,13 @@
    {
     "k": "ABD basını",
     "n": "ABD basını",
-    "o": "Trump F-35 sözü verdi, yazarlar “şartsız olmaz” diyor.",
+    "o": "Brody: Türkiye'ye şartsız F-35 satılmasın.",
     "t": [
      {
       "i": "savas",
-      "h": "F-35'i Türkiye'ye vermeyin, verecekseniz şart koyun",
+      "h": "F-35 satılacaksa Türkiye'ye yazılı şart konsun",
       "b": "Türkiye, Rus S-400 füzelerini aldığı için 2019'da F-35 programından çıkarıldı. Trump 14 Aralık'ta Ankara'nın S-400'leri elden çıkarmayı kabul ettiğini duyurdu. Satış için ABD Kongresi'nin aradığı koşulların da karşılanması gerekiyor.",
-      "p": "**Brody**, yasadaki “güvenilir güvence” sözünün tanımsız olduğunu yazıyor. Türkiye'den yazılı taahhüt, düzenli denetim ve söz bozulursa yaptırımların kendiliğinden geri gelmesini istiyor.\n**Ciddi** ve **Sharawi** daha sert: Satış, ABD'nin çıkarlarına zarar veren bir müttefiki ödüllendirmek olur. Erdoğan'ın amacının NATO'ya yaklaşmak değil, Washington'dan bağımsızlaşmak olduğunu savunuyorlar.",
+      "p": "**Brody**, yasadaki “güvenilir güvence” sözünün tanımsız olduğunu yazıyor. Türkiye'den yazılı taahhüt, düzenli denetim ve söz bozulursa yaptırımların kendiliğinden geri gelmesini istiyor.",
       "y": [
        [
         "Türkiye'ye şartsız F-35 satmayın",
@@ -486,14 +494,6 @@
         "21 Aralık",
         "",
         "https://www.washingtontimes.com/news/2026/dec/21/not-sell-turkey-f-35-without-conditions/"
-       ],
-       [
-        "En gelişmiş uçağımızı Türkiye'ye vermeyelim",
-        "Sinan Ciddi ve Ahmad Sharawi",
-        "The Dispatch",
-        "18 Aralık",
-        "Ücretli yazı; açıklama, girişinden ve haberlerden derlendi.",
-        "https://thedispatch.com/newsletter/dispatch-national-security/turkey-erdogan-g20-f35-fighter-jets-nato/"
        ]
       ]
      }
@@ -502,7 +502,7 @@
    {
     "k": "Avrupa basını",
     "n": "Avrupa basını",
-    "o": "Almanya muhalefeti, Yunanistan F-35'i konuşuyor.",
+    "o": "Alman taz: YENİ Parti baskı altında eriyor.",
     "t": [
      {
       "i": "secim",
@@ -516,21 +516,6 @@
         "16 Aralık",
         "",
         "https://taz.de/Opposition-in-der-Tuerkei/!6239016/"
-       ]
-      ]
-     },
-     {
-      "i": "diplomasi",
-      "h": "Atina bekliyor: F-35 yolu uzun ve belirsiz",
-      "p": "**Tzanetakos**, Yunanistan'ın acele etmediğini yazıyor. Hesabı şu: Ocakta Kongre Demokratlara geçiyor ve Ankara'nın orada desteği az. S-400'leri hangi ülkenin alacağı da belli değil. Türkiye'nin parasını ödediği altı uçak da bu sorun çözülmeden teslim edilemiyor.",
-      "y": [
-       [
-        "Yunanistan, Türkiye'nin F-35 hamlesine karşı savunma hattını çiziyor",
-        "Pierros Tzanetakos",
-        "To Vima (Yunanistan)",
-        "8 Aralık",
-        "",
-        "https://www.tovima.com/politics/greece-draws-its-defensive-lines-against-turkeys-f-35-bid/"
        ]
       ]
      }
@@ -578,7 +563,7 @@
    {
     "k": "Trump'ı destekleyen",
     "n": "Trump'ı destekleyen muhafazakârlar",
-    "o": "Hammer: Demokratlar Yüksek Mahkeme'yi yasayla değiştiremez.",
+    "o": "Hanson: Seçimi, evde kalan Trump seçmeni kaybettirdi.",
     "t": [
      {
       "i": "adalet",
@@ -598,10 +583,18 @@
      },
      {
       "i": "genel",
-      "h": "Trump dönemi iyi gidiyor, ama İran savaşında ayrışıyorlar",
-      "b": "Trump Ocak 2025'te yeniden başkan oldu. İlk işlerinden biri, kamu işlerinde kadınlara ve azınlıklara ait şirketlere öncelik tanıyan zorunlulukları kaldırmaktı. ABD, İsrail'le birlikte 28 Şubat 2026'da İran'a saldırdı ve temmuzdan beri donanmasıyla İran'ın petrol satışını engellemeye çalışıyor.",
-      "p": "**Coulter**, Trump'ın başarılarını sıralayacağı bir yazı dizisine başlıyor. En çok bu öncelik programlarının kaldırılmasını övüyor, çünkü onları beyazlara karşı ayrımcılık sayıyor. İran savaşını ise açık bir hata olarak görüyor. Alaycı ve abartılı bir dil kullanıyor, bazı iddialarına dayanak göstermiyor.\n**Hanson**, 2026'nın Demokratların ve medyanın anlattığından iyi geçtiğini savunuyor. Benzinin ucuzladığını, ekonominin üçüncü çeyrekte yüzde 4,3 büyüdüğünü yazıyor. İran'a uygulanan baskıyı ise başarı sayıyor. Rakamlarının çoğuna kaynak göstermiyor, enflasyon için de iki farklı oran veriyor.",
+      "h": "Trump dönemi iyi geçti, seçimi evde kalanlar kaybettirdi",
+      "b": "Cumhuriyetçiler Kasım 2026'daki ara seçimde Kongre çoğunluğunu kaybetti. ABD, İsrail'le birlikte 28 Şubat 2026'da İran'a saldırdı. Trump'ın ilk işlerinden biri, kamu işlerinde kadınlara ve azınlıklara ait şirketlere öncelik tanıyan zorunlulukları kaldırmaktı.",
+      "p": "İki yazar da Trump'ın karnesini başarılı buluyor, ama İran savaşında ayrılıyorlar.\n**Hanson**, yenilgiyi Trump'ın yaptıklarının yüzde 80'ini beğenip kalan yüzde 20'si yüzünden küsen Cumhuriyetçilere bağlıyor. Trump'a 2024'te oy verenlerin yüzde 30-35'inin sandığa gitmediğini yazıyor, ama bu oranın hangi araştırmadan geldiğini belirtmiyor. İran savaşının etkisinin abartıldığını, hükümetin de fiyatların neden yüksek kaldığını iyi anlatamadığını düşünüyor.\n**Coulter** en çok kamu işlerindeki öncelik programlarının kaldırılmasını övüyor, çünkü onları beyazlara karşı ayrımcılık sayıyor. İran savaşını ise açık bir hata olarak görüyor. Alaycı ve abartılı bir dil kullanıyor, bazı iddialarına dayanak göstermiyor.",
       "y": [
+       [
+        "Yüzde 20'ye takılan Cumhuriyetçi seçmenin ödettiği bedel",
+        "Victor Davis Hanson",
+        "Townhall",
+        "24 Aralık",
+        "",
+        "https://townhall.com/columnists/victordavishanson/2026/12/24/the-wages-of-the-2080-republican-voter-n2688600"
+       ],
        [
         "Aramızda kalsın: Trump epey iyi gidiyor",
         "Ann Coulter",
@@ -609,14 +602,6 @@
         "24 Aralık",
         "",
         "https://www.theamericanconservative.com/psst-trumps-been-pretty-great/"
-       ],
-       [
-        "2026 neden size anlatılandan daha iyi geçti?",
-        "Victor Davis Hanson",
-        "The Daily Signal",
-        "23 Aralık",
-        "",
-        "https://www.dailysignal.com/2026/12/23/hanson-why-2026-better-than-you-told/"
        ]
       ]
      },
@@ -649,8 +634,24 @@
    {
     "k": "Trump'a mesafeli",
     "n": "Trump'a mesafeli muhafazakârlar",
-    "o": "Lincicome: Vance konut krizinde yanlış suçluyu gösteriyor.",
+    "o": "Goldberg: Aşırı sağa kucak açmak seçim kaybettirir.",
     "t": [
+     {
+      "i": "secim",
+      "h": "Aşırı sağa kucak açmak Cumhuriyetçilere oy kaybettirir",
+      "b": "Muhafazakâr gençlik örgütü Turning Point USA'in 19 Aralık'ta Phoenix'teki toplantısında Başkan Yardımcısı JD Vance yuhalandı. Yahudi haber ajansı JTA, protestoyu aşırı sağcı Nick Fuentes'in takipçilerine bağlıyor. Aynı toplantıda yapılan 2028 başkan adaylığı yoklamasında Vance'in desteği bir yılda yüzde 84'ten yüzde 44'e indi, Dışişleri Bakanı Marco Rubio yüzde 30'a çıktı.",
+      "p": "**Goldberg**, aşırı uçlara kucak açmanın partiye kazandırdığından daha çok seçmeni uzaklaştırdığını savunuyor. Cumhuriyetçilerin bu yolla seçim kazanamayacağını yazıyor. Gerekçelerini ayrıntısıyla anlattığı bölüm ücretli.",
+      "y": [
+       [
+        "Cumhuriyetçi Parti aşırı sağa yaranarak kazanamaz",
+        "Jonah Goldberg",
+        "The Dispatch",
+        "24 Aralık",
+        "Ücretli yazı; açıklama, girişinden ve haberlerden derlendi.",
+        "https://thedispatch.com/newsletter/gfile/tucker-carlson-tpusa-vance-republicans/"
+       ]
+      ]
+     },
      {
       "i": 9,
       "h": "Trump'tan sonra kim? Vance'in ekonomi söylemi tartışılıyor",
@@ -690,30 +691,30 @@
         "https://www.aei.org/commentary/democrats-are-inheriting-an-absolute-mess-in-iran/"
        ]
       ]
-     },
-     {
-      "i": 8,
-      "h": "Epstein dosyası Trump'ın hareketini içeriden çökertiyor",
-      "b": "Jeffrey Epstein, çocuklara cinsel istismardan suçlu bulunmuş bir finansçıydı. Kongre, onun hakkındaki belgelerin açıklanmasını zorlayan ikinci bir yasa çıkardı, Trump bu yasayı veto etti. Kongre 17 Aralık'ta, Cumhuriyetçilerin de oyuyla vetoyu geçersiz kıldı.",
-      "p": "**Williamson**, Epstein meselesinin Trump'ın kendi hareketini içeriden çökerttiğini savunuyor. Tartışmanın kökünde şu var: Trump 2024 kampanyasında belgelerin açıklanmasını desteklemişti, başkan olunca yasayı veto etti.",
-      "y": [
-       [
-        "Epstein, Trump'ın kusursuz ve kaçınılmaz belası",
-        "Kevin D. Williamson",
-        "The Dispatch",
-        "21 Aralık",
-        "Ücretli yazı; açıklama, girişinden ve haberlerden derlendi.",
-        "https://thedispatch.com/newsletter/wanderland/trump-epstein-qanon-nemesis"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Demokratlara yakın",
     "n": "Demokratlara yakın yazarlar",
-    "o": "Krugman: Çip satışını Trump'a bırakmayın, yasayla sınırlayın.",
+    "o": "Reich: Trump, Ukrayna'yı bırakıp Rusya'nın yanında duruyor.",
     "t": [
+     {
+      "i": "savas",
+      "h": "Trump Ukrayna'yı bırakıp Rusya'nın tarafını tutuyor",
+      "b": "Rusya Şubat 2022'de Ukrayna'yı işgale başladı. Ukrayna Devlet Başkanı Zelenski, ABD'nin füzeleri havada vuran savunma füzelerinin sevkiyatını durdurduğunu söyledi. ABD'nin ev sahipliğindeki G20 zirvesine Zelenski'nin katılma isteği reddedildi, Rusya Devlet Başkanı Putin ise zirveye görüntülü seslendi.",
+      "p": "**Reich**, eski ABD Çalışma Bakanı. Bu kararların Putin'in işine yaradığını savunuyor ve Trump'ı “hain” diye niteliyor. Trump'ın, Ukrayna ordusunun kullandığı uydu internetini kıstığını da öne sürüyor, ama bu iddiaya kaynak göstermiyor. NATO ülkelerinin saldırıya uğrarsa ABD'nin yardımına güvenemeyeceğinden kaygılı. Ocakta Kongre çoğunluğunu alacak Demokratlardan bu politikayı araştırıp değiştirmelerini istiyor.\n**Trump** ise Putin'in anlaşma istediğine inandığını, Zelenski'nin istediğine inanmadığını söylüyor.",
+      "y": [
+       [
+        "Trump'ın ihaneti",
+        "Robert Reich",
+        "Eurasia Review",
+        "24 Aralık",
+        "",
+        "https://www.eurasiareview.com/24122026-robert-reich-trumps-treason-oped/"
+       ]
+      ]
+     },
      {
       "i": "ticaret",
       "h": "Çip satışına yasak gelsin, Trump'ın insafına kalmasın",
@@ -743,22 +744,6 @@
         "22 Aralık",
         "",
         "https://www.contrariannews.org/p/words-and-phrases-8f2"
-       ]
-      ]
-     },
-     {
-      "i": 10,
-      "h": "Demokratlar Trump'la uzlaşmasın, onu köşeye sıkıştırsın",
-      "b": "Demokratlar 3 Ocak'ta Kongre'nin iki kanadında da çoğunluğu devralıyor, ama istedikleri yasayı çıkarmalarının önünde iki engel var. Birincisi Trump'ın vetosu: Bunu aşmak için üçte iki oy gerekiyor, Demokratların tek başına o kadar oyu yok. İkincisi Senato kuralı: 100 üyeden 60'ı “artık oylayalım” demedikçe çoğu yasa oylamaya gelemiyor. Bu yüzden parti, Trump'la uzlaşmakla ona meydan okumak arasında seçim yapmak zorunda.",
-      "p": "**Rubin** uzlaşma değil çatışma istiyor: Senato'daki 60 oy engeli kaldırılsın, halkın sevdiği yasalar çıkarılsın, Trump veto ederse seçmen bunu görsün. Gümrük vergisi ve savaş yetkisinin başkandan Kongre'ye geri alınmasını, göçmenlik polisi ICE'ın bütçesinin kesilmesini ve Savunma, Adalet ve Sağlık bakanlarının azledilmesini istiyor.",
-      "y": [
-       [
-        "Demokrasi için hediye listesi",
-        "Jennifer Rubin",
-        "The Contrarian",
-        "21 Aralık",
-        "",
-        "https://www.contrariannews.org/p/a-gift-list-for-democracy"
        ]
       ]
      }
@@ -822,32 +807,8 @@
    {
     "k": "Kültür sanat",
     "n": "Kültür sanat",
-    "o": "Yılın en tartışmalı belgeseli ve gişe kavgası.",
+    "o": "Whitley: Seyirci alışıldık erkek kahramanları istiyor.",
     "t": [
-     {
-      "i": 17,
-      "h": "Bir dolandırıcının filmini çekmek onu aklamak mı?",
-      "b": "Elizabeth Holmes, bir damla kanla onlarca tahlil yaptığını öne süren Theranos şirketinin kurucusu. İddianın sahte olduğu ortaya çıktı, Holmes 11 yılı aşkın hapis cezası aldı. Onu anlatan “You Can See Everything” belgeseli ABD'de 90 milyon doları aşan gişeyle yılın en çok konuşulan filmlerinden biri oldu.",
-      "p": "**Thompson** filmi değerli buluyor: Holmes'un yalanlarının onu da hapseden bir kafese dönüştüğünü gösterdiğini yazıyor. Yönetmen Nathan Fielder'ın ona giderek sempati duymasının ise tarafsızlığını zedelediğini söylüyor.\n**Alonso** karşı: Suç mahkemede zaten kanıtlandı. Film bunu “acaba samimi mi?” oyununa çeviriyor ve Holmes'un itibarını geri kazanmasına yarayabilir.",
-      "y": [
-       [
-        "You Can See Everything ve tek bir yıkıcı yalan",
-        "Paul Thompson",
-        "The Paris Review",
-        "14 Aralık",
-        "",
-        "https://www.theparisreview.org/blog/2026/12/14/liar-liar-you-can-see-everything-elizabeth-holmes/"
-       ],
-       [
-        "Her şeyi görmek, peki neyi anlamak?",
-        "Orlando Alonso",
-        "Substack",
-        "7 Aralık",
-        "",
-        "https://orlandoalonsomusic.substack.com/p/seeing-everything-understanding-what"
-       ]
-      ]
-     },
      {
       "i": 18,
       "h": "Hollywood'da çeşitlilik mi kazandırıyor, eski kahramanlar mı?",
@@ -869,32 +830,8 @@
    {
     "k": "Yapay zekâ",
     "n": "Yapay zekâ",
-    "o": "Felaket mi geliyor, fırsat mı?",
+    "o": "Lyakhov: Yapay zekâ, özel ders farkını kapatabilir.",
     "t": [
-     {
-      "i": 19,
-      "h": "Yapay zekâ felaketi 2027'de gelebilir, hazırlık yok",
-      "b": "ABD'de bazı yapay zekâ uzmanları ve şirket yöneticileri büyük bir kaza uyarısı yapıyor. Yazılarda geçen Three Mile Island, 1979'da ABD'de kaza yapan nükleer santral. Kimse ölmedi, ama ülkede nükleer enerji bir kuşak boyunca geriledi.",
-      "p": "**Noonan** uyarıların artık çok somut olduğunu, siyasetçilerin ise harekete geçmediğini yazıyor. Şirketlerin hâlâ durdurulabileceğini veya yavaşlatılabileceğini savunuyor.\n**Goldberg** riski ciddiye alıyor ama yavaşlamanın çözüm olduğundan emin değil: ABD dursa bile Çin durmaz, üstelik yapay zekânın faydası da çok büyük olabilir.",
-      "y": [
-       [
-        "Yapay zekânın “Three Mile Island”ı 2027'de geliyor",
-        "Peggy Noonan",
-        "Wall Street Journal",
-        "17 Aralık",
-        "",
-        "https://peggynoonan.com/ais-three-mile-island-is-coming-in-2027/"
-       ],
-       [
-        "Yapay zekâ riskleri üzerine ciddi bir küresel tartışma çoktan gecikti",
-        "Jonah Goldberg",
-        "AEI",
-        "17 Aralık",
-        "",
-        "https://www.aei.org/commentary/a-serious-global-conversation-about-ai-risks-is-long-overdue/"
-       ]
-      ]
-     },
      {
       "i": 20,
       "h": "Yapay zekâ her öğrenciye özel öğretmen olabilir",
