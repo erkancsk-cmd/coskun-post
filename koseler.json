@@ -4,8 +4,38 @@
    {
     "k": "Hükümete yakın",
     "n": "Hükümete yakın muhafazakârlar",
-    "o": "Ersanel: Türkiye üç büyük güç arasında taraf seçmemeli.",
+    "o": "Selvi: Seçimin sonucunu kararsız seçmen belirler.",
     "t": [
+     {
+      "i": "secim",
+      "h": "Seçim Nisan 2028'e doğru gidiyor, sonucu kararsızlar belirler",
+      "p": "**Selvi**, seçim tarihinin henüz kesinleşmediğini ama netleşmeye başladığını yazıyor. Adını vermediği siyasi kaynaklara dayanarak Nisan 2028'in öne çıktığını aktarıyor. En büyük bilinmezi, muhalefetin kimi aday göstereceği olarak görüyor.\nİki araştırma şirketinin anketini de aktarıyor: İkisinde de AK Parti birinci, YENİ Parti ikinci. Kararsızların oranı GENAR'da yüzde 22,4, ASAL'da yüzde 31,8. Yazara göre sonucu büyük olasılıkla bu seçmenler belirleyecek.",
+      "y": [
+       [
+        "Seçim tarihi netleşiyor",
+        "Abdulkadir Selvi",
+        "Hürriyet",
+        "28 Aralık",
+        "",
+        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/secim-tarihi-netlesiyor-43429090"
+       ]
+      ]
+     },
+     {
+      "i": "meclis",
+      "h": "Partiler rekabet etsin, ama millî konularda uzlaşsın",
+      "p": "**Aktaş**, partilerin birbirinin varlığını tartışmayı bırakıp ortak öncelikler üzerinde konuşmasını istiyor. Dış politikayı, savunma sanayisini ve “Terörsüz Türkiye” sürecini bu öncelikler arasında sayıyor. MHP lideri Bahçeli'nin DEM Parti'yle ilgili girişimini örnek gösteriyor.\nMuhalefetin ve bürokrasinin geçmişte AK Parti'yle yarışmak yerine onu ortadan kaldırmaya çalıştığını savunuyor. Yöneticisi olduğu GENAR'ın araştırmasına dayanarak iki tarafın seçmeninin bu konularda büyük ölçüde anlaştığını yazıyor, ama rakam vermiyor.",
+      "y": [
+       [
+        "Stratejik öncelikler, liderlik ve müzakereci siyaset",
+        "İhsan Aktaş",
+        "Yeni Şafak",
+        "27 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/ihsan-aktas/stratejik-oncelikler-liderlik-ve-muzakereci-siyaset-4886331"
+       ]
+      ]
+     },
      {
       "i": "dunya",
       "h": "2027'yi ABD, Rusya ve Çin belirler, Türkiye taraf seçmesin",
@@ -20,44 +50,52 @@
         "https://www.yenisafak.com/yazarlar/nedret-ersanel/sig-stratejistler-icin-2027nin-kor-degnegi-4886114"
        ]
       ]
-     },
-     {
-      "i": "genel",
-      "h": "Üretimin büyümesi için kayıtlı göçmen işçi gerekiyor",
-      "p": "**Kılıçarslan**, Göç İdaresi'nin raporunu aktarıyor: Türkiye'de 3 milyon 630 bin göçmen var, bunların yaklaşık 2,2 milyonu geçici koruma altındaki Suriyeliler. Yazarın kendi görüşü şu: Üretimin rekabet gücüyle büyümesi için göçmenlerin nüfustaki payı yüzde 8 dolayında olmalı. Evde bakım, kırsal işler ve inşaat gibi yerli işçinin yetmediği alanlarda denetimli ve kayıtlı göçmen çalıştırılmasını öneriyor. İçişleri Bakanı Mustafa Çiftçi dönemindeki göç yönetimini başarılı buluyor.",
-      "y": [
-       [
-        "Türkiye'nin göçmenleri: Avantajlar, dezavantajlar",
-        "İsmail Kılıçarslan",
-        "Yeni Şafak",
-        "26 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/ismail-kilicarslan/turkiyenin-gocmenleri-avantajlar-dezavantajlar-4886093"
-       ]
-      ]
-     },
-     {
-      "i": "secim",
-      "h": "İmamoğlu aday olamazsa YENİ Parti kimi çıkaracak?",
-      "p": "**Selvi**, İmamoğlu'nun cumhurbaşkanlığı yarışından düştüğünü savunuyor. Ona göre partinin tek gündemi ve varlık nedeni İmamoğlu olduğu için bütün hesaplar karıştı.\nÖzgür **Özel**'in Mansur Yavaş ile İmamoğlu'nu iki güçlü seçenek olarak andığını, “Erdoğan'ı yenecek bir aday çıkarmalıyız” dediğini aktarıyor. Özel'in kendisinin aday olup olmayacağının da tartışıldığını yazıyor, ama bu tartışmayı kimden duyduğunu belirtmiyor.",
-      "y": [
-       [
-        "YENİ Parti'de cumhurbaşkanlığı hesapları karıştı",
-        "Abdulkadir Selvi",
-        "Hürriyet",
-        "25 Aralık",
-        "",
-        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/yeni-partide-cumhurbaskanligi-hesaplari-karisti-43426143"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "İktidara mesafeli",
     "n": "İktidara mesafeli muhafazakârlar",
-    "o": "Mikdat Karaalioğlu: Muhalefet çözüm önerisi de üretmeli.",
+    "o": "Akyol: KAAN gurur verdi, ama ekonomi ve hukuk geride kaldı.",
     "t": [
+     {
+      "i": "teknoloji",
+      "h": "KAAN gurur verici, S-400 kararı ise hâlâ tartışmalı",
+      "p": "İki yazar da yerli savunma sanayisini destekliyor, Rusya'dan alınan S-400 füzelerinde ayrılıyorlar.\n**Akyol**, savaş uçağı KAAN'ın 24 Aralık'taki uçuşunu kutluyor. Ekonomide ve hukukta ağır yanlışlar yapılmasaydı kişi başına gelirin 2023'te 25 bin dolara ulaşabileceğini düşünüyor. S-400 alımını “belâ” diye niteliyor, çünkü Türkiye bu yüzden F-35 ortaklığının sağlayacağı teknolojiden oldu.\n**Akgün**, S-400'lerin işe yaramadığı görüşüne katılmıyor. Ona göre ABD, Türkiye'yi F-35 programından teknik değil siyasi nedenlerle çıkardı. Türkiye'nin 2027'ye bu sorunu çözmüş olarak girebileceğini, yine de yerli üretimi sürdürmesi gerektiğini yazıyor.",
+      "y": [
+       [
+        "Milli gurur KAAN",
+        "Taha Akyol",
+        "Karar",
+        "27 Aralık",
+        "",
+        "https://www.karar.com/yazarlar/taha-akyol/milli-gurur-kaan-1610351"
+       ],
+       [
+        "Yılın olayı: S-400'ler...",
+        "Mensur Akgün",
+        "Karar",
+        "27 Aralık",
+        "",
+        "https://www.karar.com/yazarlar/mensur-akgun/yilin-olayi-s-400ler-1610345"
+       ]
+      ]
+     },
+     {
+      "i": "adalet",
+      "h": "Adalet, siyasi rakip için de geçerli olmalı",
+      "p": "**Taşgetiren**, TRT 1'deki “Güneşli Günler” dizisinden bir sahneyi anlatıyor. Dizideki hukuk hocası “Fakirden hukukçu olmaz” diyor, itiraz eden burslu öğrenciyi dersten çıkarıyor, sonra da sessiz kalan sınıfı korkaklıkla suçluyor. Yazar asıl mesajı bu sessizlikte görüyor.\nOna göre Türkiye'de suçsuzluk karinesi ve tarafsızlık herkese eşit uygulanmıyor, siyasi rakip söz konusu olunca unutuluyor. Halkın yüzde 70-80'inin yargıya güvenmediğini yazıyor, ama bu orana kaynak göstermiyor.",
+      "y": [
+       [
+        "O sahne Türkiye'ye ne söyledi?",
+        "Ahmet Taşgetiren",
+        "Karar",
+        "27 Aralık",
+        "",
+        "https://www.karar.com/yazarlar/ahmet-tasgetiren/o-sahne-turkiyeye-ne-soyledi-1610350"
+       ]
+      ]
+     },
      {
       "i": "meclis",
       "h": "Muhalefet yalnızca iktidarın nasıl değişeceğini konuşmasın",
@@ -72,52 +110,44 @@
         "https://karar.com/yazarlar/mikdat-karaalioglu/komsular-donusurken-turkiyenin-ic-siyaset-patinaji-1610347"
        ]
       ]
-     },
-     {
-      "i": "genel",
-      "h": "2026 geçen yıla benzedi, kriz hayatın normali oldu",
-      "p": "**Mustafa Karaalioğlu**, ekonomik krizin sekiz yılı aştığını ve toplumun buna alıştırıldığını savunuyor. Enflasyon yıla yüzde 30'la başladı, yüzde 30'la bitiyor. Fon vurgunundaki kayıp için YENİ Parti Genel Başkan Yardımcısı Serkan **Özcan**'ın 6,7 trilyon liralık hesabını aktarıyor. Muhalif isimlerin tutukluluğunu siyaseti yargı eliyle biçimlendirme çabası sayıyor. Ona göre amaç, daha azına razı olan bir toplum yaratmak, çıkış yolu ise sandık.",
-      "y": [
-       [
-        "Ne kadar çok geçen seneye benziyor, değil mi?",
-        "Mustafa Karaalioğlu",
-        "Karar",
-        "26 Aralık",
-        "",
-        "https://www.karar.com/yazarlar/mustafa-karaalioglu/ne-kadar-cok-gecen-seneye-benziyor-degil-mi-1610339"
-       ]
-      ]
-     },
-     {
-      "i": 2,
-      "h": "Fon vurgununu örtmek toplumu da bozuyor",
-      "p": "**Kiras**, kapatılan hesapları ve erişime engellenen yazıları örnek gösterip hükümetin sorunu çözmek yerine tartışmayı bastırdığını savunuyor.\n**Beki**, vurguncuların korunmasıyla yasa dışı bahsin yayılması arasında bağ kuruyor. Ona göre dürüst çalışanın eline geçen azaldıkça ve vurguncu cezasız kaldıkça kumar cazipleşiyor. Devletin bahse karşı kampanyasını gerekli buluyor ama yeterli saymıyor.",
-      "y": [
-       [
-        "Kriz böyle mi yönetilir?",
-        "İbrahim Kiras",
-        "Karar",
-        "24 Aralık",
-        "",
-        "https://karar.com/yazarlar/ibrahim-kiras/kriz-boyle-mi-yonetilir-1610316"
-       ],
-       [
-        "Vurguncuları korumanın sanal bahisle mücadeleye etkisi",
-        "Akif Beki",
-        "Karar",
-        "24 Aralık",
-        "",
-        "https://www.karar.com/yazarlar/akif-beki/vurgunculari-korumanin-sanal-bahisle-mucadeleye-etkisi-1610320"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Laik muhalefet",
     "n": "Laik muhalefet",
-    "o": "İnce: Sorun anayasada değil, ülkeyi yöneten kadroda.",
+    "o": "Terkoğlu: Başkasına yapılan hukuksuzluk yarın sizi de bulur.",
     "t": [
+     {
+      "i": "adalet",
+      "h": "Başkasına yapılan hukuksuzluğa susan, yarın kendi yaşar",
+      "p": "**Terkoğlu**, Oğuzhan Uğur'un neden hapiste olduğunu soruyor. Hukukun siyasi amaçla kullanıldığını savunuyor, buna “hukuk mühendisliği” diyor ve aynı yöntemin 15 yıl önce de uygulandığını yazıyor. Bir yöntemi başkasına karşı kullanıldığında doğru bulanların, yarın aynı yöntemle karşılaşabileceği uyarısını yapıyor.",
+      "y": [
+       [
+        "Sahi Oğuzhan Uğur neden hapiste?",
+        "Barış Terkoğlu",
+        "Cumhuriyet",
+        "28 Aralık",
+        "Sayfanın tamamı açılmadı; açıklama, yazının okunabilen bölümünden derlendi.",
+        "https://www.cumhuriyet.com.tr/yazarlar/baris-terkoglu/sahi-oguzhan-ugur-neden-hapiste-2568525"
+       ]
+      ]
+     },
+     {
+      "i": "secim",
+      "h": "Özel'in aklındaki aday Mansur Yavaş olabilir",
+      "p": "**Erkin**, Ankara Büyükşehir Belediye Başkanı Mansur Yavaş'ın 25 Aralık'ta YENİ Parti Genel Başkanı Özgür Özel'i ziyaretini yorumluyor. Özel'in sözlerinden, aklındaki ismin Yavaş olduğu sonucunun çıkarılabileceğini yazıyor.\n**Özel**, “Sonuçta siyasette bir tane patron vardır. O da millettir” dedi. **Yavaş** ise aday tartışmasını “suni” buluyor ve Ankara'daki görevinin başında olduğunu söylüyor. Erkin'e göre Yavaş, “izleyip göreceğiz” tavrını sürdürüyor ve adaylık konusu belirsizliğini koruyor.",
+      "y": [
+       [
+        "Özgür Özel-Mansur Yavaş görüşmesinin şifreleri",
+        "Aytunç Erkin",
+        "Nefes",
+        "27 Aralık",
+        "",
+        "https://www.nefes.com.tr/yazarlar/aytunc-erkin/ozgur-ozel-mansur-yavas-gorusmesinin-sifreleri-ozel-millet-isterse-yavas-kacamaz-dedi-yavas-hala-izleyip-gorecegiz-cizgisinde-173856"
+       ]
+      ]
+     },
      {
       "i": "adalet",
       "h": "Sorun anayasa değil, ülkeyi yöneten kadro",
@@ -130,52 +160,6 @@
         "27 Aralık",
         "",
         "https://www.cumhuriyet.com.tr/yazarlar/ozdemir-ince/yeni-anayasa-dalaveresi-2568349"
-       ]
-      ]
-     },
-     {
-      "i": "genel",
-      "h": "Silahlı örgütlerden barış öğrenilmez",
-      "p": "**Kalkandelen**, Fethullah Gülen'in yeğeni **Ebuseleme Gülen**'in son videosunu ele alıyor. Yeğenin devletle barışmak istediğini ve bildiklerini yetkililerle paylaşmaya hazır olduğunu söylediğini aktarıyor. Yazar bunu, PKK için konuşulan affın bir benzerini FETÖ'den ayrıldığını söyleyenler için de istemek olarak yorumluyor. PKK'nın ve Öcalan'ın barış söylemini de reddediyor: Ona göre silahlı bir örgütten barış öğrenilmez.",
-      "y": [
-       [
-        "Silahlı terör örgütleri ve barış!",
-        "Zülal Kalkandelen",
-        "Cumhuriyet",
-        "27 Aralık",
-        "",
-        "https://cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/silahli-teror-orgutleri-ve-baris-2568351"
-       ]
-      ]
-     },
-     {
-      "i": 4,
-      "h": "Fon vurgununda sorumlular açıklanmıyor",
-      "p": "**Balbay**, fon vurgununun üstünün örtülmeye çalışıldığını savunuyor. Hakkında soruşturma izni verilen Kavcıoğlu'nun, kendisine talimat verenleri sıraladığı bir listesi olduğunun konuşulduğunu yazıyor. Bunun söylenti olduğunu kendisi de belirtiyor, doğrulayan bir kaynak göstermiyor.\n**Muratoğlu**, paranın izinin açıklanmadığını yazıyor. Adalet Bakanı Akın Gürlek'in verdiği rakamları karşılaştırıyor: Üç fon grubunda 187,7 milyar lira kazanç saptandı, iade hesaplarına 47,3 milyar lira aktarıldı. Kalan yaklaşık 140 milyar liranın nerede olduğunu ve kazananların listesinin neden yayımlanmadığını soruyor.\n**Terkoğlu**, Çanakkale'deki tarihi alan ihalelerine ilişkin iddiaları işliyor. Dosyanın birkaç çalışana yıkılıp sulandırılabileceği uyarısını yapıyor.",
-      "y": [
-       [
-        "Kavcıoğlu'nun listesi!",
-        "Mustafa Balbay",
-        "Cumhuriyet",
-        "26 Aralık",
-        "",
-        "https://www.cumhuriyet.com.tr/yazarlar/mustafa-balbay/kavcioglu-nun-listesi-2568129"
-       ],
-       [
-        "Yüze kadar saydık, vurguncuları açıklayın artık!",
-        "Murat Muratoğlu",
-        "Nefes",
-        "25 Aralık",
-        "",
-        "https://www.nefes.com.tr/yazarlar/murat-muratoglu/yuze-kadar-saydik-vurgunculari-aciklayin-artik-173415"
-       ],
-       [
-        "Dur soyguncu bilmeden çaldığın bu toprak...",
-        "Barış Terkoğlu",
-        "Cumhuriyet",
-        "21 Aralık",
-        "",
-        "https://cumhuriyet.com.tr/yazarlar/baris-terkoglu/dur-soyguncu-bilmeden-caldigin-bu-toprak-2566665"
        ]
       ]
      }
@@ -252,20 +236,35 @@
    {
     "k": "Ekonomi",
     "n": "Ekonomi",
-    "o": "Berkan: Dolar kuru seçime kadar tutulur, sonra sıçrar.",
+    "o": "Alaattin Aktaş: Hazine 2027'de 6,1 trilyon lira borç ve faiz ödeyecek.",
     "t": [
      {
       "i": "para",
-      "h": "Kur seçime kadar baskılanır, sonra sıçrar",
-      "p": "Hazine ve Maliye Bakanı Mehmet **Şimşek**, CNN Türk'te “Kurda sıçrama iddiasının ekonomik temeli yok” dedi.\n**Berkan** aynı görüşte değil. Ona göre iktidar, dolar kurunu seçime kadar enflasyonun altında tutmaya çalışacak, sonunda sert bir kur artışı yaşanacak. Şimşek'in, önceki bakan Nurettin Nebati'ye benzemeye başladığını savunuyor. Bu bir öngörü. Yazar, analist Ahmet Baran **Çekim**'in Merkez Bankası'nın döviz açığının 2027'de büyüyebileceğini gösteren hesabını aktarıyor.",
+      "h": "Hazine'nin borç yükü büyüyor: 2027'de 6,1 trilyon lira",
+      "p": "**Aktaş**, devletin iç borç ödemelerini hesaplıyor. Hazine 2027'de 3 trilyon lira anapara, 3,1 trilyon lira da faiz ödeyecek. Sonraki yıllar da eklenince anapara 10 trilyon, faiz 10,7 trilyon liraya ulaşıyor. Yani ödenecek faiz, borcun kendisini geçiyor.\nYazara göre Hazine genellikle geri ödediğinden fazlasını borçlanacağı için yük artacak. Kur veya enflasyon öngörüleni aşarsa 2027'deki ödeme de büyür, çünkü borcun bir bölümü dövize ve enflasyona bağlı.",
       "y": [
        [
-        "Mehmet Şimşek'in Nurettin Nebati'leşmesi",
-        "İsmet Berkan",
-        "Karar",
-        "26 Aralık",
+        "Bileğine kuvvet Hazine!",
+        "Alaattin Aktaş",
+        "Ekonomim",
+        "28 Aralık",
         "",
-        "https://www.karar.com/yazarlar/ismet-berkan/mehmet-simsekin-nurettin-nebatilesmesi-1610336"
+        "https://www.ekonomim.com/kose-yazisi/bilegine-kuvvet-hazine/940112"
+       ]
+      ]
+     },
+     {
+      "i": "ticaret",
+      "h": "Avrupa'nın yeni sanayi yasası Türk otomotivini vurabilir",
+      "p": "Avrupa Birliği, “Made in Europe” (Avrupa malı) adlı bir yasa hazırlıyor.\n**Aksoy**'un verdiği bilgiye göre bir otomobilin teşvikten ve kamu alımlarından yararlanması için, batarya dışındaki değerinin en az yüzde 75'inin Avrupa'da üretilmesi gerekecek. Görüşmeler ocakta yeniden başlayacak. Türkiye'nin 2025'teki 41,5 milyar dolarlık otomotiv ihracatının 30,1 milyar doları AB'ye gitti.\nYazar, Türkiye'nin dışarıda kalmasını sanayiye darbe sayıyor. Hükümetin gümrük birliğini ve göçmenlerin geri kabulü anlaşmasını pazarlık kozu olarak kullanmasını, yeni pazarlar aramasını istiyor. Rakamların kaynağını belirtmiyor.",
+      "y": [
+       [
+        "Avrupa'dan Türkiye'ye “made in Europe” darbesi!",
+        "İlay Aksoy",
+        "Yeniçağ",
+        "28 Aralık",
+        "",
+        "https://www.yenicaggazetesi.com/avrupadan-turkiyeye-made-in-europe-darbesi-1100272h.htm"
        ]
       ]
      },
@@ -302,8 +301,8 @@
      },
      {
       "i": "gelir",
-      "h": "Vergi yükü adil dağılmıyor, kurallar da belirsiz",
-      "p": "**Ağırel**, dürüst vergi ödeyenin hacizle karşılaştığını, büyük borçlulara ise aynı sertliğin gösterilmediğini savunuyor. Ona göre bütçeden ödenen faiz de yoksuldan zengine para aktarıyor.\n**Aydoğmuş** bir vergi uzmanı ve konuya şirketler açısından bakıyor: Kurumlar vergisi, yani şirket kazancından alınan vergi, sektöre göre değişiyor, idare aynı konuda farklı uygulamalar yapabiliyor. Yatırımcının indirimden çok, ne ödeyeceğini önceden bilmeye ihtiyaç duyduğunu yazıyor.\n**Güngör**, TÜİK verilerini aktarıyor: En zengin yüzde 20, toplam gelirin yüzde 47,6'sını alıyor. En yoksul yüzde 20'nin payı yüzde 6,3. Ona göre asıl sorun, verginin çoğunun KDV gibi alışverişte ödenen dolaylı vergilerden toplanması, çünkü zengin de yoksul da aynı oranı ödüyor. Hükümete yakın Sabah'ta yazıyor ve Türk-İş'in “az kazanandan az, çok kazanandan çok vergi” talebinin hayata geçmesini istiyor.",
+      "h": "Vergi yükü de gelir de adil dağılmıyor",
+      "p": "**Ağırel**, dürüst vergi ödeyenin hacizle karşılaştığını, büyük borçlulara ise aynı sertliğin gösterilmediğini savunuyor. Ona göre bütçeden ödenen faiz de yoksuldan zengine para aktarıyor.\n**Aydoğanoğlu**, yüzde 30'luk asgari ücret artışına “sıfır zam” diyor ve büyüyen pastadan payın işçiye değil sermayeye gittiğini savunuyor.\n**Güngör**, TÜİK verilerini aktarıyor: En zengin yüzde 20, toplam gelirin yüzde 47,6'sını alıyor. En yoksul yüzde 20'nin payı yüzde 6,3. Ona göre asıl sorun, verginin çoğunun KDV gibi alışverişte ödenen dolaylı vergilerden toplanması, çünkü zengin de yoksul da aynı oranı ödüyor. Hükümete yakın Sabah'ta yazıyor ve Türk-İş'in “az kazanandan az, çok kazanandan çok vergi” talebinin hayata geçmesini istiyor.",
       "y": [
        [
         "Vergisini ödeyenle ödemeyen bir mi?",
@@ -314,12 +313,12 @@
         "https://www.cumhuriyet.com.tr/yazarlar/murat-agirel/vergisini-odeyenle-odemeyen-bir-mi-2568133"
        ],
        [
-        "Vergi sistemini anlayan beri gelsin!",
-        "Mahmut Aydoğmuş",
-        "Nefes",
-        "26 Aralık",
-        "",
-        "https://www.nefes.com.tr/yazarlar/mahmut-aydogmus/vergi-sistemini-anlayan-beri-gelsin-173651"
+        "Asgari ücret çıpası",
+        "Erkan Aydoğanoğlu",
+        "Evrensel",
+        "24 Aralık",
+        "Sayfanın tamamı açılmadı; açıklama, yazının okunabilen bölümünden derlendi.",
+        "https://www.evrensel.net/yazi/100636/asgari-ucret-cipasi"
        ],
        [
         "Her 100 TL'nin 47.6'sını en zenginler aldı!",
@@ -328,37 +327,6 @@
         "23 Aralık",
         "",
         "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/23/her-100-tlnin-476sini-en-zenginler-aldi"
-       ]
-      ]
-     },
-     {
-      "i": "para",
-      "h": "Asgari ücret zammı kaybı geri verdi, erime yine başlayacak",
-      "p": "Yeni asgari ücret yüzde 30 artışla belirlendi.\n**Aydın**, işverenin ödediği ile işçinin eline geçen arasındaki farkın açıldığını hesaplıyor. Nedeni sigorta primleri: İmalat dışındaki işverenin prim yükü 2023'te brüt ücretin yüzde 17,5'iydi, 2026'da yüzde 21,75'e çıktı. Eski oranlar geçerli olsaydı net ücret 36.521 değil 37.842 lira olurdu.\n**Eğilmez**, yeni ücretin ocaktan itibaren erimeye başlayacağını yazıyor. Tahminine göre 2027'de ortalama açlık sınırı 47.500 lira olacak, ücret bunun 11 bin lira altında kalacak.\n**Aydoğanoğlu** buna “sıfır zam” diyor ve büyüyen pastadan payın işçiye değil sermayeye gittiğini savunuyor.",
-      "y": [
-       [
-        "Asgari ücret sorunları devam ediyor",
-        "Burcu Aydın",
-        "Ekonomim",
-        "25 Aralık",
-        "",
-        "https://www.ekonomim.com/kose-yazisi/asgari-ucret-sorunlari-devam-ediyor/939694"
-       ],
-       [
-        "Asgari Ücret, Açlık Sınırı ve Gelir Dağılımı",
-        "Mahfi Eğilmez",
-        "10Haber",
-        "24 Aralık",
-        "",
-        "https://10haber.net/yazarlar/mahfi-egilmez/asgari-ucret-aclik-siniri-ve-gelir-dagilimi-767444/"
-       ],
-       [
-        "Asgari ücret çıpası",
-        "Erkan Aydoğanoğlu",
-        "Evrensel",
-        "24 Aralık",
-        "Sayfanın tamamı açılmadı; açıklama, yazının okunabilen bölümünden derlendi.",
-        "https://www.evrensel.net/yazi/100636/asgari-ucret-cipasi"
        ]
       ]
      }
@@ -563,8 +531,24 @@
    {
     "k": "Trump'ı destekleyen",
     "n": "Trump'ı destekleyen muhafazakârlar",
-    "o": "Hanson: Seçimi, evde kalan Trump seçmeni kaybettirdi.",
+    "o": "Davidson: Amerikan basını solun sözcüsü gibi çalışıyor.",
     "t": [
+     {
+      "i": "genel",
+      "h": "Amerikan basını tarafsız değil, solun sözcülüğünü yapıyor",
+      "b": "ABD'de muhafazakârlar, büyük gazete ve televizyonların Demokratları kayırdığını uzun süredir savunuyor. Trump 2020 başkanlık seçimini Joe Biden'a karşı kaybetti ve seçimde hile yapıldığını öne sürdü.",
+      "p": "**Davidson**, büyük yayın kuruluşlarında haberin sonucunun baştan belli olduğunu öne sürüyor: Sağ kötü, sol iyi gösteriliyor. Bunu gerçek bir olayla değil, işe yeni başlayan hayalî bir gazetecinin öyküsüyle anlatıyor. Basının Biden'ın zihinsel gerilemesini görmezden geldiğini savunuyor. Yayın kuruluşlarının yüzde 90'dan fazlasının sol görüşleri savunduğunu yazıyor, ama bu orana veri göstermiyor. 2020 seçimiyle ilgili iddialarını da yazıda kanıtlamıyor.",
+      "y": [
+       [
+        "Amerikan gazeteciliğinin uzun çöküşü",
+        "Jeff Davidson",
+        "Townhall",
+        "26 Aralık",
+        "",
+        "https://townhall.com/columnists/jeffdavidson/2026/12/26/the-long-descent-of-american-journalism-n2688664"
+       ]
+      ]
+     },
      {
       "i": "adalet",
       "h": "Demokratlar Yüksek Mahkeme'ye süre sınırı koyamaz",
@@ -578,30 +562,6 @@
         "25 Aralık",
         "",
         "https://townhall.com/columnists/joshhammer/2026/12/25/democrats-in-congress-are-planning-to-wage-war-on-the-supreme-court-n2688673"
-       ]
-      ]
-     },
-     {
-      "i": "genel",
-      "h": "Trump dönemi iyi geçti, seçimi evde kalanlar kaybettirdi",
-      "b": "Cumhuriyetçiler Kasım 2026'daki ara seçimde Kongre çoğunluğunu kaybetti. ABD, İsrail'le birlikte 28 Şubat 2026'da İran'a saldırdı. Trump'ın ilk işlerinden biri, kamu işlerinde kadınlara ve azınlıklara ait şirketlere öncelik tanıyan zorunlulukları kaldırmaktı.",
-      "p": "İki yazar da Trump'ın karnesini başarılı buluyor, ama İran savaşında ayrılıyorlar.\n**Hanson**, yenilgiyi Trump'ın yaptıklarının yüzde 80'ini beğenip kalan yüzde 20'si yüzünden küsen Cumhuriyetçilere bağlıyor. Trump'a 2024'te oy verenlerin yüzde 30-35'inin sandığa gitmediğini yazıyor, ama bu oranın hangi araştırmadan geldiğini belirtmiyor. İran savaşının etkisinin abartıldığını, hükümetin de fiyatların neden yüksek kaldığını iyi anlatamadığını düşünüyor.\n**Coulter** en çok kamu işlerindeki öncelik programlarının kaldırılmasını övüyor, çünkü onları beyazlara karşı ayrımcılık sayıyor. İran savaşını ise açık bir hata olarak görüyor. Alaycı ve abartılı bir dil kullanıyor, bazı iddialarına dayanak göstermiyor.",
-      "y": [
-       [
-        "Yüzde 20'ye takılan Cumhuriyetçi seçmenin ödettiği bedel",
-        "Victor Davis Hanson",
-        "Townhall",
-        "24 Aralık",
-        "",
-        "https://townhall.com/columnists/victordavishanson/2026/12/24/the-wages-of-the-2080-republican-voter-n2688600"
-       ],
-       [
-        "Aramızda kalsın: Trump epey iyi gidiyor",
-        "Ann Coulter",
-        "The American Conservative",
-        "24 Aralık",
-        "",
-        "https://www.theamericanconservative.com/psst-trumps-been-pretty-great/"
        ]
       ]
      },
@@ -634,8 +594,24 @@
    {
     "k": "Trump'a mesafeli",
     "n": "Trump'a mesafeli muhafazakârlar",
-    "o": "Goldberg: Aşırı sağa kucak açmak seçim kaybettirir.",
+    "o": "Will: Yüksek Mahkeme'ye yeni üye eklemek gereksiz ve yanlış.",
     "t": [
+     {
+      "i": "adalet",
+      "h": "Yüksek Mahkeme'nin üye sayısını artırmak gereksiz",
+      "b": "ABD Yüksek Mahkemesi'nin dokuz üyesi var ve çoğunluk muhafazakârlarda. Üye sayısını anayasa değil yasa belirliyor, yani Kongre bu sayıyı değiştirebilir. Demokratların bir bölümü, mahkemedeki dengeyi değiştirmek için yeni üyeler eklenmesini istiyor.",
+      "p": "**Will**, Demokratların sol kanadından gelen bu isteği hem gereksiz hem yanlış buluyor. Yine de umutlu: Demokratların üye sayısını artırma isteğine direnebileceğini düşünüyor.",
+      "y": [
+       [
+        "İlericilerin Yüksek Mahkeme'ye üye ekleme kampanyası gereksiz ve yanlış",
+        "George F. Will",
+        "Washington Post",
+        "25 Aralık",
+        "Açıklama, gazetenin bülten özetinden derlendi.",
+        "https://www.washingtonpost.com/opinions/2026/12/25/democrats-may-resist-reckless-progressive-drive-pack-supreme-court/"
+       ]
+      ]
+     },
      {
       "i": "secim",
       "h": "Aşırı sağa kucak açmak Cumhuriyetçilere oy kaybettirir",
@@ -675,22 +651,6 @@
         "https://thedispatch.com/newsletter/boilingfrogs/ron-desantis-2028-presidential-run-vance-rubio"
        ]
       ]
-     },
-     {
-      "i": 7,
-      "h": "İran savaşı kötü yönetildi, ama birden çekilmek daha kötü olur",
-      "b": "ABD ve İsrail 28 Şubat 2026'da İran'a saldırdı. İran da petrol ticaretinin ana geçitlerinden Hürmüz Boğazı'nı gemilere büyük ölçüde kapattı. Haziranda varılan anlaşma yürümedi. ABD temmuzdan beri donanmasıyla İran'ın petrol satışını engellemeye çalışıyor, buna abluka deniyor. Bazı Demokratlar, Kongre onay vermedikçe savaşa para ayrılmasın istiyor.",
-      "p": "**Goldberg** Trump'ı savaşa Kongre'ye sormadan girmekle suçluyor ve sonucu felaket sayıyor. Yine de Demokratlardan savaşın bütçesini kesmemelerini istiyor: Ona göre ani çekilme ABD'nin itibarını zedeler, Hürmüz'ü de İran'a bırakır.",
-      "y": [
-       [
-        "Demokratlar İran'da tam bir enkaz devralıyor",
-        "Jonah Goldberg",
-        "AEI",
-        "23 Aralık",
-        "",
-        "https://www.aei.org/commentary/democrats-are-inheriting-an-absolute-mess-in-iran/"
-       ]
-      ]
      }
     ]
    },
@@ -716,6 +676,22 @@
       ]
      },
      {
+      "i": "genel",
+      "h": "Büyük basın Trump'a fazla yumuşak davranıyor",
+      "b": "Jennifer Rubin, eskiden Washington Post'ta yazan bir köşe yazarı. Şimdi yazılarını, Trump'a karşı çıkan bağımsız yayın The Contrarian'da yayımlıyor.",
+      "p": "**Rubin**, büyük basının Trump'a fazla saygılı davrandığını ve aşırı sözlerini olağanmış gibi aktardığını savunuyor. New York Times ile Washington Post'un güçlü muhabirleri olduğunu kabul ediyor, ama ikisini de bu konuda eleştiriyor. Fox News'u ve CBS'in haber programı 60 Minutes'ı izlemeye değer bulmuyor. Okurlara, araştırmacı haber kuruluşu ProPublica gibi bağımsız yayınları desteklemeyi öneriyor.",
+      "y": [
+       [
+        "Yaramazlar ve uslular",
+        "Jennifer Rubin",
+        "The Contrarian",
+        "23 Aralık",
+        "",
+        "https://www.contrariannews.org/p/naughty-and-nice"
+       ]
+      ]
+     },
+     {
       "i": "ticaret",
       "h": "Çip satışına yasak gelsin, Trump'ın insafına kalmasın",
       "b": "Gelişmiş çipler yapay zekâda ve silahlarda kullanılıyor. Kongre, bu çiplerin yurt dışına satışını sıkı kurallara bağlayan bir yasayı kabul etti. Temsilciler Meclisi 21 Aralık'ta 331'e 0 oy verdi, Senato'da da itiraz çıkmadı. Trump, yasanın çip şirketlerinin hisselerini düşüreceğini ve büyük bir ticaret savaşı çıkarabileceğini söylüyor.",
@@ -728,22 +704,6 @@
         "23 Aralık",
         "",
         "https://paulkrugman.substack.com/p/the-chips-have-hit-the-fan"
-       ]
-      ]
-     },
-     {
-      "i": 12,
-      "h": "“Ülke kadın başkana hazır mı?” sorusu bir tuzak",
-      "b": "ABD'nin bugüne kadar hiç kadın başkanı olmadı. Demokratların kadın adayları Hillary Clinton 2016'da, Kamala Harris 2024'te Trump'a karşı kaybetti. Parti içinde bazıları, 2028'de yine kadın aday göstermenin seçimi riske atacağını düşünüyor.",
-      "p": "**Rubin** bu sorunun kadın adayları baştan elediğini söylüyor. Obama'yı örnek veriyor: Ona göre bir “ilk” gerçekleşene kadar ülke ona hep hazır değilmiş gibi görünür.",
-      "y": [
-       [
-        "Sözler ve deyimler",
-        "Jennifer Rubin",
-        "The Contrarian",
-        "22 Aralık",
-        "",
-        "https://www.contrariannews.org/p/words-and-phrases-8f2"
        ]
       ]
      }
