@@ -1,166 +1,309 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "week": {
-  "label": "14–20 Aralık 2026",
-  "note": "JustWatch bazı günlerde yalnızca ilk 10 eklemeyi gösteriyor (özellikle 15–17 Aralık, TV+'ta 14–15 Aralık); bu yüzden liste eksik olabilir.",
+  "label": "21–27 Aralık 2026",
+  "note": "TV+'ın bu haftaki günlük listesine ulaşılamadı; Netflix ve Disney+ listeleri 25–27 Aralık'ı göstermiyor, Netflix 21 ve 24 Aralık'ta yalnızca ilk 10 yapımı veriyor. Bu yüzden liste eksik olabilir.",
   "items": [
    {
-    "t": "Servant",
-    "s": 4,
-    "o": "Servant",
-    "p": "tv",
-    "k": "Dizi",
-    "g": "korku",
-    "top": 1,
-    "n": "M. Night Shyamalan imzalı psikolojik korku. Bebeğini kaybeden bir çiftin evine gelen genç bakıcı etrafında dönen, kapalı ve tekinsiz bir hikâye. Dört sezonun tamamı 16 Aralık'ta eklendi."
-   },
-   {
-    "t": "Gizemli Nehir",
-    "o": "Mystic River",
+    "t": "Cliff Booth'un Başına Gelen Diğer Talihsizlikler",
+    "o": "The Further Mis-Adventures of Cliff Booth",
     "p": "nf",
     "k": "Film",
     "g": "suc",
     "top": 1,
-    "n": "Clint Eastwood'un yönettiği, çocukluk travmasını bir cinayet soruşturmasına bağlayan ağır bir suç draması. 16 Aralık'ta eklendi."
+    "n": "David Fincher'ın yönettiği, Quentin Tarantino'nun yazdığı film. 1977 Los Angeles'ında dublör Cliff Booth (Brad Pitt) şantaj, hırsızlık ve cinayet zincirine karışıyor. 23 Aralık'ta eklendi."
    },
    {
-    "t": "Shining Girls",
-    "s": 1,
-    "o": "Shining Girls",
-    "p": "tv",
+    "t": "Åre Cinayetleri",
+    "s": 2,
+    "o": "The Åre Murders",
+    "p": "nf",
     "k": "Dizi",
-    "g": "gizem",
+    "g": "suc",
     "top": 1,
-    "n": "Zamanda yolculuk eden bir seri katilin peşine düşen bir kadın. Polisiye ile mistik gerilimin karışımı. 18 Aralık'ta eklendi."
+    "n": "İsveç'in Åre kayak merkezinde cinayetleri araştıran iki dedektif; karlı, soğuk bir kuzey polisiyesi. 2. sezonda bir iş kadınının ve sezonluk bir işçinin ölümü soruşturuluyor. 2. sezon 27 Aralık'ta eklendi."
    },
    {
-    "t": "Şiddetin Tarihçesi",
-    "o": "A History of Violence",
-    "p": "nf",
-    "k": "Film",
+    "t": "The Lowdown",
+    "s": 2,
+    "o": "The Lowdown",
+    "p": "dp",
+    "k": "Dizi",
     "g": "suc",
-    "n": "David Cronenberg'den, sakin bir kasaba adamının geçmişinin peşine düşen bir suç gerilimi. 15 Aralık'ta eklendi."
+    "top": 1,
+    "n": "Tulsa'da yolsuzlukların peşine düşen, başı beladan kurtulmayan bir gazeteci (Ethan Hawke). 2. sezonda Oklahoma'daki bir cezaevinden kaybolan bir adamı arıyor. 2. sezon hafta içinde eklendi; kesin gün doğrulanamadı."
    },
    {
-    "t": "Lisey's Story",
+    "t": "Mouse",
     "s": 1,
-    "o": "Lisey's Story",
-    "p": "tv",
-    "k": "Dizi",
-    "g": "korku",
-    "n": "Stephen King'in kendi romanından uyarladığı, yazar kocasının ölümünden sonra karanlık bir geçmişle yüzleşen bir kadının hikâyesi. 17 Aralık'ta eklendi."
-   },
-   {
-    "t": "Strike",
-    "o": "Strike",
-    "p": "tv",
-    "k": "Dizi",
-    "g": "suc",
-    "n": "Londralı özel dedektif Cormoran Strike ve ortağı Robin'in cinayet davaları. 5. sezon 15 Aralık'ta eklendi.",
-    "s": 5
-   },
-   {
-    "t": "Gözcüler",
-    "o": "The Watchers",
-    "p": "tv",
-    "k": "Film",
-    "g": "korku",
-    "n": "İrlanda'nın ıssız bir ormanında mahsur kalan ve her gece görünmeyen bir şey tarafından izlenen insanlar. 17 Aralık'ta eklendi."
-   },
-   {
-    "t": "Manhunt",
-    "s": 1,
-    "o": "Manhunt",
-    "p": "tv",
-    "k": "Dizi",
-    "g": "savas",
-    "n": "Lincoln suikastının ardından katilin peşine düşülen 12 günlük av; tarih ile gerilimin buluştuğu bir mini dizi. 18 Aralık'ta eklendi."
-   },
-   {
-    "t": "Çıkış 8",
-    "o": "Exit 8",
-    "p": "tv",
-    "k": "Film",
-    "g": "korku",
-    "n": "Bitmeyen bir metro koridoruna sıkışan bir adamın, ayrıntılardaki tuhaflıkları yakalayarak çıkış aradığı Japon gerilim-korku filmi. 15 Aralık'ta eklendi."
-   },
-   {
-    "t": "Nürnberg",
-    "o": "Nuremberg",
-    "p": "tv",
-    "k": "Film",
-    "g": "savas",
-    "n": "İkinci Dünya Savaşı sonrası Nürnberg mahkemeleri döneminde geçen dram. 15 Aralık'ta eklendi."
-   },
-   {
-    "t": "Nil'de Ölüm",
-    "o": "Death on the Nile",
-    "p": "nf",
-    "k": "Film",
-    "g": "suc",
-    "n": "Agatha Christie uyarlaması, Hercule Poirot'nun Nil gezisindeki cinayet soruşturması. 16 Aralık'ta eklendi."
-   },
-   {
-    "t": "Amerikan Gangsteri",
-    "o": "American Gangster",
-    "p": "pv",
-    "k": "Film",
-    "g": "suc",
-    "n": "Ridley Scott'tan; 1970'lerin New York'unda uyuşturucu imparatorluğu kuran Frank Lucas ile onun peşine düşen dürüst bir polis. 16 Aralık'ta eklendi."
-   },
-   {
-    "t": "Ölümcül İlişki: Pamela Smart'ın Hikâyesi",
-    "o": "A Deadly Affair: The Pamela Smart Story",
-    "p": "nf",
-    "k": "Belgesel",
-    "g": "belgesel",
-    "film": 1,
-    "n": "Kocasının cinayetini genç sevgilisine işletmekle suçlanıp hapis cezası alan Pamela Smart davasını anlatan suç belgeseli. 16 Aralık'ta eklendi."
-   },
-   {
-    "t": "Karantina 2: Terminal",
-    "o": "Quarantine 2: Terminal",
-    "p": "nf",
-    "k": "Film",
-    "g": "korku",
-    "n": "Bir uçakta başlayıp karantinaya alınan bir havalimanı terminaline yayılan salgın korkusu. 17 Aralık'ta eklendi."
-   },
-   {
-    "t": "Prime Target",
-    "o": "Prime Target",
-    "p": "tv",
-    "k": "Dizi",
-    "g": "gizem",
-    "n": "Asal sayılarda bir örüntü bulmaya yaklaşan genç bir matematikçinin, bu keşfi durdurmak isteyen güçlerin hedefi olduğu komplo gerilimi. 16 Aralık'ta eklendi."
-   },
-   {
-    "t": "Chief of War",
-    "o": "Chief of War",
-    "p": "tv",
-    "k": "Dizi",
-    "g": "savas",
-    "n": "Jason Momoa'nın başrolde olduğu, 18. yüzyıl sonunda Hawaii adalarının birleşme savaşlarını anlatan tarihî savaş dizisi. 14 Aralık'ta eklendi."
-   },
-   {
-    "t": "Sharper",
-    "o": "Sharper",
-    "p": "tv",
-    "k": "Film",
-    "g": "suc",
-    "n": "New York'ta birbirine bağlanan dolandırıcılık hikâyeleri; kimin kimi kandırdığının sürekli değiştiği bir suç gerilimi. 18 Aralık'ta eklendi."
-   },
-   {
-    "t": "Söz",
-    "o": "",
+    "o": "Mouse",
     "p": "pv",
     "k": "Dizi",
-    "g": "savas",
-    "n": "Türk özel kuvvetlerinden bir timin operasyonlarını anlatan askerî dizi. 20 Aralık'ta eklendi."
+    "g": "suc",
+    "n": "Çocukluğunda korkunç bir olaya tanık olmuş bir dedektif ile acemi bir polisin psikopat bir seri katili kovaladığı, 20 bölümlük Kore gerilimi. 21 Aralık'ta eklendi."
+   },
+   {
+    "t": "Chloe",
+    "s": 1,
+    "o": "Chloe",
+    "p": "pv",
+    "k": "Dizi",
+    "g": "gizem",
+    "n": "Eski arkadaşının ölümünü saplantı hâline getiren bir kadın, sahte bir kimlikle onun çevresine sızıp gerçeği arıyor. 6 bölümlük psikolojik gerilim. 25 Aralık'ta eklendi."
+   },
+   {
+    "t": "Merhamet Yok",
+    "o": "Mercy",
+    "p": "pv",
+    "k": "Film",
+    "g": "gizem",
+    "n": "Yakın gelecekte karısını öldürmekle suçlanan bir dedektifin, yapay zekâ bir yargıca masumiyetini kanıtlamak için 90 dakikası var. Bilimkurgu gerilimi. 24 Aralık'ta eklendi."
+   },
+   {
+    "t": "The Rivals of Amziah King",
+    "o": "The Rivals of Amziah King",
+    "p": "tv",
+    "k": "Film",
+    "g": "suc",
+    "n": "Oklahoma kırsalında bal üreticisi bir müzisyen (Matthew McConaughey), evlatlık kızı ve her şeyi yok etmeye hazır rakipleri. Taşrada geçen bir suç gerilimi. 22 Aralık'ta eklendi."
+   },
+   {
+    "t": "Richard Jewell",
+    "o": "Richard Jewell",
+    "p": "nf",
+    "k": "Film",
+    "g": "suc",
+    "n": "Clint Eastwood'dan gerçek bir olay: 1996 Atlanta Olimpiyatları'nda bombayı bulan güvenlik görevlisinin, kahramanken bir anda şüpheliye dönüşmesi. 22 Aralık'ta eklendi."
+   },
+   {
+    "t": "Sadece Merhamet",
+    "o": "Just Mercy",
+    "p": "nf",
+    "k": "Film",
+    "g": "suc",
+    "n": "Gerçek bir davadan: genç bir avukat, işlemediği bir cinayet yüzünden idam cezası alan Walter McMillian'ı kurtarmaya çalışıyor. 24 Aralık'ta eklendi."
+   },
+   {
+    "t": "What Did Jack Do?",
+    "o": "What Did Jack Do?",
+    "p": "nf",
+    "k": "Film",
+    "g": "gizem",
+    "n": "David Lynch'ten 17 dakikalık siyah beyaz kısa film: bir dedektif, cinayetle suçlanan konuşan bir maymunu sorguluyor. Tuhaf ve gerçeküstü. 21 Aralık'ta eklendi."
+   },
+   {
+    "t": "Amandla",
+    "o": "Amandla",
+    "p": "nf",
+    "k": "Film",
+    "g": "suc",
+    "n": "Çocukluklarında yaşadıkları trajediden yıllar sonra, bir çete suçu yüzünden kanunun iki ayrı tarafında kalan iki kardeş. 23 Aralık'ta eklendi."
+   },
+   {
+    "t": "Tepenin Gözleri",
+    "o": "The Hills Have Eyes",
+    "p": "dp",
+    "k": "Film",
+    "g": "korku",
+    "n": "Alexandre Aja'nın yönettiği yeniden çevrim. Çölde mahsur kalan bir aile, eski bir nükleer deneme bölgesinde yaşayan mutantların hedefi oluyor. Sert bir korku filmi. 23 Aralık'ta eklendi."
+   },
+   {
+    "t": "Tepenin Gözleri 2",
+    "o": "The Hills Have Eyes 2",
+    "p": "dp",
+    "k": "Film",
+    "g": "korku",
+    "n": "Çöldeki terk edilmiş araştırma kampına gelen bir grup asker, tepelerdeki mutantlarla karşılaşıyor. İlk filmin devamı. 24 Aralık'ta eklendi."
    }
   ]
  },
- "archive": [],
+ "archive": [
+  {
+   "label": "14–20 Aralık 2026",
+   "items": [
+    {
+     "t": "Servant",
+     "s": 4,
+     "o": "Servant",
+     "p": "tv",
+     "k": "Dizi",
+     "g": "korku",
+     "top": 1,
+     "n": "M. Night Shyamalan imzalı psikolojik korku. Bebeğini kaybeden bir çiftin evine gelen genç bakıcı etrafında dönen, kapalı ve tekinsiz bir hikâye. Dört sezonun tamamı 16 Aralık'ta eklendi."
+    },
+    {
+     "t": "Gizemli Nehir",
+     "o": "Mystic River",
+     "p": "nf",
+     "k": "Film",
+     "g": "suc",
+     "top": 1,
+     "n": "Clint Eastwood'un yönettiği, çocukluk travmasını bir cinayet soruşturmasına bağlayan ağır bir suç draması. 16 Aralık'ta eklendi."
+    },
+    {
+     "t": "Shining Girls",
+     "s": 1,
+     "o": "Shining Girls",
+     "p": "tv",
+     "k": "Dizi",
+     "g": "gizem",
+     "top": 1,
+     "n": "Zamanda yolculuk eden bir seri katilin peşine düşen bir kadın. Polisiye ile mistik gerilimin karışımı. 18 Aralık'ta eklendi."
+    },
+    {
+     "t": "Şiddetin Tarihçesi",
+     "o": "A History of Violence",
+     "p": "nf",
+     "k": "Film",
+     "g": "suc",
+     "n": "David Cronenberg'den, sakin bir kasaba adamının geçmişinin peşine düşen bir suç gerilimi. 15 Aralık'ta eklendi."
+    },
+    {
+     "t": "Lisey's Story",
+     "s": 1,
+     "o": "Lisey's Story",
+     "p": "tv",
+     "k": "Dizi",
+     "g": "korku",
+     "n": "Stephen King'in kendi romanından uyarladığı, yazar kocasının ölümünden sonra karanlık bir geçmişle yüzleşen bir kadının hikâyesi. 17 Aralık'ta eklendi."
+    },
+    {
+     "t": "Strike",
+     "o": "Strike",
+     "p": "tv",
+     "k": "Dizi",
+     "g": "suc",
+     "n": "Londralı özel dedektif Cormoran Strike ve ortağı Robin'in cinayet davaları. 5. sezon 15 Aralık'ta eklendi.",
+     "s": 5
+    },
+    {
+     "t": "Gözcüler",
+     "o": "The Watchers",
+     "p": "tv",
+     "k": "Film",
+     "g": "korku",
+     "n": "İrlanda'nın ıssız bir ormanında mahsur kalan ve her gece görünmeyen bir şey tarafından izlenen insanlar. 17 Aralık'ta eklendi."
+    },
+    {
+     "t": "Manhunt",
+     "s": 1,
+     "o": "Manhunt",
+     "p": "tv",
+     "k": "Dizi",
+     "g": "savas",
+     "n": "Lincoln suikastının ardından katilin peşine düşülen 12 günlük av; tarih ile gerilimin buluştuğu bir mini dizi. 18 Aralık'ta eklendi."
+    },
+    {
+     "t": "Çıkış 8",
+     "o": "Exit 8",
+     "p": "tv",
+     "k": "Film",
+     "g": "korku",
+     "n": "Bitmeyen bir metro koridoruna sıkışan bir adamın, ayrıntılardaki tuhaflıkları yakalayarak çıkış aradığı Japon gerilim-korku filmi. 15 Aralık'ta eklendi."
+    },
+    {
+     "t": "Nürnberg",
+     "o": "Nuremberg",
+     "p": "tv",
+     "k": "Film",
+     "g": "savas",
+     "n": "İkinci Dünya Savaşı sonrası Nürnberg mahkemeleri döneminde geçen dram. 15 Aralık'ta eklendi."
+    },
+    {
+     "t": "Nil'de Ölüm",
+     "o": "Death on the Nile",
+     "p": "nf",
+     "k": "Film",
+     "g": "suc",
+     "n": "Agatha Christie uyarlaması, Hercule Poirot'nun Nil gezisindeki cinayet soruşturması. 16 Aralık'ta eklendi."
+    },
+    {
+     "t": "Amerikan Gangsteri",
+     "o": "American Gangster",
+     "p": "pv",
+     "k": "Film",
+     "g": "suc",
+     "n": "Ridley Scott'tan; 1970'lerin New York'unda uyuşturucu imparatorluğu kuran Frank Lucas ile onun peşine düşen dürüst bir polis. 16 Aralık'ta eklendi."
+    },
+    {
+     "t": "Ölümcül İlişki: Pamela Smart'ın Hikâyesi",
+     "o": "A Deadly Affair: The Pamela Smart Story",
+     "p": "nf",
+     "k": "Belgesel",
+     "g": "belgesel",
+     "film": 1,
+     "n": "Kocasının cinayetini genç sevgilisine işletmekle suçlanıp hapis cezası alan Pamela Smart davasını anlatan suç belgeseli. 16 Aralık'ta eklendi."
+    },
+    {
+     "t": "Karantina 2: Terminal",
+     "o": "Quarantine 2: Terminal",
+     "p": "nf",
+     "k": "Film",
+     "g": "korku",
+     "n": "Bir uçakta başlayıp karantinaya alınan bir havalimanı terminaline yayılan salgın korkusu. 17 Aralık'ta eklendi."
+    },
+    {
+     "t": "Prime Target",
+     "o": "Prime Target",
+     "p": "tv",
+     "k": "Dizi",
+     "g": "gizem",
+     "n": "Asal sayılarda bir örüntü bulmaya yaklaşan genç bir matematikçinin, bu keşfi durdurmak isteyen güçlerin hedefi olduğu komplo gerilimi. 16 Aralık'ta eklendi."
+    },
+    {
+     "t": "Chief of War",
+     "o": "Chief of War",
+     "p": "tv",
+     "k": "Dizi",
+     "g": "savas",
+     "n": "Jason Momoa'nın başrolde olduğu, 18. yüzyıl sonunda Hawaii adalarının birleşme savaşlarını anlatan tarihî savaş dizisi. 14 Aralık'ta eklendi."
+    },
+    {
+     "t": "Sharper",
+     "o": "Sharper",
+     "p": "tv",
+     "k": "Film",
+     "g": "suc",
+     "n": "New York'ta birbirine bağlanan dolandırıcılık hikâyeleri; kimin kimi kandırdığının sürekli değiştiği bir suç gerilimi. 18 Aralık'ta eklendi."
+    },
+    {
+     "t": "Söz",
+     "o": "",
+     "p": "pv",
+     "k": "Dizi",
+     "g": "savas",
+     "n": "Türk özel kuvvetlerinden bir timin operasyonlarını anlatan askerî dizi. 20 Aralık'ta eklendi."
+    }
+   ]
+  }
+ ],
  "library": [
+  {
+   "t": "Cliff Booth'un Başına Gelen Diğer Talihsizlikler",
+   "o": "The Further Mis-Adventures of Cliff Booth",
+   "p": "nf",
+   "k": "Film",
+   "g": "suc",
+   "n": "David Fincher'ın yönettiği, Quentin Tarantino'nun yazdığı film. 1977 Los Angeles'ında dublör Cliff Booth (Brad Pitt) şantaj, hırsızlık ve cinayet zincirine karışıyor."
+  },
+  {
+   "t": "Åre Cinayetleri",
+   "s": 2,
+   "o": "The Åre Murders",
+   "p": "nf",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "İsveç'in Åre kayak merkezinde cinayetleri araştıran iki dedektif; karlı, soğuk bir kuzey polisiyesi. 2. sezonda bir iş kadınının ve sezonluk bir işçinin ölümü soruşturuluyor."
+  },
+  {
+   "t": "The Lowdown",
+   "s": 2,
+   "o": "The Lowdown",
+   "p": "dp",
+   "k": "Dizi",
+   "g": "suc",
+   "n": "Tulsa'da yolsuzlukların peşine düşen, başı beladan kurtulmayan bir gazeteci (Ethan Hawke). 2. sezonda Oklahoma'daki bir cezaevinden kaybolan bir adamı arıyor."
+  },
   {
    "t": "Shining Girls",
    "s": 1,
