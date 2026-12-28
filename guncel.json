@@ -1,67 +1,63 @@
 {
- "tarih": "27 Aralık 2026",
- "saat": "06.50",
+ "tarih": "28 Aralık 2026",
+ "saat": "06.45",
  "gr": [
   {
    "n": "Türkiye",
    "t": [
     {
-     "i": "meclis",
-     "h": "Kılıçdaroğlu: Kurultaydan sonra genel başkanlığı bırakacağım",
-     "o": "CHP Genel Başkanı Kemal Kılıçdaroğlu, dün Adana'da partisini kurultaya, yani genel başkanın seçildiği büyük toplantıya götüreceğini ve ardından görevi bırakacağını söyledi. Kesin tarih vermedi, “çok yakında” demekle yetindi.",
-     "n": "Kılıçdaroğlu, partinin önce “kirliliklerden arınması” gerektiğini savundu. Cumhurbaşkanı seçilmek için oyların yarısından fazlası gerektiğinden ittifakların yeniden gündeme geleceğini de söyledi.",
-     "k": [
-      [
-       "Türk Haber",
-       "https://www.turkhaber.com/haber/kilicdaroglu-chp-yi-cok-yakinda-kurultaya-goturup-genel-baskanligi-birakacagim-4165315.html"
-      ],
-      [
-       "Yeni Akit",
-       "https://www.yeniakit.com.tr/haber/kilicdaroglu-adanada-partililerle-bulustu-partiyi-kurultaya-goturup-baskanligi-birakacagim-2040998.html"
-      ],
-      [
-       "Ege Saati",
-       "https://www.egesaati.com.tr/kilicdaroglu-kurultay-genel-baskanligi-birakacagim"
-      ]
-     ]
-    },
-    {
-     "i": "adalet",
-     "h": "Fon soruşturmasında dört tanınmış isim tahliye edildi",
-     "o": "Yatırım fonlarıyla ilgili soruşturmada tutuklu dört kişinin tahliye edildiği dün duyuruldu. Eski Takasbank Genel Müdürü Yunus Arıncı ile eski AK Parti milletvekili Ertan Aydın ev hapsine alındı. Tera Portföy Genel Müdürü Alper Öztürk ile eski Tarım ve Orman Bakan Yardımcısı Mustafa Aksu'ya ise yurt dışına çıkış yasağı ve düzenli imza verme şartı getirildi.",
-     "n": "Soruşturmayı İstanbul Başsavcılığı, eylüldeki sert borsa düşüşünün ardından başlattı. Adalet Bakanı Akın Gürlek 16 Aralık'ta 679 şüpheli ve 140 tutuklu olduğunu açıklamıştı. Tahliye, suçsuzluk ya da suçluluk kararı anlamına gelmiyor.",
-     "k": [
-      [
-       "Medyascope",
-       "https://medyascope.tv/2026/12/26/fon-sorusturmasinda-pes-pese-tahliyeler/"
-      ],
-      [
-       "Olay Medya",
-       "https://www.olaymedya.com/ekonomi/17425819/fon-sorusturmasinda-pes-pese-tahliye-iki-isme-ev-hapsi-ikisine-imza-sarti"
-      ],
-      [
-       "Milli Nizam",
-       "https://www.millinizam.com/gundem/fon-sorusturmasi-dosyasi-679-supheli-140-tutuklu-ve-ev-hapsiyle-cikan-isimler/52999/"
-      ]
-     ]
-    },
-    {
      "i": "afet",
-     "h": "Van depremleri: 1.308 ev ve iş yeri ağır hasarlı ya da yıkık",
-     "o": "Van'ın Muradiye ilçesindeki depremlerin ardından yapılan incelemede 1.308 bağımsız bölümün ağır hasarlı veya yıkık olduğu belirlendi. Bağımsız bölüm, bir binadaki her bir daire veya dükkân demek. Şimdiye kadar 15.644 bölüm incelendi.",
-     "n": "Bakan Murat Kurum'un daha önce açıkladığı sayı 813 ağır hasarlı ve 41 yıkıktı. İncelemeler sürdüğü için rakam değişebilir.",
+     "h": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
+     "o": "Tarım ve Orman Bakanı İbrahim Yumaklı, depremlerin vurduğu Muradiye'nin bütün mahallelerinin “genel hayata etkili afet bölgesi” ilan edildiğini dün açıkladı. Ağır hasarlı bölüm sayısı 1.617'ye çıktı; bu sayıya evlerin yanında ahır, depo ve iş yerleri de dâhil. 20 ve 21 Aralık'taki 5,7 ve 5,4 büyüklüğündeki depremlerde can kaybı olmadı, beş kişi yaralandı.",
+     "n": "Yumaklı'ya göre 1.331 kişi misafirhane, yurt ve otellerde kalıyor, ilçeye 1.000 konteyner gönderildi. Köylerdeki ev ve ahırların eylül sonuna kadar teslim edilmesi hedefleniyor.",
      "k": [
       [
-       "Anadolu Ajansı",
-       "https://www.aa.com.tr/tr/gundem/vanda-depremlerin-ardindan-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi/4171956"
+       "Haberler.com / Anadolu Ajansı",
+       "https://www.haberler.com/guncel/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-20565911-haberi/"
+      ],
+      [
+       "Cumhuriyet",
+       "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420"
+      ],
+      [
+       "Yeni Şafak",
+       "https://yenisafak.com/gundem/muradiye-afet-bolgesi-ilan-edildi-4886537"
+      ]
+     ]
+    },
+    {
+     "i": "diplomasi",
+     "h": "BBC: Türkiye, Hamas liderini suikast endişesiyle korumaya aldı",
+     "o": "BBC'ye konuşan ve adı açıklanmayan bir Filistinli yetkili, Türkiye'nin Hamas lideri Halil el-Hayye'yi İstanbul'da sıkı korunan bir yere yerleştirdiğini öne sürdü. Yetkiliye göre bunun nedeni, İsrail'in suikast planına işaret eden gizli yazışmaların tespit edilmesi. İddia tek bir kaynağa dayanıyor; incelediğimiz haberlerde Türkiye'nin veya İsrail'in resmî yanıtı yer almıyor.",
+     "n": "Hamas, Gazze'yi yöneten Filistinli silahlı örgüt ve siyasi harekettir. El-Hayye, İsrail'in Eylül 2025'te Katar'ın başkenti Doha'ya düzenlediği hava saldırısından sağ kurtulmuştu.",
+     "k": [
+      [
+       "Gazete Oksijen",
+       "https://gazeteoksijen.com/dunya/filistinli-yetkili-bbcye-konustu-israil-suikatindan-endisenen-turkiye-hamas-liderini-koruma-altina-aldi-300913"
+      ],
+      [
+       "Karar",
+       "https://www.karar.com/dunya-haberleri/netanyahunun-gorevdeki-son-haftalarinda-suikast-alarmi-ankara-hamas-2092957"
+      ],
+      [
+       "Takvim",
+       "https://www.takvim.com.tr/guncel/2026/12/27/israilden-hamas-lideri-hayyeye-istanbulda-suikast-plani-iddiasi"
+      ]
+     ]
+    },
+    {
+     "i": "meclis",
+     "h": "Bahçeli, 2027'nin barış yılı olması için belge yayımladı",
+     "o": "MHP Genel Başkanı Devlet Bahçeli, “Barış 2027” adını verdiği bir belgeyle dünyaya barış çağrısı yaptı. Belgede 11 ilke sıralanıyor. Bahçeli, 2027'nin barış yılı olması için ilk adımı atmaya hazır olduklarını belirtti.",
+     "n": "MHP, iktidardaki AK Parti'nin Cumhur İttifakı'ndaki ortağı. Belge bir partinin görüşlerini anlatıyor; bir yasa veya hükümet kararı değil.",
+     "k": [
+      [
+       "İstiklal",
+       "https://www.istiklal.com.tr/genel/gunun-ozeti-27-12-2026-pazar-1114229h"
       ],
       [
        "Milli Nizam",
-       "https://www.millinizam.com/gundem/muradiye-depremlerinde-1308-bagimsiz-bolum-agir-hasarli-ya-da-yikik-15-bin-644-birim-incelendi/52982/"
-      ],
-      [
-       "Mynet",
-       "https://www.mynet.com/haber/van-daki-depremlerin-ardindan-bakan-kurum-bilancoyu-acikladi-813-bagimsiz-bolum-agir-hasarli-41-i-yikildi-110107326380"
+       "https://www.millinizam.com/politika/bahceli-turk-barisi-11-ilke-kudus-pakti-kuresel-baris-komisyonu/53062/"
       ]
      ]
     }
@@ -72,61 +68,57 @@
    "t": [
     {
      "i": "savas",
-     "h": "İsrail, Hizbullah'ın askerî liderini hedef aldı",
-     "o": "İsrail ordusu, Lübnan'daki silahlı örgüt ve siyasi parti Hizbullah'ın genelkurmay başkanı olarak tanıttığı Bilal Ebu İsa'yı dün Beyrut'un güneyinde bir daireye düzenlediği saldırıda öldürdüğünü duyurdu. CBS News'a konuşan bir ordu kaynağı ise ölümün henüz kesinleşmediğini söyledi.",
-     "n": "CBS'e göre bu, Başbakan Gadi Eisenkot göreve geldiğinden beri İsrail'in Beyrut yakınına ilk saldırısı. İki ülke haziranda ateşkesi yenilemişti; İsrail ordusu misillemeye karşı alarma geçtiğini açıkladı.",
+     "h": "Rus saldırılarında Ukrayna'da en az 12 kişi öldü",
+     "o": "Ukraynalı yetkililer, Rusya'nın saldırılarında ülke genelinde en az 12 kişinin öldüğünü dün açıkladı. Doğudaki Donetsk ve Harkiv bölgelerinde dörder kişi hayatını kaybetti. Başkent Kiev'de de bir insansız hava aracı beş katlı bir apartmana çarptı, bir kişi öldü.",
+     "n": "Komşu Moldova üç insansız hava aracının hava sahasına girdiğini, bir tanesinin de bir köye düştüğünü bildirdi; kime ait olduklarını söylemedi. Ukrayna Devlet Başkanı Zelenskiy'e göre Rusya son bir haftada 1.750'den fazla saldırı aracı gönderdi.",
      "k": [
       [
-       "CBS News",
-       "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+       "PBS / AP",
+       "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
       ],
       [
-       "South China Morning Post",
-       "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
+       "RTÉ",
+       "https://www.rte.ie/news/world/2026/1227/1604118-ukraine-russia/"
+      ]
+     ]
+    },
+    {
+     "i": "secim",
+     "h": "Sırbistan'da öğrencilerin adayı seçim zaferini ilan etti",
+     "o": "Sırbistan'da dün yapılan cumhurbaşkanlığı seçiminde öğrenci hareketinin desteklediği kimya akademisyeni Radomir Saičić zaferini ilan etti. Hareket, ilk sonuçlara göre oyların yaklaşık yüzde 87'sini aldığını açıkladı. Katılımın yüzde 30 dolayında kaldığı tahmin ediliyor.",
+     "n": "Öğrenci hareketi yaklaşık iki ay önce genel seçimi de kazanmış, Aleksandar Vučić'in partisinin 14 yıllık iktidarını bitirmişti. Vučić'in partisi bu seçimi boykot etti. Sırbistan'da asıl yürütme gücü başbakanda.",
+     "k": [
+      [
+       "Euronews",
+       "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
       ],
       [
-       "Jerusalem Post",
-       "https://www.jpost.com/israel-news/defense-news/article-919420"
+       "AnewZ",
+       "https://anewz.tv/world/world-news/28563/serbias-saicic-wins-presidential-vote-amid-low-turnout/news"
+      ],
+      [
+       "New Union Post",
+       "https://newunionpost.eu/2026/12/27/serbia-presidential-election-saicic/"
       ]
      ]
     },
     {
      "i": "savas",
-     "h": "Riyad'a düşen füze parçaları iki kişinin ölümüne yol açtı",
-     "o": "Suudi Arabistan'ın başkenti Riyad'da dün, havada vurulan bir füzenin parçaları iki kadının ölümüne, 24 kişinin yaralanmasına neden oldu. Füzeyi, Yemen'de İran'ın desteklediği silahlı grup Husilerin attığı bildirildi. Yemen hükümeti de Husilerin Taiz kentinde bir okula insansız hava aracıyla saldırdığını, yedi kişinin öldüğünü açıkladı.",
-     "n": "Bir gün önce Husilerin yönettiği Ras İsa petrol limanı vurulmuş, Husilere bağlı medya bundan Suudi Arabistan'ı sorumlu tutmuştu. Al Jazeera, Yemen'deki çatışmaların şiddetlendiğini yazıyor.",
+     "h": "Husiler, Suudi Arabistan'ın Sana'daki sarayı vurduğunu öne sürdü",
+     "o": "Yemen'de İran'ın desteklediği silahlı grup Husiler, Suudi Arabistan'ın dün başkent Sana'daki cumhurbaşkanlığı sarayını ve bir elektrik santralini vurduğunu öne sürdü. Husilerin televizyonu, Taiz bölgesinde bir pazara yapılan saldırıda da 11 kişinin öldüğünü duyurdu. Suudi Arabistan bu iddialar hakkında hemen açıklama yapmadı.",
+     "n": "Suudi Arabistan'ın öncülük ettiği askerî koalisyon ise Husilerin Cidde'de bir elektrik santralindeki trafoyu vurduğunu açıkladı ve sert karşılık vereceğini söyledi. Bir gün önce Riyad'a düşen füze parçaları iki kadının ölümüne yol açmıştı.",
      "k": [
       [
-       "Al Jazeera",
-       "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+       "The Nation",
+       "https://www.nation.com.pk/28-Dec-2026/11-killed-reported-saudi-strike-yemen-market"
       ],
       [
-       "The National",
-       "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/"
+       "Anadolu Ajansı",
+       "https://aa.com.tr/en/middle-east/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa/4172130"
       ],
       [
-       "SquawkNews",
-       "https://squawknews.com/news/1159288-aap-rolling-news-bulletin-december-27-0030"
-      ]
-     ]
-    },
-    {
-     "i": "savas",
-     "h": "Ateşkes biter bitmez Kiev'in enerji tesisleri vuruldu",
-     "o": "Rusya, 48 saatlik Noel ateşkesinin dün 00.01'de bitmesinden kısa süre sonra Ukrayna'nın başkenti Kiev'de enerji tesislerini vurdu. Kyiv Independent'a göre bir kişi öldü, 13 kişi yaralandı. Ukrayna Devlet Başkanı Zelenskiy, bir elektrik santraline yapılan saldırıda Kuzey Kore yapımı füzeler kullanıldığını öne sürdü.",
-     "n": "Zelenskiy, Rusya'nın yılbaşından birkaç gün önce çok daha büyük bir saldırı düzenleyebileceği uyarısında da bulundu.",
-     "k": [
-      [
-       "Kyiv Independent",
-       "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
-      ],
-      [
-       "Fox News",
-       "https://foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
-      ],
-      [
-       "Clash Report",
-       "https://clashreport.com/world/articles/zelensky-says-russia-used-north-korean-missiles-to-strike-kyiv-qsng7blfi6r"
+       "Arab Times",
+       "https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa/"
       ]
      ]
     }
