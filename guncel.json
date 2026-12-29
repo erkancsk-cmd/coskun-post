@@ -1,63 +1,55 @@
 {
- "tarih": "28 Aralık 2026",
- "saat": "06.45",
+ "tarih": "29 Aralık 2026",
+ "saat": "06.50",
  "gr": [
   {
    "n": "Türkiye",
    "t": [
     {
-     "i": "afet",
-     "h": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi",
-     "o": "Tarım ve Orman Bakanı İbrahim Yumaklı, depremlerin vurduğu Muradiye'nin bütün mahallelerinin “genel hayata etkili afet bölgesi” ilan edildiğini dün açıkladı. Ağır hasarlı bölüm sayısı 1.617'ye çıktı; bu sayıya evlerin yanında ahır, depo ve iş yerleri de dâhil. 20 ve 21 Aralık'taki 5,7 ve 5,4 büyüklüğündeki depremlerde can kaybı olmadı, beş kişi yaralandı.",
-     "n": "Yumaklı'ya göre 1.331 kişi misafirhane, yurt ve otellerde kalıyor, ilçeye 1.000 konteyner gönderildi. Köylerdeki ev ve ahırların eylül sonuna kadar teslim edilmesi hedefleniyor.",
+     "i": "diplomasi",
+     "h": "Türkiye'den ABD'nin Küba saldırısına iki ayrı açıklama",
+     "o": "Meclis Başkanı Numan Kurtulmuş, ABD'nin dün Küba'ya düzenlediği saldırıya tepki gösterdi ve ülkelerin eşit egemenliği ilkesinin çiğnenmesinin kabul edilemeyeceğini söyledi. Dışişleri Bakanlığı da saatler sonra bir açıklama yaptı. Cumhuriyet ve BirGün'e göre bakanlığın metninde ABD'nin adı ve “kınama” sözü geçmiyor.",
+     "n": "soL Haber'e göre bakanlık, saldırı yerine “Küba'da yaşanan gelişmeler” ifadesini kullandı. Saldırının ayrıntıları “Dünya” bölümünde.",
      "k": [
       [
-       "Haberler.com / Anadolu Ajansı",
-       "https://www.haberler.com/guncel/muradiye-genel-hayata-etkili-afet-bolgesi-ilan-20565911-haberi/"
+       "İşçi Haber",
+       "https://www.iscihaber.net/gundem/numan-kurtulmustan-abdnin-kuba-saldirisina-tepki-egemen-esitlik-ilkesinin-cignenmesi-kabul-edilemez/294689"
+      ],
+      [
+       "Habertürk",
+       "https://www.haberturk.com/dunya/disisleri-bakanligi-ve-tbmm-baskani-numan-kurtulmus-tan-kuba-saldirisiyla-ilgili-aciklamalar-3938472"
       ],
       [
        "Cumhuriyet",
-       "https://www.cumhuriyet.com.tr/turkiye/son-dakika-depremin-vurdugu-muradiye-icin-yeni-karar-afet-bolgesi-ilan-edildi-2568420"
+       "https://cumhuriyet.com.tr/turkiye/disisleri-bakanligi-ndan-saatler-sonra-kuba-aciklamasi-kinama-ve-abd-yok-2568764"
       ],
       [
-       "Yeni Şafak",
-       "https://yenisafak.com/gundem/muradiye-afet-bolgesi-ilan-edildi-4886537"
+       "BirGün",
+       "https://www.birgun.net/haber/disisleri-nden-kuba-aciklamasi-abd-yok-saldiri-yok-kinama-yok-754545"
+      ],
+      [
+       "soL Haber",
+       "https://haber.sol.org.tr/haber/bakanlik-abdnin-kuba-saldirisina-saldiri-diyemedi-kubada-yasanan-gelismeler-dedi-417806"
       ]
      ]
     },
     {
-     "i": "diplomasi",
-     "h": "BBC: Türkiye, Hamas liderini suikast endişesiyle korumaya aldı",
-     "o": "BBC'ye konuşan ve adı açıklanmayan bir Filistinli yetkili, Türkiye'nin Hamas lideri Halil el-Hayye'yi İstanbul'da sıkı korunan bir yere yerleştirdiğini öne sürdü. Yetkiliye göre bunun nedeni, İsrail'in suikast planına işaret eden gizli yazışmaların tespit edilmesi. İddia tek bir kaynağa dayanıyor; incelediğimiz haberlerde Türkiye'nin veya İsrail'in resmî yanıtı yer almıyor.",
-     "n": "Hamas, Gazze'yi yöneten Filistinli silahlı örgüt ve siyasi harekettir. El-Hayye, İsrail'in Eylül 2025'te Katar'ın başkenti Doha'ya düzenlediği hava saldırısından sağ kurtulmuştu.",
+     "i": "adalet",
+     "h": "Özgür Özel, fon soruşturmasındaki tahliyelere tepki gösterdi",
+     "o": "YENİ Parti Genel Başkanı Özgür Özel, yatırım fonlarında vurgun yapıldığı iddiasıyla yürütülen soruşturmadaki peş peşe tahliyeleri eleştirdi. Özel, dosyanın üstünün kapatılacağını öne sürdü. Partisinin bazı tutuklularla görüşme isteğinin, bu kişiler yılbaşına kadar serbest kalabilir denilerek geri çevrildiğini söyledi.",
+     "n": "Soruşturmayı İstanbul Cumhuriyet Başsavcılığı yürütüyor. Medyascope'a göre eski Takasbank Genel Müdürü Yunus Arıncı ile eski AK Parti milletvekili Ertan Aydın 26 Aralık'ta cezaevinden çıkarılıp ev hapsine alındı. Haklarında kesinleşmiş bir suç kararı yok; soruşturma sürüyor.",
      "k": [
       [
-       "Gazete Oksijen",
-       "https://gazeteoksijen.com/dunya/filistinli-yetkili-bbcye-konustu-israil-suikatindan-endisenen-turkiye-hamas-liderini-koruma-altina-aldi-300913"
+       "Medyascope",
+       "https://medyascope.tv/2026/12/28/ozgur-ozelden-fon-sorusturmasi-tahliyeyelerine-tepki-paldir-kuldur-ustunu-kapatip-gececekler/"
       ],
       [
-       "Karar",
-       "https://www.karar.com/dunya-haberleri/netanyahunun-gorevdeki-son-haftalarinda-suikast-alarmi-ankara-hamas-2092957"
+       "Gerçek Haberci",
+       "https://www.gercekhaberci.com/gundem/ozgur-ozel-fon-sorusturmasinda-tahliyeler-basladi-dosyanin-ustunu-kapatacaklar/273865"
       ],
       [
-       "Takvim",
-       "https://www.takvim.com.tr/guncel/2026/12/27/israilden-hamas-lideri-hayyeye-istanbulda-suikast-plani-iddiasi"
-      ]
-     ]
-    },
-    {
-     "i": "meclis",
-     "h": "Bahçeli, 2027'nin barış yılı olması için belge yayımladı",
-     "o": "MHP Genel Başkanı Devlet Bahçeli, “Barış 2027” adını verdiği bir belgeyle dünyaya barış çağrısı yaptı. Belgede 11 ilke sıralanıyor. Bahçeli, 2027'nin barış yılı olması için ilk adımı atmaya hazır olduklarını belirtti.",
-     "n": "MHP, iktidardaki AK Parti'nin Cumhur İttifakı'ndaki ortağı. Belge bir partinin görüşlerini anlatıyor; bir yasa veya hükümet kararı değil.",
-     "k": [
-      [
-       "İstiklal",
-       "https://www.istiklal.com.tr/genel/gunun-ozeti-27-12-2026-pazar-1114229h"
-      ],
-      [
-       "Milli Nizam",
-       "https://www.millinizam.com/politika/bahceli-turk-barisi-11-ilke-kudus-pakti-kuresel-baris-komisyonu/53062/"
+       "Kronos",
+       "https://kronos42.news/ozgur-ozel-fon-sorusturmasi-cikisi-konusmayanlar-tahliye-mi-bekliyor/"
       ]
      ]
     }
@@ -68,57 +60,61 @@
    "t": [
     {
      "i": "savas",
-     "h": "Rus saldırılarında Ukrayna'da en az 12 kişi öldü",
-     "o": "Ukraynalı yetkililer, Rusya'nın saldırılarında ülke genelinde en az 12 kişinin öldüğünü dün açıkladı. Doğudaki Donetsk ve Harkiv bölgelerinde dörder kişi hayatını kaybetti. Başkent Kiev'de de bir insansız hava aracı beş katlı bir apartmana çarptı, bir kişi öldü.",
-     "n": "Komşu Moldova üç insansız hava aracının hava sahasına girdiğini, bir tanesinin de bir köye düştüğünü bildirdi; kime ait olduklarını söylemedi. Ukrayna Devlet Başkanı Zelenskiy'e göre Rusya son bir haftada 1.750'den fazla saldırı aracı gönderdi.",
+     "h": "ABD Küba'yı vurdu; Trump “bu son değil” dedi",
+     "o": "ABD dün Küba'nın başkenti Havana'daki liman ve tersane bölgesini bombaladı. ABD Başkanı Donald Trump, burada insansız hava aracı ve füze üretildiğini öne sürdü; Küba karşılık verirse çok daha ağır bir saldırı düzenleyeceğini söyledi. Küba Devlet Başkanı Miguel Díaz-Canel ise ellerinde saldırı silahı bulunmadığını, baskı altında görüşmeyeceklerini ve ülkelerini savunacaklarını açıkladı.",
+     "n": "Birleşmiş Milletler Genel Sekreteri António Guterres saldırıyı uluslararası hukukun ihlali olarak niteledi. Küba, Güvenlik Konseyi'nin acil toplanmasını istedi. İncelediğimiz haberlerde can kaybına dair bir sayı yer almıyor.",
      "k": [
       [
-       "PBS / AP",
-       "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+       "ABC News (Avustralya)",
+       "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
       ],
       [
-       "RTÉ",
-       "https://www.rte.ie/news/world/2026/1227/1604118-ukraine-russia/"
-      ]
-     ]
-    },
-    {
-     "i": "secim",
-     "h": "Sırbistan'da öğrencilerin adayı seçim zaferini ilan etti",
-     "o": "Sırbistan'da dün yapılan cumhurbaşkanlığı seçiminde öğrenci hareketinin desteklediği kimya akademisyeni Radomir Saičić zaferini ilan etti. Hareket, ilk sonuçlara göre oyların yaklaşık yüzde 87'sini aldığını açıkladı. Katılımın yüzde 30 dolayında kaldığı tahmin ediliyor.",
-     "n": "Öğrenci hareketi yaklaşık iki ay önce genel seçimi de kazanmış, Aleksandar Vučić'in partisinin 14 yıllık iktidarını bitirmişti. Vučić'in partisi bu seçimi boykot etti. Sırbistan'da asıl yürütme gücü başbakanda.",
-     "k": [
-      [
-       "Euronews",
-       "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
+       "NBC News",
+       "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
       ],
       [
-       "AnewZ",
-       "https://anewz.tv/world/world-news/28563/serbias-saicic-wins-presidential-vote-amid-low-turnout/news"
-      ],
-      [
-       "New Union Post",
-       "https://newunionpost.eu/2026/12/27/serbia-presidential-election-saicic/"
+       "Medyascope",
+       "https://medyascope.tv/2026/12/28/28-aralik-2026-gunun-en-onemli-haberleri/"
       ]
      ]
     },
     {
      "i": "savas",
-     "h": "Husiler, Suudi Arabistan'ın Sana'daki sarayı vurduğunu öne sürdü",
-     "o": "Yemen'de İran'ın desteklediği silahlı grup Husiler, Suudi Arabistan'ın dün başkent Sana'daki cumhurbaşkanlığı sarayını ve bir elektrik santralini vurduğunu öne sürdü. Husilerin televizyonu, Taiz bölgesinde bir pazara yapılan saldırıda da 11 kişinin öldüğünü duyurdu. Suudi Arabistan bu iddialar hakkında hemen açıklama yapmadı.",
-     "n": "Suudi Arabistan'ın öncülük ettiği askerî koalisyon ise Husilerin Cidde'de bir elektrik santralindeki trafoyu vurduğunu açıkladı ve sert karşılık vereceğini söyledi. Bir gün önce Riyad'a düşen füze parçaları iki kadının ölümüne yol açmıştı.",
+     "h": "Yemen'de pazara saldırı: Taraflar birbirini suçluyor",
+     "o": "Yemen'in Taiz bölgesinde pazar günü bir pazar yerine düzenlenen saldırıda ölenlerin sayısı arttı; The National en az 18, başka haberler 11 veya 12 ölü bildiriyor. İran'ın desteklediği silahlı grup Husiler, saldırıyı Suudi Arabistan'ın yaptığını söylüyor. Yemen hükümetine bağlı güçler ise pazara Husilerin attığı bir füzenin düştüğünü dün öne sürdü.",
+     "n": "Suudi Arabistan pazar saldırısı hakkında hemen açıklama yapmadı. Yemen'de 2022'deki ateşkesin ardından yıllarca süren sakin dönem temmuzda bozuldu; çatışmalar yeniden başladı.",
      "k": [
       [
-       "The Nation",
-       "https://www.nation.com.pk/28-Dec-2026/11-killed-reported-saudi-strike-yemen-market"
+       "The National",
+       "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/"
       ],
       [
-       "Anadolu Ajansı",
-       "https://aa.com.tr/en/middle-east/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa/4172130"
+       "CTV News",
+       "https://www.ctvnews.ca/world/mideast-conflict/article/12-killed-in-airstrike-at-yemeni-market-and-other-mideast-news/"
       ],
       [
-       "Arab Times",
-       "https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa/"
+       "Al Jazeera",
+       "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
+      ]
+     ]
+    },
+    {
+     "i": "genel",
+     "h": "Kamerun'da konser öncesi izdiham: En az 21 ölü",
+     "o": "Orta Afrika ülkesi Kamerun'da, Fransız rapçi Tiakola'nın hafta sonundaki konseri öncesinde izdiham çıktı. Yetkililer en az 21 kişinin öldüğünü açıkladı. Medyascope'un haberine göre 31 kişi de yaralandı.",
+     "n": "Medyascope'a göre Tiakola, Afrika turnesinin kalan konserlerini iptal etti.",
+     "k": [
+      [
+       "CBC",
+       "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264"
+      ],
+      [
+       "Billboard",
+       "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/"
+      ],
+      [
+       "Medyascope",
+       "https://medyascope.tv/2026/12/28/28-aralik-2026-gunun-en-onemli-haberleri/"
       ]
      ]
     }
