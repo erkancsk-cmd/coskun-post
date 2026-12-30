@@ -4,8 +4,38 @@
    {
     "k": "Hükümete yakın",
     "n": "Hükümete yakın muhafazakârlar",
-    "o": "Kaplan: ABD'nin Küba saldırısı hukuka aykırı, kural güçsüzü bağlıyor.",
+    "o": "Selvi: Hal Yasası fahiş fiyatla mücadelede önemli bir adım olacak.",
     "t": [
+     {
+      "i": "ticaret",
+      "h": "Hal Yasası çıkarsa hem üretici hem tüketici kazanacak",
+      "p": "**Selvi**, üreticinin sattığı fiyatla tüketicinin ödediği fiyat arasındaki farkı ele alıyor. Hazırlanan yeni Hal Yasası'nın fiyatları hemen düşüreceğini düşünmüyor, ama yasayı önemli bir adım sayıyor. Asıl sorunun kâr değil, fahiş fiyat olduğunu yazıyor.\nAktardığına göre yasanın 2027'nin ilk üç ayında çıkarılması hedefleniyor. Üretici birliklerine vergi istisnası gelecek, hallerdeki doğrudan satış payları yüzde 20'den yüzde 30'a çıkacak. Halleri belediyelerin yanında Ticaret, Maliye ve İçişleri bakanlıkları da denetleyecek.",
+      "y": [
+       [
+        "Üretici ve tüketicinin beklediği Hal Yasası'yla neler getiriliyor?",
+        "Abdulkadir Selvi",
+        "Hürriyet",
+        "30 Aralık",
+        "",
+        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/uretici-ve-tuketicinin-bekledigi-hal-yasasiyla-neler-getiriliyor-43431315"
+       ]
+      ]
+     },
+     {
+      "i": "teknoloji",
+      "h": "KAAN'la alay edenlere en iyi yanıtı bir paspas verdi",
+      "p": "2021'de CHP'li bir belediye meclisi üyesi, savaş uçağı KAAN'ın ilk parçasını kalorifer peteğine benzetmişti. 2023'te de kokpitteki kırmızı çubuk “vileda sapı” diye alay konusu olmuştu. Uçağı üreten TUSAŞ, yeni prototipin uçuşu üzerine, bir görevlinin paspası kalorifer peteğine yasladığı kısa bir video yayımladı.\n**Kaplan** bu yanıtı yerinde buluyor. Ciddiyetsiz bir eleştiriye uzun açıklama yapmanın, karşı tarafa gereğinden fazla önem vermek olacağını düşünüyor. Alay edenleri bilgisizlikle ve yerli üretime önyargıyla suçluyor.",
+      "y": [
+       [
+        "KAAN ve o paspas",
+        "Hilal Kaplan",
+        "Sabah",
+        "30 Aralık",
+        "",
+        "https://www.sabah.com.tr/yazarlar/hilalkaplan/2026/12/30/kaan-ve-o-paspas"
+       ]
+      ]
+     },
      {
       "i": "savas",
       "h": "ABD'nin Küba saldırısı: Güçlü olan kural tanımıyor",
@@ -28,44 +58,52 @@
         "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/kubada-abdnin-adami-yegen-castro-mu-43430111"
        ]
       ]
-     },
-     {
-      "i": "dunya",
-      "h": "Dünya Gazze'ye sessiz kalmadı, Türkiye de kalmamalı",
-      "p": "**Aktaş**, İsrail'in Gazze'de soykırım yaptığını savunuyor ve buna karşı gösterilerin dünyaya yayıldığını yazıyor. Ona göre medyadaki İsrail yanlısı tekel kırıldı, insanlar sosyal medya üzerinden örgütlenebiliyor. Filistin'i desteklemenin sanatçı ve akademisyenler için eskiden kariyer riski olduğunu, bugün ise avantaja dönüştüğünü öne sürüyor. Brezilya, Sırbistan ve ABD seçimlerini de Filistin yanlılarının kazandığını iddia ediyor, ama bu yoruma kaynak göstermiyor.",
-      "y": [
-       [
-        "Dünya susmadı, biz de susmayacağız",
-        "İhsan Aktaş",
-        "Yeni Şafak",
-        "29 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/ihsan-aktas/dunya-susmadi-biz-de-susmayacagiz-4886795"
-       ]
-      ]
-     },
-     {
-      "i": "secim",
-      "h": "Seçim Nisan 2028'e doğru gidiyor, sonucu kararsızlar belirler",
-      "p": "**Selvi**, seçim tarihinin henüz kesinleşmediğini ama netleşmeye başladığını yazıyor. Adını vermediği siyasi kaynaklara dayanarak Nisan 2028'in öne çıktığını aktarıyor. En büyük bilinmezi, muhalefetin kimi aday göstereceği olarak görüyor.\nİki araştırma şirketinin anketini de aktarıyor: İkisinde de AK Parti birinci, YENİ Parti ikinci. Kararsızların oranı GENAR'da yüzde 22,4, ASAL'da yüzde 31,8. Yazara göre sonucu büyük olasılıkla bu seçmenler belirleyecek.",
-      "y": [
-       [
-        "Seçim tarihi netleşiyor",
-        "Abdulkadir Selvi",
-        "Hürriyet",
-        "28 Aralık",
-        "",
-        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/secim-tarihi-netlesiyor-43429090"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "İktidara mesafeli",
     "n": "İktidara mesafeli muhafazakârlar",
-    "o": "Oğur: İktidar artık kendi seçmenini de dinlemiyor.",
+    "o": "Akyol: Fon skandalındaki yapısal sorunların üstü örtülmesin.",
     "t": [
+     {
+      "i": "adalet",
+      "h": "Fon skandalının üstü örtülmesin, yenisine zemin hazırlanmasın",
+      "p": "İki yazar da fon skandalının kapanmış sayılmasına karşı çıkıyor.\n**Akyol**, Danıştay'ın eski BDDK Başkanı Şahap Kavcıoğlu ile dört yöneticinin soruşturma iznine yaptığı itirazı oy birliğiyle reddettiğini yazıyor. Böylece haklarında soruşturma yürütülebilecek. Yazar bu kararı, yargıdaki siyasallaşmaya rağmen Danıştay'ın bağımsız davranabildiğine örnek gösteriyor. BDDK'nın, kendi denetim raporlarındaki uyarılara rağmen işlem yapmamasını başlı başına bir sorun sayıyor.\n**Berkan**, iktidarın seçim öncesinde borsayı yükseltmek istediğini ve bunun ikinci bir fon soygununa zemin hazırladığını öne sürüyor. Bu öngörüsü için kanıt göstermiyor. Mehmet **Şimşek**'in, parasının tamamını alamayan yatırımcı sayısını 46 bin olarak açıkladığını aktarıyor.",
+      "y": [
+       [
+        "Danıştay'ın Kavcıoğlu kararı",
+        "Taha Akyol",
+        "Karar",
+        "30 Aralık",
+        "",
+        "https://karar.com/yazarlar/taha-akyol/danistayin-kavcioglu-karari-1610382"
+       ],
+       [
+        "Bir sonraki fon soygununa hazır mısınız?",
+        "İsmet Berkan",
+        "Karar",
+        "29 Aralık",
+        "",
+        "https://www.karar.com/yazarlar/ismet-berkan/bir-sonraki-fon-soygununa-hazir-misiniz-1610369"
+       ]
+      ]
+     },
+     {
+      "i": "savas",
+      "h": "Küba yalnız kaldı, sıra Grönland'a gelebilir",
+      "p": "**Akgün**, ABD'nin 2026'ya Venezuela müdahalesiyle başladığını, ardından İran'a saldırdığını, yılı da Küba'yla kapattığını yazıyor. Rusya'nın, Çin'in ve Avrupa'nın Küba için risk almayacağını düşünüyor. Bir sonraki hedefin büyük olasılıkla Grönland olacağını tahmin ediyor.\nYazara göre gücün konuştuğu bu dünyada Türkiye askerî teknolojisini geliştirmeli. Bunun için yolsuzluk, insan hakları, hukuk ve demokrasi sorunlarını da çözmesi gerekiyor.",
+      "y": [
+       [
+        "Yılın son büyük müdahalesi…",
+        "Mensur Akgün",
+        "Karar",
+        "30 Aralık",
+        "",
+        "https://www.karar.com/yazarlar/mensur-akgun/yilin-son-buyuk-mudahalesi-1610380"
+       ]
+      ]
+     },
      {
       "i": "genel",
       "h": "Halktan kopuk elitler geri döndü, bu kez iktidarda",
@@ -80,52 +118,44 @@
         "https://www.karar.com/yazarlar/yildiray-ogur/halktan-kopuk-elitler-1610365"
        ]
       ]
-     },
-     {
-      "i": "secim",
-      "h": "Demokrasi dünyada 2026'yı kazançla kapatıyor",
-      "p": "**Karaalioğlu**, seçmenin baskıya, yolsuzluğa ve hukuksuzluğa sandıkta karşılık verdiğini savunuyor. Örnekleri: Trump'ın ABD'deki ara seçimi, Orbán'ın Macaristan'da, Vučić'in Sırbistan'da seçimi kaybetmesi ve Lula'nın Brezilya'da kazanması. Yeni yönetimlerin halka tepeden bakmamasını, işsizlik ve refah sorunlarına eğilmesini istiyor. Hatalardan ders alınırsa bu dalganın süreceğini umuyor.",
-      "y": [
-       [
-        "Her şeye rağmen demokrasinin ayak sesleri",
-        "Mustafa Karaalioğlu",
-        "Karar",
-        "28 Aralık",
-        "",
-        "https://www.karar.com/yazarlar/mustafa-karaalioglu/her-seye-ragmen-demokrasinin-ayak-sesleri-1610360"
-       ]
-      ]
-     },
-     {
-      "i": "teknoloji",
-      "h": "KAAN gurur verici, S-400 kararı ise hâlâ tartışmalı",
-      "p": "İki yazar da yerli savunma sanayisini destekliyor, Rusya'dan alınan S-400 füzelerinde ayrılıyorlar.\n**Akyol**, savaş uçağı KAAN'ın 24 Aralık'taki uçuşunu kutluyor. Ekonomide ve hukukta ağır yanlışlar yapılmasaydı kişi başına gelirin 2023'te 25 bin dolara ulaşabileceğini düşünüyor. S-400 alımını “belâ” diye niteliyor, çünkü Türkiye bu yüzden F-35 ortaklığının sağlayacağı teknolojiden oldu.\n**Akgün**, S-400'lerin işe yaramadığı görüşüne katılmıyor. Ona göre ABD, Türkiye'yi F-35 programından teknik değil siyasi nedenlerle çıkardı. Türkiye'nin 2027'ye bu sorunu çözmüş olarak girebileceğini, yine de yerli üretimi sürdürmesi gerektiğini yazıyor.",
-      "y": [
-       [
-        "Milli gurur KAAN",
-        "Taha Akyol",
-        "Karar",
-        "27 Aralık",
-        "",
-        "https://www.karar.com/yazarlar/taha-akyol/milli-gurur-kaan-1610351"
-       ],
-       [
-        "Yılın olayı: S-400'ler...",
-        "Mensur Akgün",
-        "Karar",
-        "27 Aralık",
-        "",
-        "https://www.karar.com/yazarlar/mensur-akgun/yilin-olayi-s-400ler-1610345"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Laik muhalefet",
     "n": "Laik muhalefet",
-    "o": "Güller: Küba'nın ABD'yi tehdit ettiği iddiası yalan.",
+    "o": "Aslanbay: Yol ayrımında olan YENİ Parti değil, DEM Parti.",
     "t": [
+     {
+      "i": "diplomasi",
+      "h": "Yol ayrımındaki parti YENİ değil, DEM",
+      "p": "YENİ Parti, çözüm süreci için Meclis'te kurulması planlanan İzleme Komisyonu'na üye vermeme kararı almıştı.\n**Aslanbay**, bu yüzden YENİ Parti'nin suçlanmasına karşı çıkıyor. Ona göre asıl karar vermesi gereken DEM Parti: Ya muhalefetle birlikte demokrasi mücadelesi verecek ya da yalnızca “barış” başlığıyla yetinecek. Öcalan'ı ve yaklaşık 4 bin PKK'lıyı kapsayacak bir affın toplumsal barış getireceğinden kuşkulu.\nDEM Parti Eş Genel Başkanı Tuncer **Bakırhan** ise aralık başında YENİ Parti'yi şöyle eleştirmişti: “İktidara talip olan, ülkenin en büyük meselesinde seyirci kalamaz.”",
+      "y": [
+       [
+        "Yol ayrımındaki parti ‘YENİ' değil ‘DEM'",
+        "Ümit Aslanbay",
+        "Cumhuriyet",
+        "30 Aralık",
+        "",
+        "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/yol-ayrimindaki-parti-yeni-degil-dem-umit-aslanbay-2569132"
+       ]
+      ]
+     },
+     {
+      "i": "genel",
+      "h": "2026 basın için kara kıştı, gazeteciler yine de direniyor",
+      "p": "**Ertuna**, 2026'da gazetecilerin davalarla ve erişim engelleriyle susturulmak istendiğini savunuyor. Bazı kanalların kayyum atanarak ele geçirildiğini, bağımsız haberciliğin ağır baskı altında kaldığını yazıyor. Gazetecilerin buna rağmen direnmeyi sürdürdüğünü belirtiyor.",
+      "y": [
+       [
+        "2026: Basın özgürlüğünün kara kışı",
+        "Can Ertuna",
+        "BirGün",
+        "30 Aralık",
+        "Sayfanın tamamı açılmadı; açıklama, yazının tanıtım metninden derlendi.",
+        "https://birgun.net/makale/2026-basin-ozgurlugunun-kara-kisi-754778"
+       ]
+      ]
+     },
      {
       "i": "savas",
       "h": "ABD'nin derdi tehdit değil, Küba'yı ele geçirmek",
@@ -140,44 +170,29 @@
         "https://www.cumhuriyet.com.tr/yazarlar/mehmet-ali-guller/jeopolitikciligin-yeni-hedefi-kuba-2568531"
        ]
       ]
-     },
-     {
-      "i": "adalet",
-      "h": "Başkasına yapılan hukuksuzluğa susan, yarın kendi yaşar",
-      "p": "**Terkoğlu**, Oğuzhan Uğur'un neden hapiste olduğunu soruyor. Hukukun siyasi amaçla kullanıldığını savunuyor, buna “hukuk mühendisliği” diyor ve aynı yöntemin 15 yıl önce de uygulandığını yazıyor. Bir yöntemi başkasına karşı kullanıldığında doğru bulanların, yarın aynı yöntemle karşılaşabileceği uyarısını yapıyor.",
-      "y": [
-       [
-        "Sahi Oğuzhan Uğur neden hapiste?",
-        "Barış Terkoğlu",
-        "Cumhuriyet",
-        "28 Aralık",
-        "Sayfanın tamamı açılmadı; açıklama, yazının okunabilen bölümünden derlendi.",
-        "https://www.cumhuriyet.com.tr/yazarlar/baris-terkoglu/sahi-oguzhan-ugur-neden-hapiste-2568525"
-       ]
-      ]
-     },
-     {
-      "i": "secim",
-      "h": "Özel'in aklındaki aday Mansur Yavaş olabilir",
-      "p": "**Erkin**, Ankara Büyükşehir Belediye Başkanı Mansur Yavaş'ın 25 Aralık'ta YENİ Parti Genel Başkanı Özgür Özel'i ziyaretini yorumluyor. Özel'in sözlerinden, aklındaki ismin Yavaş olduğu sonucunun çıkarılabileceğini yazıyor.\n**Özel**, “Sonuçta siyasette bir tane patron vardır. O da millettir” dedi. **Yavaş** ise aday tartışmasını “suni” buluyor ve Ankara'daki görevinin başında olduğunu söylüyor. Erkin'e göre Yavaş, “izleyip göreceğiz” tavrını sürdürüyor ve adaylık konusu belirsizliğini koruyor.",
-      "y": [
-       [
-        "Özgür Özel-Mansur Yavaş görüşmesinin şifreleri",
-        "Aytunç Erkin",
-        "Nefes",
-        "27 Aralık",
-        "",
-        "https://www.nefes.com.tr/yazarlar/aytunc-erkin/ozgur-ozel-mansur-yavas-gorusmesinin-sifreleri-ozel-millet-isterse-yavas-kacamaz-dedi-yavas-hala-izleyip-gorecegiz-cizgisinde-173856"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Milliyetçiler",
     "n": "Milliyetçiler",
-    "o": "Çiçek: Muhalefet, Türkiye'nin başarılarından rahatsız oluyor.",
+    "o": "Bulut: Küba direnirken Türkiye ABD baskısıyla S-400'den vazgeçti.",
     "t": [
+     {
+      "i": "savas",
+      "h": "Küba ABD'ye direniyor, Türkiye ise S-400'lerden vazgeçti",
+      "p": "**Bulut**, Küba'nın ABD'ye askerî olarak karşı koyamayacağını ama teslim olmadığını yazıyor. Küba Dışişleri Bakanı Bruno **Rodríguez**'in, ülke yöneticilerinin kalıp savaşacağını söylediğini aktarıyor.\nBuradan Türkiye'ye geçiyor: Ona göre Ankara, ABD baskısıyla Rus yapımı S-400 füzelerini elden çıkarmayı kabul etti. Müdahaleyi destekleyen Miami'deki Kübalı göçmenleri de Türkiye'deki “Keşke Yunan kazansaydı” anlayışına benzetiyor.",
+      "y": [
+       [
+        "“Ya vatan ya ölüm”ün ardındaki gerçekler",
+        "Arslan Bulut",
+        "Yeniçağ",
+        "30 Aralık",
+        "",
+        "https://www.yenicaggazetesi.com/ya-vatan-ya-olumun-ardindaki-gercekler-1100563h.htm"
+       ]
+      ]
+     },
      {
       "i": "teknoloji",
       "h": "Muhalefet başarıya karşı çıkmasın, daha iyisini önersin",
@@ -196,7 +211,7 @@
      {
       "i": "diplomasi",
       "h": "Süreç milliyetçileri ikiye böldü",
-      "p": "MHP çizgisindeki Türkgün süreci savunuyor, Yeniçağ'dan Ercilasun karşı çıkıyor.\n**Ercilasun**, DEM Parti Eş Genel Başkanı Tuncer **Bakırhan**'ın aralık başındaki sözünü aktarıyor: “Vallahi bu devlet bizi yenseydi bu masa kurulmazdı.” Buradan yola çıkıp sürecin, devlet PKK'yı yenemediği için mi yürütüldüğünü soruyor. Öcalan'a siyasi statü verilmesini kabul edilemez buluyor.\n**Çiçek**, İYİ Parti'nin sürece itirazını ikiyüzlülük sayıyor ve partinin geçmişte HDP ile ittifak yaptığını öne sürüyor.",
+      "p": "MHP süreci destekliyor, Yeniçağ'dan Ercilasun karşı çıkıyor.\n**Ercilasun**, DEM Parti Eş Genel Başkanı Tuncer **Bakırhan**'ın aralık başındaki sözünü aktarıyor: “Vallahi bu devlet bizi yenseydi bu masa kurulmazdı.” Buradan yola çıkıp sürecin, devlet PKK'yı yenemediği için mi yürütüldüğünü soruyor. Öcalan'a siyasi statü verilmesini kabul edilemez buluyor.",
       "y": [
        [
         "Efendiler! Nereye gidiyorsunuz?",
@@ -205,29 +220,6 @@
         "27 Aralık",
         "",
         "https://www.yenicaggazetesi.com/yenicag-yazari-ahmet-bican-ercilasun-yazdi-efendiler-nereye-gidiyorsunuz-1100138h.htm"
-       ],
-       [
-        "Dert başka, niyet bambaşka!",
-        "Yıldıray Çiçek",
-        "Türkgün",
-        "22 Aralık",
-        "",
-        "https://www.turkgun.com/kose-yazisi/201182/dert-baska-niyet-bambaska"
-       ]
-      ]
-     },
-     {
-      "i": "adalet",
-      "h": "Hukuk bozulursa devlet yıkılır, töreyi yeniden kurmalı",
-      "p": "**Bulut**, eski Türk geleneğindeki “İl gider, töre kalır” sözünü hatırlatıyor. Töreyi, devlet elden gitse bile milleti ayakta tutan hukuk ve ahlak kuralları olarak tanımlıyor. Son çeyrek yüzyılda milleti ve devleti yıkmaya çalışan bir anlayışın ülkeye egemen olduğunu öne sürüyor, fon vurgununu ve yeni anayasa ısrarını buna bağlıyor. Yargıtay Onursal Başkanı Sami **Selçuk**'un notunu da aktarıyor: Selçuk'a göre “Adalet mülkün temelidir” sözünün doğrusu “Adalet, toplum düzeninin temelidir” olmalı.",
-      "y": [
-       [
-        "Türk töresini yeniden kurmak",
-        "Arslan Bulut",
-        "Yeniçağ",
-        "26 Aralık",
-        "",
-        "https://www.yenicaggazetesi.com/turk-toresini-yeniden-kurmak-1100008h.htm"
        ]
       ]
      }
@@ -236,8 +228,39 @@
    {
     "k": "Ekonomi",
     "n": "Ekonomi",
-    "o": "Alaattin Aktaş: Vatandaş enflasyonun düşeceğine inanmıyor.",
+    "o": "Aktaş: TÜİK verileri, sokaktaki şikâyetlerle örtüşmüyor.",
     "t": [
+     {
+      "i": "gelir",
+      "h": "Yaşam iyileşti mi? TÜİK'in verisi sokağın sözüyle çelişiyor",
+      "p": "**Aktaş**, TÜİK'in 2026 yoksulluk ve yaşam koşulları araştırmasını inceliyor. Bir haftalık tatil masrafını karşılayabilenlerin oranı 2006'da yüzde 0,8'di, 2026'da yüzde 22,8 oldu. Yeterince et, tavuk veya balık yiyebilenler yüzde 36'dan yüzde 73'e çıktı. Yazar, 62 bine yakın kişiyi kapsayan araştırmayı yeterince geniş buluyor. İnsanların mikrofona anlattıklarıyla ankete verdikleri yanıtların birbirini tutmadığını yazıyor. Aynı araştırmada gelir yoksulluğunun arttığını da belirtiyor.\n**Aydoğanoğlu**, yüzde 30'luk asgari ücret artışına “sıfır zam” diyor ve büyüyen pastadan payın işçiye değil sermayeye gittiğini savunuyor.\n**Güngör**, TÜİK'e göre en zengin yüzde 20'nin toplam gelirin yüzde 47,6'sını aldığını aktarıyor. En yoksul yüzde 20'nin payı yüzde 6,3. Hükümete yakın Sabah'ta yazıyor ve asıl sorunu, zenginle yoksulun aynı oranda ödediği KDV gibi dolaylı vergilerde görüyor.",
+      "y": [
+       [
+        "Ya söylenenler ezber ya bu veriler boş!",
+        "Alaattin Aktaş",
+        "Ekonomim",
+        "30 Aralık",
+        "",
+        "https://ekonomim.com/kose-yazisi/ya-soylenenler-ezber-ya-bu-veriler-bos/940572"
+       ],
+       [
+        "Asgari ücret çıpası",
+        "Erkan Aydoğanoğlu",
+        "Evrensel",
+        "24 Aralık",
+        "Sayfanın tamamı açılmadı; açıklama, yazının okunabilen bölümünden derlendi.",
+        "https://www.evrensel.net/yazi/100636/asgari-ucret-cipasi"
+       ],
+       [
+        "Her 100 TL'nin 47.6'sını en zenginler aldı!",
+        "Dilek Güngör",
+        "Sabah",
+        "23 Aralık",
+        "",
+        "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/23/her-100-tlnin-476sini-en-zenginler-aldi"
+       ]
+      ]
+     },
      {
       "i": "faiz",
       "h": "Enflasyon yüzde 30'da takıldı, sorunlar 2027'ye kalıyor",
@@ -298,45 +321,29 @@
         "https://www.yenicaggazetesi.com/avrupadan-turkiyeye-made-in-europe-darbesi-1100272h.htm"
        ]
       ]
-     },
-     {
-      "i": "gelir",
-      "h": "Vergi yükü de gelir de adil dağılmıyor",
-      "p": "**Ağırel**, dürüst vergi ödeyenin hacizle karşılaştığını, büyük borçlulara ise aynı sertliğin gösterilmediğini savunuyor. Ona göre bütçeden ödenen faiz de yoksuldan zengine para aktarıyor.\n**Aydoğanoğlu**, yüzde 30'luk asgari ücret artışına “sıfır zam” diyor ve büyüyen pastadan payın işçiye değil sermayeye gittiğini savunuyor.\n**Güngör**, TÜİK verilerini aktarıyor: En zengin yüzde 20, toplam gelirin yüzde 47,6'sını alıyor. En yoksul yüzde 20'nin payı yüzde 6,3. Ona göre asıl sorun, verginin çoğunun KDV gibi alışverişte ödenen dolaylı vergilerden toplanması, çünkü zengin de yoksul da aynı oranı ödüyor. Hükümete yakın Sabah'ta yazıyor ve Türk-İş'in “az kazanandan az, çok kazanandan çok vergi” talebinin hayata geçmesini istiyor.",
-      "y": [
-       [
-        "Vergisini ödeyenle ödemeyen bir mi?",
-        "Murat Ağırel",
-        "Cumhuriyet",
-        "26 Aralık",
-        "",
-        "https://www.cumhuriyet.com.tr/yazarlar/murat-agirel/vergisini-odeyenle-odemeyen-bir-mi-2568133"
-       ],
-       [
-        "Asgari ücret çıpası",
-        "Erkan Aydoğanoğlu",
-        "Evrensel",
-        "24 Aralık",
-        "Sayfanın tamamı açılmadı; açıklama, yazının okunabilen bölümünden derlendi.",
-        "https://www.evrensel.net/yazi/100636/asgari-ucret-cipasi"
-       ],
-       [
-        "Her 100 TL'nin 47.6'sını en zenginler aldı!",
-        "Dilek Güngör",
-        "Sabah",
-        "23 Aralık",
-        "",
-        "https://www.sabah.com.tr/yazarlar/dilek-gungor/2026/12/23/her-100-tlnin-476sini-en-zenginler-aldi"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Kültür sanat",
     "n": "Kültür sanat",
-    "o": "Lekesiz: Levhalardaki yazıyı okuma becerisini kaybettik.",
+    "o": "Karagöz: Neyin kültür sayılacağına kim, hangi hakla karar veriyor?",
     "t": [
+     {
+      "i": "genel",
+      "h": "Kültür adına kimin karar verdiğini sormalıyız",
+      "p": "**Karagöz**, 2026'nın kültür olaylarını değerlendirirken neyin kültür sayılacağına kimin, hangi hakla karar verdiğini soruyor. İfade özgürlüğünün yalnızca “kabul edilebilir” fikirler için savunulmasına karşı çıkıyor. Söz konusu İsrail olunca sanat dünyasının kendi ilkelerini bir yana bıraktığını düşünüyor.\nMüzelerin, gelecekleri konusunda halka gerçekten söz vermesini istiyor. İstanbul'daki kurumlara da ortak araştırma yapmayı ve koleksiyonlarını araştırmacılara açmayı öneriyor.",
+      "y": [
+       [
+        "Z Raporu 2026: Kültür adına kim karar veriyor?",
+        "Samed Karagöz",
+        "Yeni Şafak",
+        "30 Aralık",
+        "",
+        "https://www.yenisafak.com/yazarlar/samed-karagoz/z-raporu-2026-kultur-adina-kim-karar-veriyor-4887120"
+       ]
+      ]
+     },
      {
       "i": "genel",
       "h": "Hat levhalarını seyrediyoruz, ama artık okuyamıyoruz",
@@ -366,22 +373,6 @@
         "24 Aralık",
         "",
         "https://www.karar.com/yazarlar/ismet-berkan/bir-sahte-sanat-yolsuzlugumuz-eksikti-o-da-oldu-1610311"
-       ]
-      ]
-     },
-     {
-      "i": 13,
-      "h": "Gazze filme alınmalı, ama acı tüketim malzemesi olmadan",
-      "b": "İstanbul'da 1. Uluslararası Filistin Film Festivali düzenlendi. 24 film, 25 Aralık'a kadar AKM Yeşilçam Sineması'nda ücretsiz gösterildi.",
-      "p": "**Aktay**, “Bu kadar acıdan sonra sanat yapılabilir mi?” sorusuna evet diyor. Ona göre sorun görüntü azlığı değil, hangi görüntünün izleyiciye ulaşacağına algoritmaların ve propagandanın karar vermesi. Festivali, Filistinlilerin hikâyelerini kendilerinin anlatması olarak görüyor.",
-      "y": [
-       [
-        "Gazze'den sonra sinema mümkün mü?",
-        "Yasin Aktay",
-        "Yeni Şafak",
-        "23 Aralık",
-        "",
-        "https://www.yenisafak.com/yazarlar/yasin-aktay/gazzeden-sonra-sinema-mumkun-mu-4885287"
        ]
       ]
      }
@@ -532,14 +523,22 @@
    {
     "k": "Trump'ı destekleyen",
     "n": "Trump'ı destekleyen muhafazakârlar",
-    "o": "Camp: Küba'yla çatışma burada bitmeyebilir.",
+    "o": "McCullough: Küba saldırısını Kübalı sürgünler destekliyor.",
     "t": [
      {
       "i": "savas",
-      "h": "Küba'ya saldırı bir tehdidi yok etti, yönetim de değişebilir",
-      "b": "ABD, 28 Aralık'ta gece Küba'nın başkenti Havana'nın limanındaki askerî depoları vurdu. Trump, Küba'nın ABD'ye ulaşabilecek saldırı dronları ürettiğini söyledi. Küba bir kişinin yaralandığını açıkladı, ABD'ye saldıracak silahı olmadığını söyledi ve ABD'yle diplomatik ilişkilerini kesti.",
-      "p": "**Camp**, saldırıyla Küba'da yönetimin değişmesinin birbirini dışlamadığını düşünüyor ve çatışmanın burada bitmeyebileceğini yazıyor.\nYazısında en çok yeri Floridalı Cumhuriyetçi vekil Carlos **Gimenez**'e ayırıyor. Gimenez saldırıyı başarılı buluyor, çünkü yakın bir tehdidin ortadan kaldırıldığını söylüyor. Durumu, Sovyet füzeleri yüzünden çıkan 1962 Küba krizine benzetiyor. Uzun vadeli hedefin özgür ve demokratik bir Küba olduğunu, bunun da diplomasiyle sağlanacağını savunuyor. Camp, Küba'nın dronlarıyla ilgili iddiaların doğruluğunu ayrıca araştırmıyor.",
+      "h": "Saldırıya karşı çıkanlar önce Küba'dan kaçanları dinlesin",
+      "b": "ABD, 28 Aralık'ta gece Küba'nın başkenti Havana'nın limanındaki askerî tesisi vurdu. Trump, Küba'nın ABD'ye ulaşabilecek füze ve saldırı dronları ürettiğini söyledi. Küba bir kişinin yaralandığını açıkladı, ABD'ye saldıracak silahı olmadığını söyledi. ABD'nin Miami kentinde, Castro yönetiminden kaçan Kübalılar ve onların çocukları yaşıyor.",
+      "p": "İki yazar da Küba yönetiminin değişmesinden yana olanlara söz veriyor.\n**McCullough**, Miami'deki Kübalı sürgünlerin saldırıyı desteklediğini yazıyor. New York'ta saldırıyı protesto eden solcuları, Küba yönetiminin idamlarını ve baskısını görmezden gelmekle suçluyor. Saldırının ABD'ye pazarlıkta güç kazandırdığını, Rusya, Çin ve İran'ın Amerika kıtasından uzaklaştırılmasının da ABD'nin yararına olduğunu savunuyor. Miami'deki kutlamalardan bütün Kübalılar adına sonuç çıkarıyor, ama buna veri göstermiyor.\n**Camp**, saldırıyla yönetim değişikliğinin birbirini dışlamadığını düşünüyor. Yazısında en çok yeri Floridalı Cumhuriyetçi vekil Carlos **Gimenez**'e ayırıyor. Gimenez, yakın bir tehdidin ortadan kaldırıldığını söylüyor. Uzun vadeli hedefin özgür ve demokratik bir Küba olduğunu, bunun da diplomasiyle sağlanacağını savunuyor.",
       "y": [
+       [
+        "Küba'dan elinizi çekin mi? Bir de Kübalılara sorun",
+        "Kevin McCullough",
+        "Townhall",
+        "29 Aralık",
+        "",
+        "https://townhall.com/columnists/kevinmccullough/2026/12/29/hands-off-cuba-ask-the-cubans-n2688855"
+       ],
        [
         "Hedefli saldırı mı, yönetim değişikliği mi? Neden ikisi birden olmasın?",
         "Frank Camp",
@@ -547,6 +546,22 @@
         "28 Aralık",
         "",
         "https://townhall.com/news/frank-camp/2026/12/28/targeted-strikes-or-regime-change-why-not-both-n2688810"
+       ]
+      ]
+     },
+     {
+      "i": "savas",
+      "h": "Savaş karşıtı kanat: Küba tehdit değildi, saldırı gösterişti",
+      "b": "Trump seçmene yeni savaşlara girmeyeceğini söylemişti. ABD ve İsrail 28 Şubat'ta İran'la savaşa başladı, ABD 28 Aralık'ta da Havana limanını vurdu. ABD, Küba'ya giden petrolü de engelliyor. Yazara göre hükümet, Küba'nın Rusya ve İran'dan aldığı öne sürülen yaklaşık 300 askerî drona ilişkin kesin bir kanıtı kamuoyuna göstermedi.",
+      "p": "**Rojas**'ın yazısı, sağın dış müdahalelere karşı çıkan dergisi The American Conservative'de yayımlandı. Yazar, Küba'dan gelen tehdidin çok küçük olduğunu ve saldırının siyasi amaçla yapıldığını savunuyor. Ona göre hükümet, Miami'deki Küba kökenli seçmeni memnun etmeye çalışıyor. Bu kesimin yeni saldırılar isteyeceğini, İsrail lobisinin de İran savaşında aynı şeyi yaptığını öne sürüyor.\nKüba'da yönetimin devrilmesini beklemiyor, çünkü bunun için uzun bir işgal gerekeceğini düşünüyor.",
+      "y": [
+       [
+        "Küba'nın kriz olmayan füze krizi",
+        "Juan David Rojas",
+        "The American Conservative",
+        "29 Aralık",
+        "",
+        "https://www.theamericanconservative.com/the-cuban-missile-non-crisis/"
        ]
       ]
      },
@@ -565,44 +580,36 @@
         "https://townhall.com/columnists/jeffdavidson/2026/12/26/the-long-descent-of-american-journalism-n2688664"
        ]
       ]
-     },
-     {
-      "i": "savas",
-      "h": "Savaş karşıtı kanat: Trump sözünden uzaklaştı",
-      "b": "Trump seçmene yeni savaşlara girmeyeceğini söylemişti. ABD ve İsrail 28 Şubat'ta İran'la savaşa başladı, çatışma hâlâ çözülmedi. ABD ocaktan beri Küba'ya giden yakıtı da engelliyor, 28 Aralık'ta da Havana limanını vurdu. Aşağıdaki iki yazı bu saldırıdan önce yayımlandı.",
-      "p": "İki yazı da sağın dış müdahalelere karşı çıkan dergisi The American Conservative'den.\n**Hunter**, Trump'ın bir zamanlar uyardığı türden bir savaşa saplandığını ve eskiden eleştirdiği geleneksel siyasetçilere benzediğini yazıyor. Kahramanı, Epstein belgeleri için Trump'a direnen Cumhuriyetçi vekil Thomas Massie. Kongre bu konuda Trump'ın vetosunu 415'e 5 ve 98'e 1 oyla aştı.\n**Rojas**, hükümetin Küba'da yönetimi devirme fikrini sürekli gündemde tuttuğunu ama niyetini açıkça söylemediğini savunuyor.",
-      "y": [
-       [
-        "Massie'nin halkçı büyük finali",
-        "Jack Hunter",
-        "The American Conservative",
-        "22 Aralık",
-        "",
-        "https://www.theamericanconservative.com/massies-populist-grand-finale/"
-       ],
-       [
-        "Sayın Bakan, Küba'ya saldıracak mıyız, saldırmayacak mıyız?",
-        "Juan David Rojas",
-        "The American Conservative",
-        "23 Aralık",
-        "",
-        "https://www.theamericanconservative.com/mr-secretary-will-we-or-wont-we-attack-cuba/"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Trump'a mesafeli",
     "n": "Trump'a mesafeli muhafazakârlar",
-    "o": "Nelson: Küba saldırısı, önleyici savaşın eşiğini düşürüyor.",
+    "o": "Kristian: Hükümetin Küba gerekçesi akla hakaret.",
     "t": [
      {
       "i": "savas",
-      "h": "Küba saldırısı başka ülkelere de kötü örnek olur",
-      "b": "ABD, 28 Aralık'ta gece Küba'nın başkenti Havana'nın limanındaki askerî depoları vurdu. Trump, Küba'nın ABD'ye ulaşabilecek saldırı dronları ürettiğini söyledi. Küba'nın saldırı hazırlığında olduğunu gösteren bir açıklama bulup bulmadıkları sorulunca “Hayır” dedi. Çin, Tayvan'ı kendi toprağı sayıyor ve gerekirse güç kullanabileceğini söylüyor.",
-      "p": "İki yazar da saldırının sonuçlarından kaygılı. Gerekçelerini ayrıntısıyla anlattıkları bölümler ücretli.\n**Nelson**, ABD ordusunun özel kuvvetlerinden emekli bir subay. Bu saldırının, ülkelerin henüz saldırıya uğramadan ilk vuran taraf olmasını kolaylaştırdığını savunuyor ve istenmeyen sonuçlar doğurmasını bekliyor.\n**Catoggio**, Trump döneminde ABD'nin kural tanımayan bir devlete dönüştüğünü savunuyor. Küba saldırısını Tayvan'ın durumuyla birlikte ele alıyor.",
+      "h": "Küba saldırısının gerekçesi inandırıcı değil, faydası da yok",
+      "b": "ABD, 28 Aralık'ta gece Küba'nın başkenti Havana'nın limanındaki askerî tesisi vurdu. Trump, Küba'nın ABD'ye ulaşabilecek füze ve saldırı dronları ürettiğini söyledi. Küba bir kişinin yaralandığını açıkladı, ABD'ye saldıracak silahı olmadığını söyledi. Dışişleri Bakanı Marco Rubio, 28 Aralık'taki basın toplantısında, Küba'nın ABD'yi tehdit edebilecek dron ve füzelere sahip olmasının kabul edilemez olduğunu söyledi.",
+      "p": "Üç yazar da saldırıya karşı çıkıyor. Yazıların yalnızca giriş bölümleri herkese açık.\n**Kristian**, hükümetin “hemen saldırmaktan başka çare yoktu” gerekçesini akla hakaret sayıyor. Yazının tanıtımında, bu savunmanın Rubio'nun “hükümetteki aklı başında isim” ününü bitirmesi gerektiği belirtiliyor.\n**Catoggio**, saldırının stratejik açıdan hiçbir şey kazandırmadığını savunuyor. Ona göre saldırı, Trump'ın en sadık destekçileri ile Miami'deki Kübalı sürgünler dışında neredeyse herkesi uzaklaştırdı.\n**Nelson**, ABD ordusunun özel kuvvetlerinden emekli bir subay. Bu saldırının, ülkelerin henüz saldırıya uğramadan ilk vuran taraf olmasını kolaylaştırdığını savunuyor ve istenmeyen sonuçlar doğurmasını bekliyor.",
       "y": [
+       [
+        "Ciddi insanlar Amerika'yı yalanla savaşa sokmaz",
+        "Bonnie Kristian",
+        "The Dispatch",
+        "29 Aralık",
+        "Ücretli yazı; açıklama, başlığından ve girişinden derlendi.",
+        "https://thedispatch.com/article/rubio-cuba-strikes/"
+       ],
+       [
+        "Kan tadı",
+        "Nick Catoggio",
+        "The Dispatch",
+        "29 Aralık",
+        "Ücretli yazı; açıklama, başlığından ve girişinden derlendi.",
+        "https://thedispatch.com/newsletter/boilingfrogs/trump-cuba-strike-motives/"
+       ],
        [
         "Küba saldırıları önleyici savaşın eşiğini nasıl düşürüyor?",
         "Mike Nelson",
@@ -610,14 +617,6 @@
         "28 Aralık",
         "Ücretli yazı; açıklama, başlığından ve girişinden derlendi.",
         "https://thedispatch.com/article/cuba-strikes-china-taiwan-precedent/"
-       ],
-       [
-        "Ürkütücü simetri",
-        "Nick Catoggio",
-        "The Dispatch",
-        "28 Aralık",
-        "Ücretli yazı; açıklama, başlığından ve girişinden derlendi.",
-        "https://thedispatch.com/newsletter/boilingfrogs/trump-cuba-attack-taiwan-rogue-state/"
        ]
       ]
      },
@@ -658,8 +657,32 @@
    {
     "k": "Demokratlara yakın",
     "n": "Demokratlara yakın yazarlar",
-    "o": "Reich: Trump, Ukrayna'yı bırakıp Rusya'nın yanında duruyor.",
+    "o": "Reich: Kongre'nin ilk işi Trump'ı azletmek olmalı.",
     "t": [
+     {
+      "i": "savas",
+      "h": "Trump Kongre'ye sormadan savaş açtı, azledilmeli",
+      "b": "ABD, 28 Aralık'ta gece Küba'nın başkenti Havana'nın limanındaki askerî tesisi vurdu. ABD Anayasası savaş ilan etme yetkisini Kongre'ye veriyor. Başkanın görevden alınması için önce Temsilciler Meclisi'nin suçlaması, sonra Senato'nun üçte iki çoğunlukla mahkûm etmesi gerekiyor. Demokratlar 3 Ocak'ta iki kanatta da çoğunluğu alacak, ama Senato'da üçte ikiye ulaşamıyorlar.",
+      "p": "İki yazar da saldırının haklı bir gerekçesi olmadığını savunuyor.\n**Reich**, Trump'ın Venezuela, İran ve Küba'ya Kongre'nin onayı olmadan saldırarak hem anayasayı hem Birleşmiş Milletler Şartı'nı çiğnediğini düşünüyor. Trump'ı “savaş suçlusu” diye niteliyor. Yeni Kongre'nin ilk iş olarak onu görevden almasını istiyor.\n**Krugman**, saldırının Trump'a oy da kazandırmayacağını yazıyor: Ara seçim geride kaldı ve aktardığı bir ankete göre Amerikalıların yalnızca yüzde 17'si Küba'nın zorla ele geçirilmesini destekliyor. Ona göre Trump, zedelenen özgüvenini onarmak için bomba attırdı. Bu, yazarın Trump'ın paylaşımlarından çıkardığı bir yorum. Kongre'den savaş yetkisine sahip çıkmasını ve azli değerlendirmesini istiyor.",
+      "y": [
+       [
+        "Kural tanımayan savaş kışkırtıcısı nasıl durdurulur?",
+        "Robert Reich",
+        "Substack",
+        "29 Aralık",
+        "",
+        "https://robertreich.substack.com/p/impeach-the-lawless-lame-duck"
+       ],
+       [
+        "Kendi kendini tedavi yöntemi olarak savaş",
+        "Paul Krugman",
+        "Substack",
+        "28 Aralık",
+        "",
+        "https://paulkrugman.substack.com/p/war-as-a-form-of-self-medication"
+       ]
+      ]
+     },
      {
       "i": "savas",
       "h": "Trump Ukrayna'yı bırakıp Rusya'nın tarafını tutuyor",
@@ -689,22 +712,6 @@
         "23 Aralık",
         "",
         "https://www.contrariannews.org/p/naughty-and-nice"
-       ]
-      ]
-     },
-     {
-      "i": "ticaret",
-      "h": "Çip satışına yasak gelsin, Trump'ın insafına kalmasın",
-      "b": "Gelişmiş çipler yapay zekâda ve silahlarda kullanılıyor. Kongre, bu çiplerin yurt dışına satışını sıkı kurallara bağlayan bir yasayı kabul etti. Temsilciler Meclisi 21 Aralık'ta 331'e 0 oy verdi, Senato'da da itiraz çıkmadı. Trump, yasanın çip şirketlerinin hisselerini düşüreceğini ve büyük bir ticaret savaşı çıkarabileceğini söylüyor. New York Post 27 Aralık'ta, Trump'ın buna rağmen yasayı veto etmeyeceğini yazdı.",
-      "p": "**Krugman**, yasayı fazla sert buluyor, özellikle müttefiklere kural dayatmasını eleştiriyor. Yine de hemen yürürlüğe konmasını, sonra düzeltilmesini istiyor. Gerekçesi şu: Trump yönetimi, siyasi bağlantısı güçlü şirketlerin zararına olacak kısıtlamaları uygulamıyor. Bunun sonucunda Nvidia çiplerinin İran'a kadar ulaştığını yazıyor. Trump veto ederse Kongre'nin vetoyu aşmasını istiyor. Çin'in, sanayide kullanılan nadir metallerin satışını kısarak karşılık vermesini bekliyor.",
-      "y": [
-       [
-        "Çipler yüzünden ortalık karıştı",
-        "Paul Krugman",
-        "Substack",
-        "23 Aralık",
-        "",
-        "https://paulkrugman.substack.com/p/the-chips-have-hit-the-fan"
        ]
       ]
      }
