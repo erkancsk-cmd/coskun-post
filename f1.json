@@ -1,14 +1,54 @@
 {
- "tarih": "29 Aralık 2026",
+ "tarih": "30 Aralık 2026",
  "gr": [
   {
    "n": "Haberler",
    "t": [
     {
      "i": "pilot",
+     "h": "Söylenti: Ferrari'nin başına geçmek için üç aday yarışıyor",
+     "o": "İngiliz yayın kuruluşu BBC'ye göre Ferrari, eski Red Bull patronu Christian Horner'a takım patronluğu için ulaştı. İtalyan gazetesi La Gazzetta dello Sport ise takımın ikinci adamı Jérôme d'Ambrosio'nun şansının artık Horner ve Massimo Rivola ile eşit olduğunu yazdı. Bunlar 29 Aralık tarihli haberlerde yer alan basın iddiaları; Ferrari bir isim açıklamadı.",
+     "n": "Koltuk, Frédéric Vasseur'ün istifasıyla boşaldı; görevi şimdilik üst yönetici Benedetto Vigna yürütüyor. Gazzetta'ya göre başkan John Elkann, Horner'ı istiyor. Rivola, Aprilia'nın motosiklet takımını yönetiyor.",
+     "k": [
+      [
+       "RaceFans",
+       "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/"
+      ],
+      [
+       "PlanetF1",
+       "https://www.planetf1.com/news/christian-horner-ferrari-jerome-dambrosio"
+      ],
+      [
+       "Motorsport Week",
+       "https://www.motorsportweek.com/2026/12/29/christian-horner-ferrari-f1-rival/"
+      ]
+     ]
+    },
+    {
+     "i": "para",
+     "h": "Red Bull, aracın ve motorun baş mühendislerini takımda tuttu",
+     "o": "Red Bull, 29 Aralık'ta iki önemli ismin sözleşmesini uzattığını duyurdu. Pierre Waché yarış aracının, Ben Hodgkinson ise motorun teknik direktörü. PlanetF1'in edindiği bilgiye göre ikisi de en az 2030'a kadar takımda kalacak.",
+     "n": "Red Bull 2026'da ilk kez Ford ile birlikte geliştirdiği kendi motoruyla yarıştı ve takımlar şampiyonasını üçüncü bitirdi. Hodgkinson, motorun ilk sezonundaki sonucu “olağanüstü bir başarı” diye niteledi.",
+     "k": [
+      [
+       "Motorsport Week",
+       "https://www.motorsportweek.com/2026/12/29/red-bull-f1-major-announcement/"
+      ],
+      [
+       "PlanetF1",
+       "https://www.planetf1.com/news/red-bull-christian-horner-announcement-threat"
+      ],
+      [
+       "Crash.net",
+       "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and"
+      ]
+     ]
+    },
+    {
+     "i": "pilot",
      "h": "Verstappen, Formula 1'i bırakmayı ciddi ciddi düşündüğünü anlattı",
      "o": "Red Bull'un Hollandalı pilotu Max Verstappen, Almanca yayın yapan Motorsport-Total'e konuştu ve 2026'nın kariyerinin son yılı olabileceğini ailesine ve menajerine söylediğini anlattı. Nedeni, bu yıl değişen motor ve araç kurallarını sevmemesiydi. Sözleri 28 Aralık'ta başka yayınlarda da yer aldı.",
-     "n": "RacingNews365'e göre kurallar nisan arasında kısmen değiştirildi, Verstappen de yazın yeni bir sözleşme imzaladı. Dört kez dünya şampiyonu olan pilot, sezonu ikinci sırada bitirdi.",
+     "n": "RacingNews365'e göre kurallar nisandaki arada kısmen değiştirildi, Verstappen de yazın yeni bir sözleşme imzaladı. Dört kez dünya şampiyonu olan pilot, sezonu ikinci sırada bitirdi.",
      "k": [
       [
        "RacingNews365",
@@ -25,22 +65,6 @@
      ]
     },
     {
-     "i": "pilot",
-     "h": "Söylenti: Ferrari patronluğu için üçüncü aday d'Ambrosio",
-     "o": "İtalyan yayını AutoRacer'a göre Ferrari'nin takım patronluğu için takımın ikinci adamı Jérôme d'Ambrosio'nun adı da geçiyor. İngilizce yayın yapan GPFans'ın 27 Aralık'taki haberine göre yönetim ikiye bölünmüş durumda: Üst yönetici Benedetto Vigna d'Ambrosio'yu, başkan John Elkann ise eski Red Bull patronu Christian Horner'ı istiyor. Ferrari bir isim açıklamadı.",
-     "n": "Koltuk, Frédéric Vasseur'ün 14 Aralık'taki istifasıyla boşaldı; görevi şimdilik Vigna yürütüyor. Basında adı geçen bir başka aday, Aprilia'nın motosiklet takımını yöneten Massimo Rivola. İtalyan basını kararın ocak ayına kaldığını yazıyor.",
-     "k": [
-      [
-       "GPFans",
-       "https://www.gpfans.com/en/f1-news/1094633/f1-ferrari-team-principal-new-jerome-dambrosio-lewis-hamilton-boss/"
-      ],
-      [
-       "PlanetF1",
-       "https://www.planetf1.com/news/ferrari-team-principal-christian-horner-massimo-rivola-decision"
-      ]
-     ]
-    },
-    {
      "i": "telsiz",
      "h": "Verstappen'in kulağındaki ses değişiyor",
      "o": "Yarış mühendisi Gianpiero Lambiase 15 Aralık'ta Red Bull'dan ayrıldı, 1 Temmuz 2027'de McLaren'da başlayacak. Yerine, 2020'den beri Verstappen'in aracında çalışan Tom Hart geçti.",
@@ -53,22 +77,6 @@
       [
        "Grande Prêmio",
        "https://grandepremio.com/en/f1/red-bull-confirms-verstappens-new-race-engineer-as-lambiase-leaves-ahead-of-mclaren-move/"
-      ]
-     ]
-    },
-    {
-     "i": "yaris",
-     "h": "Alpine 2027'de Gucci adıyla yarışacak",
-     "o": "Fransız takımın resmî adı “Gucci Racing Alpine Formula One Team” oldu. İtalyan moda markası, ana sponsor BWT'nin yerini aldı.",
-     "n": "Aynı listede şampiyon Antonelli'nin, şampiyona ayrılan 1 numara yerine kendi numarası 12'yi seçtiği görüldü.",
-     "k": [
-      [
-       "Motorsport Week",
-       "https://www.motorsportweek.com/2026/12/22/alpine-gucci-f1-launch-date/"
-      ],
-      [
-       "MotorBiscuit",
-       "https://www.motorbiscuit.com/the-2027-f1-entry-list-makes-alpines-gucci-name-official-and-the-champion-shuns-1/"
       ]
      ]
     }
