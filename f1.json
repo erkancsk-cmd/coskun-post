@@ -1,9 +1,25 @@
 {
- "tarih": "30 Aralık 2026",
+ "tarih": "31 Aralık 2026",
  "gr": [
   {
    "n": "Haberler",
    "t": [
+    {
+     "i": "para",
+     "h": "FIA Başkanı, pilot maaşlarına sınır getirilmesini önerdi",
+     "o": "Formula 1'in kurallarını koyan Uluslararası Otomobil Federasyonu'nun (FIA) başkanı Mohammed Ben Sulayem, 28 Aralık'ta Dubai'deki bir spor zirvesinde pilotların kazancının sınırlanmasını önerdi. Bazı pilotların 110 milyon dolardan fazla kazandığını söyledi, ama isim vermedi. Bu şimdilik bir fikir; bir rakam, takvim veya kabul edilmiş bir kural yok.",
+     "n": "Takımların harcamalarına 2021'den beri üst sınır var, ancak pilot maaşları bu sınırın dışında. PlanetF1'in tahminine göre 2026'da en çok Max Verstappen (72,5 milyon dolar) kazandı, Lewis Hamilton yaklaşık 1 milyon dolar geride kaldı.",
+     "k": [
+      [
+       "PlanetF1",
+       "https://www.planetf1.com/news/fia-president-lewis-hamilton-max-verstappen"
+      ],
+      [
+       "GrandPrix.com",
+       "https://www.grandprix.com/news/ben-sulayem-suggests-allowance-to-limit-f1-driver-salaries.html"
+      ]
+     ]
+    },
     {
      "i": "pilot",
      "h": "Söylenti: Ferrari'nin başına geçmek için üç aday yarışıyor",
@@ -61,22 +77,6 @@
       [
        "PlanetF1",
        "https://www.planetf1.com/news/max-verstappen-f1-2026-rules-retirement"
-      ]
-     ]
-    },
-    {
-     "i": "telsiz",
-     "h": "Verstappen'in kulağındaki ses değişiyor",
-     "o": "Yarış mühendisi Gianpiero Lambiase 15 Aralık'ta Red Bull'dan ayrıldı, 1 Temmuz 2027'de McLaren'da başlayacak. Yerine, 2020'den beri Verstappen'in aracında çalışan Tom Hart geçti.",
-     "n": "Yarış mühendisi, pilotla telsizden konuşup yarışı yöneten kişidir. Lambiase ile Verstappen birlikte dört dünya şampiyonluğu kazandı.",
-     "k": [
-      [
-       "GPblog",
-       "https://www.gpblog.com/en/breaking-news/agreement-reached-between-red-bull-and-mclaren-on-lambiases-early-move"
-      ],
-      [
-       "Grande Prêmio",
-       "https://grandepremio.com/en/f1/red-bull-confirms-verstappens-new-race-engineer-as-lambiase-leaves-ahead-of-mclaren-move/"
       ]
      ]
     }
