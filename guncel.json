@@ -1,55 +1,75 @@
 {
- "tarih": "31 Aralık 2026",
+ "tarih": "1 Ocak 2027",
  "saat": "06.45",
  "gr": [
   {
    "n": "Türkiye",
    "t": [
     {
-     "i": "savas",
-     "h": "Bakanlık açıkladı: Rus yapımı S-400'ler Türkiye'den ayrıldı",
-     "o": "Millî Savunma Bakanlığı (MSB), Rusya'dan alınan S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını dün duyurdu. Bakan Yaşar Güler, konuyla ilgili bir mektubu ABD Savaş Bakanı Pete Hegseth'e gönderdi. Sistemlerin hangi ülkeye gittiği henüz söylenmedi; ayrıntıların bugünkü basın toplantısında verilmesi bekleniyor.",
-     "n": "Türkiye 2019'da S-400'leri teslim alınca ABD onu F-35 savaş uçağı programından çıkarmış, 2020'de de yaptırım uygulamıştı. Euronews'e göre sistemlerin gitmesi F-35 engelini kendiliğinden kaldırmıyor; ABD hükûmetinin Kongre'ye yazılı bildirim yapması ve 90 gün beklenmesi gerekiyor.",
+     "i": "afet",
+     "h": "Erzurum'da tur otobüsü devrildi: 23 kişi öldü, 26 kişi yaralandı",
+     "o": "Yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsü, 31 Aralık'ta saat 02.00-03.00 sıralarında Erzurum'un Tortum ilçesinde yoldan çıkarak uçuruma yuvarlandı. Yol karlı ve buzluydu. İçişleri Bakanı Mustafa Çiftçi, olayda bir “ihmaller zinciri” olduğunu söyledi ve kazayı incelemek için beş kişilik bir müfettiş heyeti görevlendirildi.",
+     "n": "Görgü tanıkları, yolcuların aşırı hız yüzünden şoförle tartıştığını anlattı; Çiftçi bu iddianın da araştırılacağını söyledi. Bakan, görgü tanıklarına dayanarak ölenlerin büyük bölümünün emniyet kemeri takmadığını da aktardı.",
      "k": [
       [
-       "Euronews Türkçe",
-       "https://tr.euronews.com/2026/12/30/msb-dogruladi-s-400ler-turkiyeden-ayrildi-abdye-mektup-gonderildi"
+       "Habertürk",
+       "https://www.haberturk.com/gundem/son-dakika-erzurum-da-kaza-23-kisi-hayatini-kaybetti-3939091"
       ],
       [
-       "Sözcü",
-       "https://www.sozcu.com.tr/msb-acikladi-s-400-ler-ulkemizden-ayrildi-p394865"
+       "Haberler.com",
+       "https://www.haberler.com/guncel/bakan-ciftci-23-kisinin-oldugu-otobus-kazasinda-20579424-haberi/"
       ],
       [
-       "soL Haber",
-       "https://haber.sol.org.tr/haber/msb-s-400ler-ulkemizden-ayrildi-417854"
+       "ANKA",
+       "https://ankahaber.net/haber/erzurum-daki-otobus-kazasi-icisleri-bakani-ciftci-kazanin-sebeplerinden-birisi-asiri-hizdan-kaynaklandigi-yonunde-651d7154"
       ],
       [
-       "İstanbul Ticaret Gazetesi",
-       "https://istanbulticaretgazetesi.com/son-dakika-s-400ler-turkiyeden-ayrildi-msb-abdye-mektup-gonderildi"
+       "A Haber",
+       "https://www.ahaber.com.tr/gundem/canli/erzurum-artvin-yolunda-yolcu-otobusu-sarampole-devrildi-olu-ve-yaralilar-var"
       ]
      ]
     },
     {
-     "i": "afet",
-     "h": "Kocaeli'de kaldırım çöktü, bir kişi öldü; metro çalışması durdu",
-     "o": "Kocaeli'nin Derince ilçesinde çöken kaldırımın altındaki su dolu çukura düşen 69 yaşındaki Murat Karslı hayatını kaybetti. Ulaştırma ve Altyapı Bakanlığı, bölgedeki metro çalışmalarını durdurdu.",
-     "n": "Evrensel ve Yeni Akit gazeteleri, aynı kaldırımın dördüncü kez çöktüğünü yazdı.",
+     "i": "savas",
+     "h": "Bakanlık, S-400'lerin hangi ülkeye verildiğini açıklamayacak",
+     "o": "Millî Savunma Bakanlığı (MSB), Türkiye'den ayrılan Rus yapımı S-400 hava savunma sistemlerinin hangi ülkeye devredildiğini güvenlik nedeniyle şimdilik açıklamayacağını dün duyurdu. Bakanlık, ABD'nin gerekli hukuki ve idari işlemleri bir an önce tamamlamasını ve “somut adımlar atmasını” beklediğini de söyledi.",
+     "n": "ABD, S-400'ler yüzünden Türkiye'yi F-35 savaş uçağı programından çıkarmış ve yaptırım uygulamıştı. MSB'ye göre öncelikli hedefler programa geri dönmek, uçakları almak ve Türk savunma sanayisinin üretime yeniden katılması.",
      "k": [
       [
+       "Euronews Türkçe",
+       "https://tr.euronews.com/2026/12/31/msbden-s-400-aciklamasi-hani-ulkeye-devredildigi-aciklanmayacak-abdden-somut-adim-bekliyor"
+      ],
+      [
+       "Sabah",
+       "https://www.sabah.com.tr/gundem/2026/12/31/son-dakika-s-400ler-hangi-ulkeye-gonderildi-msbden-f-35-tedarigi-aciklamasi"
+      ],
+      [
        "Yeni Ankara",
-       "https://yeniankara.com.tr/guncel/30-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-195748"
+       "https://www.yeniankara.com.tr/gundem/msb-s-400lerin-gonderildigi-ulkeyi-aciklamayacak-195820"
+      ]
+     ]
+    },
+    {
+     "i": "para",
+     "h": "Bankadaki paranın devlet güvencesi 2027'de 1,6 milyon liraya çıktı",
+     "o": "Tasarruf Mevduatı Sigorta Fonu (TMSF), bankalardaki mevduat ve katılım fonları için sigorta üst sınırını 1 milyon 600 bin liraya yükseltti. Karar Resmî Gazete'de yayımlandı. Artış yüzde 33,3 oldu.",
+     "n": "TMSF, bankalardaki birikimi sigortalayan devlet kurumu. Bu sınır, bir banka batarsa paranın ne kadarının güvence altında olduğunu gösteriyor.",
+     "k": [
+      [
+       "T24",
+       "https://t24.com.tr/ekonomi/resm-gazetede-yayimlandi-bankalardaki-mevduat-sigortasi-limiti-guncellendi,1364818"
       ],
       [
-       "Evrensel",
-       "https://evrensel.net/haber/6016251/derince-de-kaldirim-dorduncu-kez-coktu-1-kisi-yasamini-yitirdi"
-      ],
-      [
-       "Yeni Akit",
-       "https://yeniakit.com.tr/haber/derincede-goz-gore-gore-gelen-facia-ayni-kaldirim-dorduncu-kez-coktu-1-vatandas-hayatini-kaybetti-2041713.html"
+       "Cumhuriyet",
+       "https://www.cumhuriyet.com.tr/ekonomi/tmsf-nin-mevduat-sigortasi-limitini-yukseltme-karari-resmi-gazete-de-2565904"
       ],
       [
        "Son Dakika",
-       "https://www.sondakika.com/3-sayfa/haber-kocaeli-derince-de-kaldirim-cokmesiyle-cukura-20576348/"
+       "https://www.sondakika.com/guncel/haber-mevduat-ve-katilim-fonlarinda-sigorta-ust-limiti-1-20536911/"
+      ],
+      [
+       "Gazete Kritik",
+       "https://www.gazetekritik.com/ekonomi/tmsf-karari-resm-gazetede-yayimlandi-mevduat-sigortasi-ust-limiti-yuzde-333-artti/417757"
       ]
      ]
     }
@@ -60,69 +80,61 @@
    "t": [
     {
      "i": "savas",
-     "h": "Rusya ile Ukrayna arasında iki günlük yılbaşı ateşkesi başladı",
-     "o": "Ateşkes, Türkiye saatiyle bu gece 00.01'de yürürlüğe girdi ve 2 Ocak 00.01'e kadar sürecek. Hemen öncesinde iki taraf da ağır saldırılar düzenledi. Rusya enerji tesislerini vurdu, Harkiv dahil birçok Ukrayna kenti elektriksiz kaldı; bağımsız Rus haber sitesi Meduza'ya göre Ukrayna'nın Rusya'daki Lgov kentine insansız hava aracı saldırısında 18 kişi öldü.",
-     "n": "Meduza, tarafların yılbaşı dönemi için ikişer günlük üç ateşkeste anlaştığını, sıradakinin 6-7 Ocak'ta olduğunu yazıyor. İlk ateşkeste iki taraf birbirini ihlalle suçlamış, ancak uzun menzilli saldırılar büyük ölçüde durmuştu.",
+     "h": "Trump, İran'a yeniden saldırı konusunda “karar vermedik” dedi",
+     "o": "ABD Başkanı Donald Trump, İran'a yönelik büyük saldırıları yeniden başlatıp başlatmayacağına henüz karar vermediğini dün ABD'li haber sitesi Axios'a söyledi. Trump, çarşamba günü ulusal güvenlik ekibiyle bu seçeneği görüşmüştü. İran Dışişleri Bakanı Abbas Arakçi ise ülkesinin silahlı kuvvetlerinin karşılık vermeye hazır olduğunu yazdı.",
+     "n": "ABD ile İran arasındaki savaş Şubat 2026'da başlamıştı; büyük çaplı çatışmalar şu an durmuş olsa da ABD'nin deniz ablukası sürüyor. Axios'a konuşan ABD'li yetkililer, Trump'ın önümüzdeki günlerde yeni bir askerî harekâtı değerlendirdiğini söylüyor.",
      "k": [
       [
-       "Meduza",
-       "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+       "Axios",
+       "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
       ],
       [
        "CNN",
-       "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
+       "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike"
       ],
       [
-       "Japan Times",
-       "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/"
-      ],
-      [
-       "Anews",
-       "https://www.anews.com.tr/world/2026/12/30/new-year-ceasefire-between-russia-and-ukraine-begins"
+       "The Defense Post",
+       "https://thedefensepost.com/2026/12/31/trump-aides-iran-strikes/"
       ]
      ]
     },
     {
      "i": "diplomasi",
-     "h": "Trump “Küba ile iyi görüşüyoruz” dedi, Kübalı diplomat yalanladı",
-     "o": "ABD Başkanı Donald Trump, pazartesi günkü Havana saldırısının ardından Küba ile “son derece iyi” görüşmeler yürüttüklerini söyledi. Trump'a göre Dışişleri Bakanı Marco Rubio, ABD'nin şartlarını Küba'ya iletti. CNN'e göre ise Kübalı bir diplomat, ABD ile herhangi bir müzakere olmadığını belirtti.",
-     "n": "İki tarafın anlattığı birbirini tutmuyor, bu yüzden bir görüşme yapılıp yapılmadığı belirsiz. Birleşmiş Milletler Genel Sekreteri, ABD'nin saldırısını kınadı.",
+     "h": "Rusya ve Ukrayna esir takas etti, ateşkes ihlali suçlamaları sürüyor",
+     "o": "Özgür Avrupa Radyosu'na (RFE/RL) göre Rusya ve Ukrayna, 30 ve 31 Aralık'ta karşılıklı 700'er savaş esirini serbest bıraktı. Yılbaşı ateşkesi sürerken iki taraf birbirini yüzlerce, hatta binlerce ihlalle suçladı. Ukrayna ordusu, ateşkes başladığından beri saldırılarda üç kişinin öldüğünü açıkladı; iddialar bağımsız olarak doğrulanamadı.",
+     "n": "ABD'nin Avrupa'daki askerî komutanlığı, uzun menzilli saldırı bildirilmediğini ve ateşkesin yürürlükte olduğunu söyledi. Ateşkes Türkiye saatiyle bu gece 00.01'de bitiyor; sıradaki 6-7 Ocak'ta.",
      "k": [
       [
-       "CBS News",
-       "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+       "RFE/RL",
+       "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
       ],
       [
-       "ABC News",
-       "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+       "ABC News (Avustralya)",
+       "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
       ],
       [
-       "CNN",
-       "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
-      ],
-      [
-       "CNBC",
-       "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+       "Arab News",
+       "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462"
       ]
      ]
     },
     {
-     "i": "teknoloji",
-     "h": "Fransa'da meclisin sitesi hacklendi, başbakan önlem sözü verdi",
-     "o": "Fransa Başbakanı Sébastien Lecornu, ülkesinin benzeri görülmemiş bir siber saldırı dalgasıyla karşı karşıya olduğunu dün söyledi. Açıklama, Fransa'da parlamentonun alt kanadı olan Ulusal Meclis'in internet sitesine sızılmasının ardından geldi.",
-     "n": "Lecornu, devletin kullandığı bilgisayar sistemlerini güvenli hâle getirme çalışmalarının hızlandırılacağını söyledi.",
+     "i": "ticaret",
+     "h": "ABD, Çin otomobillerini en az 15 yıl yasaklayan yasayı onayladı",
+     "o": "ABD Başkanı Donald Trump, Çin bağlantılı araçların ülkeye sokulmasını, üretilmesini ve satılmasını yasaklayan yasayı çarşamba günü imzaladı. Yasak Rusya, İran ve Kuzey Kore bağlantılı araçları, ayrıca bazı otomobil yazılım ve parçalarını da kapsıyor. Çin Dışişleri Bakanlığı Sözcüsü Guo Jiakun, ABD'yi ticareti siyasileştirmeyi bırakmaya çağırdı.",
+     "n": "Yasa, ABD'li üreticileri ucuz elektrikli araçlarıyla hızla büyüyen Çin otomotiv sektörüne karşı koruyor. Çin, 2026'nın ilk 11 ayında 10 milyondan fazla araç ihraç etti.",
      "k": [
       [
-       "France 24",
-       "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s"
+       "ABC News",
+       "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
       ],
       [
-       "Franceinfo",
-       "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html"
+       "Nikkei Asia",
+       "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years"
       ],
       [
-       "Boursorama",
-       "https://www.boursorama.com/actualite-economique/actualites/la-france-confrontee-a-une-vague-de-cyberattaques-sans-precedent-declare-lecornu-30ea9a103ff1f2dafa88dcb2ebe0d909"
+       "Gulf News",
+       "https://gulfnews.com/business/trump-signs-15-year-ban-on-chinese-cars-in-us-sparks-backlash-from-beijing-1.500801762"
       ]
      ]
     }
