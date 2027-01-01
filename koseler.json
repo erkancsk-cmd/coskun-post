@@ -4,13 +4,36 @@
    {
     "k": "Hükümete yakın",
     "n": "Hükümete yakın muhafazakârlar",
-    "o": "Karagül: Türkiye, dünyada düzen kuran dört ülkeden biri oldu.",
+    "o": "Selvi: Halk hâlâ Erdoğan'ı istiyor, çünkü muhalefet güven vermiyor.",
     "t": [
      {
-      "i": "dunya",
-      "h": "Türkiye artık dünyada düzen kuran dört ülkeden biri",
-      "p": "**Karagül**, 2026'da dünya düzeninin altüst olduğunu, bu dönemden Türkiye'nin güçlenerek çıktığını savunuyor. Ona göre küresel düzeni artık dört ülke belirliyor: ABD, Çin, Rusya ve Türkiye. “Türkiye Yüzyılı” hedefinin de şimdiden gerçekleştiğini yazıyor.\nÖrnek olarak Ankara'daki NATO zirvesini, G20 zirvesini ve Afrika ülkelerine aktarılan askerî teknolojiyi gösteriyor, ama iddialarını veriyle desteklemiyor. İçerideki siyasi kamplaşmanın bu gücü tüketebileceği konusunda da uyarıyor.",
+      "i": "secim",
+      "h": "Halk hâlâ Erdoğan'ı istiyor, çünkü muhalefet güven vermiyor",
+      "p": "**Selvi**, AK Parti'nin 24 yıldır iktidarda olduğunu hatırlatıyor. Seçmenin bugün de ülkeyi Erdoğan'ın yönetmesini istediğini savunuyor, bunu Erdoğan'ın güven veren bir lider olmasına bağlıyor. Muhalefetin neden aynı güveni veremediğini düşünmesi gerektiğini yazıyor.\nDayanağı, ASAL Araştırma'nın “Türkiye'yi kimin yönetmesini istersiniz?” sorusuna aldığı yanıtlar: Erdoğan yüzde 28,4, Mansur Yavaş yüzde 12,2, Ekrem İmamoğlu yüzde 10,3, Özgür Özel yüzde 9. Kasım 2025'e göre Erdoğan'ın oranı yaklaşık 3 puan, Özel'inki 4,6 puan arttı. Yavaş ile İmamoğlu'nun oranları ise düştü.",
       "y": [
+       [
+        "Muhalefet neden güven vermiyor",
+        "Abdulkadir Selvi",
+        "Hürriyet",
+        "1 Ocak",
+        "",
+        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/muhalefet-neden-guven-vermiyor-43433949"
+       ]
+      ]
+     },
+     {
+      "i": "dunya",
+      "h": "Türkiye ve Erdoğan 2026'dan güçlenerek çıktı",
+      "p": "İki yazar da 2026'yı Türkiye'nin dünyadaki yerini güçlendirdiği bir yıl olarak görüyor.\n**Ünal**, 2026'nın “en”lerini sıralıyor. Yılın küresel lideri olarak Erdoğan'ı seçiyor, Terörsüz Türkiye sürecinin sürmesini de yılın en umut verici gelişmesi sayıyor. Trump'a “yılın en kof kabadayısı” diyor. Özgür Özel'i CHP'yi bölmekle suçluyor. Seçimlerini kısa gerekçelerle, kişisel değerlendirmesi olarak sunuyor.\n**Karagül**'e göre küresel düzeni artık dört ülke belirliyor: ABD, Çin, Rusya ve Türkiye. Ankara'daki NATO zirvesini ve Afrika ülkelerine aktarılan askerî teknolojiyi örnek gösteriyor, ama iddialarını veriyle desteklemiyor. İçerideki siyasi kamplaşmanın bu gücü tüketebileceği konusunda da uyarıyor.",
+      "y": [
+       [
+        "2026'nın “en”leri",
+        "Aydın Ünal",
+        "Yeni Şafak",
+        "1 Ocak",
+        "",
+        "https://www.yenisafak.com/yazarlar/aydin-unal/2026nin-enleri-4887640"
+       ],
        [
         "2026'da dünya altüst olurken Türkiye, düzen kurucu dört büyük ülkeden biri oldu",
         "İbrahim Karagül",
@@ -18,21 +41,6 @@
         "31 Aralık",
         "",
         "https://www.yenisafak.com/yazarlar/ibrahim-karagul/2026da-dunya-alt-ust-olurken-turkiye-duzen-kurucu-dort-buyuk-ulkeden-biri-oldu-turkiye-yuzyili-daha-simdiden-gercek-oldu-farkinda-misiniz-2027de-surprizler-bekliyoruz-4887391"
-       ]
-      ]
-     },
-     {
-      "i": "ticaret",
-      "h": "Hal Yasası çıkarsa hem üretici hem tüketici kazanacak",
-      "p": "**Selvi**, üreticinin sattığı fiyatla tüketicinin ödediği fiyat arasındaki farkı ele alıyor. Hazırlanan yeni Hal Yasası'nın fiyatları hemen düşüreceğini düşünmüyor, ama yasayı önemli bir adım sayıyor. Asıl sorunun kâr değil, fahiş fiyat olduğunu yazıyor.\nAktardığına göre yasanın 2027'nin ilk üç ayında çıkarılması hedefleniyor. Üretici birliklerine vergi istisnası gelecek, hallerdeki doğrudan satış payları yüzde 20'den yüzde 30'a çıkacak. Halleri belediyelerin yanında Ticaret, Maliye ve İçişleri bakanlıkları da denetleyecek.",
-      "y": [
-       [
-        "Üretici ve tüketicinin beklediği Hal Yasası'yla neler getiriliyor?",
-        "Abdulkadir Selvi",
-        "Hürriyet",
-        "30 Aralık",
-        "",
-        "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/uretici-ve-tuketicinin-bekledigi-hal-yasasiyla-neler-getiriliyor-43431315"
        ]
       ]
      },
@@ -56,20 +64,43 @@
    {
     "k": "İktidara mesafeli",
     "n": "İktidara mesafeli muhafazakârlar",
-    "o": "Taşgetiren: İktidar, muhalefeti kendisi biçimlendirmek istiyor.",
+    "o": "Akyol: Türkiye'nin temel sorunu, hukukun siyasallaştırılması.",
     "t": [
      {
-      "i": "meclis",
-      "h": "İktidar muhalefeti biçimlendirmeye çalışmamalı",
-      "p": "Cumhurbaşkanı **Erdoğan**, son aylarda “mutabakat içinde rekabet” sözünü kullanıyor, muhalefeti de “organik” ve “proje” diye ikiye ayırıyor.\n**Taşgetiren**, bu sözlerin kendisine muhalefeti denetim altına alma isteğini düşündürdüğünü yazıyor. CHP kurultayı için verilen “mutlak butlan” kararıyla liderliğin değişmesini, milletvekili ve belediye başkanı transferlerini siyasi manipülasyon sayıyor. Ona göre muhalefetin yargı, yoksulluk ve yolsuzluk gibi konularda halkın tepkisini siyasete taşıması meşru ve gerekli.",
+      "i": "adalet",
+      "h": "Öcalan'a unvan verilirken Demirtaş ve Özer neden bekletiliyor?",
+      "p": "Çözüm süreci için 27 Aralık'ta İmralı'da yapılan toplantının ardından, Öcalan'ın “Barış ve Demokratik Toplum Koordinatörü” olduğu açıklandı. İki yazar da bunu, hukukun kişiye göre uygulandığı eleştirisiyle birlikte ele alıyor.\n**Akyol**, MHP lideri Devlet **Bahçeli**'nin hem Selahattin Demirtaş'ın tahliyesini hem Esenyurt Belediye Başkanı Ahmet Özer'in görevine dönmesini desteklediğini hatırlatıyor. Buna rağmen Özer'in yerine bakan kayyumun görev süresi 28 Aralık'ta iki ay daha uzatıldı. Yazar, ikisinin iktidara muhalif olmasının bunda payı olabileceğini düşündürüyor.\n**Ocaktan**, sürecin Öcalan'ın konumuna indirgendiğini, Meclis komisyonunun hukuk devleti önerilerinin dikkate alınmadığını savunuyor. Fon soruşturmasındaki kişilere gösterilen özenin İmamoğlu'na ve gazetecilere gösterilmediğini yazıyor. Yine de süreçten vazgeçilmesini istemiyor.\nDEM Parti Eş Genel Başkanı Tuncer **Bakırhan** ise süreci destekliyor. Aralık başında, sürecin Meclis'teki komisyonuna üye vermeyen YENİ Parti'yi şöyle eleştirmişti: “İktidara talip olan, ülkenin en büyük meselesinde seyirci kalamaz.”",
       "y": [
        [
-        "Organik mi proje mi? Hangi muhalefet?",
+        "Kasvetli bir yıl: 2026",
+        "Taha Akyol",
+        "Karar",
+        "1 Ocak",
+        "",
+        "https://www.karar.com/yazarlar/taha-akyol/kasvetli-bir-yil-2026-1610405"
+       ],
+       [
+        "2027'nin büyük ikramiyesi Öcalan'a çıktı",
+        "Mehmet Ocaktan",
+        "Karar",
+        "1 Ocak",
+        "",
+        "https://www.karar.com/yazarlar/mehmet-ocaktan/2027nin-buyuk-ikramiyesi-ocalana-cikti-1610403"
+       ]
+      ]
+     },
+     {
+      "i": "diplomasi",
+      "h": "Trump Türkiye'nin dostu değil, ona bel bağlanmamalı",
+      "p": "**Taşgetiren**, **Erdoğan**'ın “dostum Trump” sözünü eleştiriyor. Trump'ın Netanyahu'yu desteklediğini, İran'ı ve Küba'yı vurduğunu, Venezuela Devlet Başkanı Maduro'yu zorla ABD'ye götürdüğünü hatırlatıyor ve bunları “haydutluk” sayıyor.\nOna göre Ankara'nın dostluk dili, ABD'den F-35 alma ve yaptırımların kalkması beklentisinden kaynaklanıyor. Erdoğan'ın 2019'da S-400'lerden geri dönüş olmayacağını söylediğini de hatırlatıyor. KAAN ve balistik füzeler hazır olsaydı Türkiye'nin ABD'ye böyle bağımlı kalmayacağını düşünüyor.",
+      "y": [
+       [
+        "Trump bizim neyimiz olur?",
         "Ahmet Taşgetiren",
         "Karar",
-        "31 Aralık",
+        "1 Ocak",
         "",
-        "https://www.karar.com/yazarlar/ahmet-tasgetiren/organik-mi-proje-mi-hangi-muhalefet-1610392"
+        "https://www.karar.com/yazarlar/ahmet-tasgetiren/trump-bizim-neyimiz-olur-1610404"
        ]
       ]
      },
@@ -95,34 +126,42 @@
         "https://karar.com/yazarlar/taha-akyol/danistayin-kavcioglu-karari-1610382"
        ]
       ]
-     },
-     {
-      "i": "genel",
-      "h": "2026'nın sorunları çözülmeden 2027'ye kalıyor",
-      "p": "**Beki**, takvim değişse de Türkiye'nin aynı yerde durduğunu savunuyor. Emeklilerin geçim derdinin, enflasyonun ve fon vurgununda sorulmayan hesabın yeni yıla devredildiğini yazıyor. Anayasa Mahkemesi'nin Tayfun Kahraman kararının uygulanmamasını eleştiriyor.\nTerörsüz Türkiye sürecinde iki yılda biraz yol alındığını kabul ediyor, ama ilerlemeyi çok yavaş buluyor. Silah bırakmanın demokrasi alanında neyi değiştireceğinin hâlâ belirsiz olduğunu düşünüyor.",
-      "y": [
-       [
-        "Eski yıla tekrar girer gibiyiz",
-        "Akif Beki",
-        "Karar",
-        "31 Aralık",
-        "",
-        "https://www.karar.com/yazarlar/akif-beki/eski-yila-tekrar-girer-gibiyiz-1610396"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Laik muhalefet",
     "n": "Laik muhalefet",
-    "o": "Terkoğlu: Engellere rağmen halk fon vurgununu öğrendi.",
+    "o": "Pehlivan: Cezaevlerinin sorunu yalnızca afla çözülmez.",
     "t": [
      {
-      "i": "genel",
-      "h": "Basın baskı altında, ama halk gerçeği yine de öğreniyor",
-      "p": "İki yazar da iktidarın haber kanallarını susturmaya çalıştığını savunuyor.\n**Terkoğlu**, Gras Araştırma'nın 12 ilde yaptığı bir anketi aktarıyor. Fon vurgunuyla ilgili soruyu ankete kendisi önermiş, katılanların yüzde 68'i olaydan haberdar olduğunu söylemiş. Yazar buradan, engellere rağmen insanların bilgiye ulaşmanın yolunu bulduğu sonucunu çıkarıyor. Ona göre toplum artık yalnızca bilmekle kalmamalı, bildiği sorunları değiştirmeye de çalışmalı.\n**Ertuna**, 2026'da gazetecilerin davalarla ve erişim engelleriyle susturulmak istendiğini, bazı kanalların kayyum atanarak ele geçirildiğini yazıyor. Gazetecilerin buna rağmen direndiğini belirtiyor.",
+      "i": "adalet",
+      "h": "Cezaevlerine af yetmez, köklü bir değişim gerekiyor",
+      "p": "YENİ Parti lideri Özgür **Özel**, “Toplumsal mutabakat sağlanmış bir affa ihtiyaç var” demişti.\n**Pehlivan**, affın konuşulmasını olumlu buluyor, ama yeterli görmüyor. Verdiği rakamlara göre 402 cezaevinde 442.327 kişi kalıyor, bu da kapasitenin yaklaşık 140 bin üzerinde. Rakamların kaynağını belirtmiyor.\nDevletin kendi kurumu olan Türkiye İnsan Hakları ve Eşitlik Kurumu'nun dört cezaevi için yazdığı raporları aktarıyor. Raporlarda her mahpusa ayrı yatak, sıcak ve temiz su, çocuklar için beşik sağlanması isteniyor. Yazar, bu eksiklerin köklü bir değişim gerektirdiğini savunuyor.",
       "y": [
+       [
+        "Devlet cezaevini yazdı",
+        "Barış Pehlivan",
+        "Cumhuriyet",
+        "1 Ocak",
+        "",
+        "https://www.cumhuriyet.com.tr/yazarlar/baris-pehlivan/devlet-cezaevini-yazdi-2569691"
+       ]
+      ]
+     },
+     {
+      "i": "genel",
+      "h": "Basın baskı altında, ama gerçeği yazmak umudu ayakta tutuyor",
+      "p": "Üç yazar da baskıya rağmen gerçeğin yazılmasını ve bilinmesini savunuyor.\n**Kalkandelen**, Türk Dil Kurumu ile Ankara Üniversitesi'nin halk oylamasında yılın sözcüğünün “gerçeklik” seçildiğini aktarıyor, kendi önerisinin “ikiyüzlülük” olduğunu yazıyor. Umudun boş hayallerle değil, gerçekleri söyleyerek ayakta kalacağını düşünüyor. 2027'de ekonomik yükün emekçilere bineceğini ve fon vurgununun üstünün örtülmeye çalışılacağını öngörüyor.\n**Terkoğlu**, Gras Araştırma'nın 12 ilde yaptığı bir anketi aktarıyor. Katılanların yüzde 68'i fon vurgunundan haberdar olduğunu söylemiş. Soruyu ankete yazarın kendisi önermiş. Buradan, engellere rağmen insanların bilgiye ulaştığı sonucunu çıkarıyor.\n**Ertuna**, 2026'da gazetecilerin davalarla ve erişim engelleriyle susturulmak istendiğini, bazı kanallara kayyum atandığını yazıyor. Gazetecilerin buna rağmen direndiğini belirtiyor.",
+      "y": [
+       [
+        "Direnç, umut ve gerçeklik",
+        "Zülal Kalkandelen",
+        "Cumhuriyet",
+        "1 Ocak",
+        "",
+        "https://cumhuriyet.com.tr/yazarlar/zulal-kalkandelen/direnc-umut-ve-gerceklik-2569695"
+       ],
        [
         "Umutlu bir yeni yıl yazısı",
         "Barış Terkoğlu",
@@ -163,29 +202,37 @@
         "https://www.cumhuriyet.com.tr/yazarlar/mehmet-ali-guller/jeopolitikciligin-yeni-hedefi-kuba-2568531"
        ]
       ]
-     },
-     {
-      "i": "diplomasi",
-      "h": "Yol ayrımındaki parti YENİ değil, DEM",
-      "p": "YENİ Parti, çözüm süreci için Meclis'te kurulması planlanan İzleme Komisyonu'na üye vermeme kararı almıştı.\n**Aslanbay**, bu yüzden YENİ Parti'nin suçlanmasına karşı çıkıyor. Ona göre asıl karar vermesi gereken DEM Parti: Ya muhalefetle birlikte demokrasi mücadelesi verecek ya da yalnızca “barış” başlığıyla yetinecek. Öcalan'ı ve yaklaşık 4 bin PKK'lıyı kapsayacak bir affın toplumsal barış getireceğinden kuşkulu.\nDEM Parti Eş Genel Başkanı Tuncer **Bakırhan** ise aralık başında YENİ Parti'yi şöyle eleştirmişti: “İktidara talip olan, ülkenin en büyük meselesinde seyirci kalamaz.”",
-      "y": [
-       [
-        "Yol ayrımındaki parti ‘YENİ' değil ‘DEM'",
-        "Ümit Aslanbay",
-        "Cumhuriyet",
-        "30 Aralık",
-        "",
-        "https://www.cumhuriyet.com.tr/yazarlar/olaylar-ve-gorusler/yol-ayrimindaki-parti-yeni-degil-dem-umit-aslanbay-2569132"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Milliyetçiler",
     "n": "Milliyetçiler",
-    "o": "Bulut: S-400'lerin nereye gittiği halktan gizleniyor.",
+    "o": "Bulut: Ekonomi büyüdü, ama gelir halka yayılmadı.",
     "t": [
+     {
+      "i": "gelir",
+      "h": "Türkiye'nin başarı tablosu konusunda ayrılıyorlar",
+      "p": "**Erdoğan**, yeni yıl mesajında Türk ekonomisinin 2026'da girdiği bütün sınavlardan yüksek not aldığını söyledi.\nİktidara karşı çizgideki **Bulut** buna katılmıyor. Ekonominin büyüdüğünü, ama gelirin halkın bütün kesimlerine yayılmadığını yazıyor. Asgari ücretin 28 bin liradan 36 bin 500 liraya çıkmasını, alım gücü düştüğü için gerileme sayıyor. Ali **Babacan**'ın fon skandalının maliyetini 245 milyar dolar olarak hesapladığını aktarıyor. Terörsüz Türkiye sürecinin de yeni anayasayla devletin yapısını değiştirmeye uzanacağını öne sürüyor.\nMHP çizgisindeki **Çiçek** ise Erdoğan'ın mesajından önceki yazısında, muhalefeti ülke için yapılan her işe karşı çıkmakla suçluyor. Şehir hastanelerini, yerli otomobil TOGG'u ve savaş uçağı KAAN'ı başarı örneği olarak gösteriyor. Muhalefetten “takdir ediyoruz ama daha iyisini yapacağız” demesini bekliyor.",
+      "y": [
+       [
+        "Türk ekonomisinin en yüksek not aldığı sınav",
+        "Arslan Bulut",
+        "Yeniçağ",
+        "1 Ocak",
+        "",
+        "https://www.yenicaggazetesi.com/turk-ekonomisinin-en-yuksek-not-aldigi-sinav-1100859h.htm"
+       ],
+       [
+        "Türkiye'nin başarıları neden muhalefetin rahatsızlığı oluyor?",
+        "Yıldıray Çiçek",
+        "Türkgün",
+        "28 Aralık",
+        "",
+        "https://www.turkgun.com/kose-yazisi/201199/turkiyenin-basarilari-neden-muhalefetin-rahatsizligi-oluyor"
+       ]
+      ]
+     },
      {
       "i": "savas",
       "h": "S-400'lerin nereye gönderildiği halka açıklanmalı",
@@ -223,29 +270,37 @@
         "https://www.turkgun.com/basyazi/baris-2027-tam-not-etrafinda-birlesin/430490"
        ]
       ]
-     },
-     {
-      "i": "teknoloji",
-      "h": "Muhalefet başarıya karşı çıkmasın, daha iyisini önersin",
-      "p": "**Çiçek**, muhalefetin ülke için yapılan her işe karşı çıktığını ve onu alaya aldığını öne sürüyor. Şehir hastanelerini, yerli otomobil TOGG'u, insansız hava araçlarını ve savaş uçağı KAAN'ı örnek veriyor. Eski CHP lideri **Kılıçdaroğlu**'nun TOGG için “Milleti kandırmak için” dediğini, bir İYİ Partilinin de KAAN'ı kalorifer peteğine benzettiğini aktarıyor. Muhalefetten “takdir ediyoruz ama daha iyisini yapacağız” demesini bekliyor.",
-      "y": [
-       [
-        "Türkiye'nin başarıları neden muhalefetin rahatsızlığı oluyor?",
-        "Yıldıray Çiçek",
-        "Türkgün",
-        "28 Aralık",
-        "",
-        "https://www.turkgun.com/kose-yazisi/201199/turkiyenin-basarilari-neden-muhalefetin-rahatsizligi-oluyor"
-       ]
-      ]
      }
     ]
    },
    {
     "k": "Ekonomi",
     "n": "Ekonomi",
-    "o": "Özatay: Seçim ekonomisi 2027'nin ikinci yarısını riske sokar.",
+    "o": "Saran: Asgari ücreti piyasa değil, iktidarın tercihi belirliyor.",
     "t": [
+     {
+      "i": "gelir",
+      "h": "Düşük ücretin nedeni: Verimsizlik mi, hukuka güvensizlik mi?",
+      "p": "İki yazar da sorunun yalnızca zam oranı olmadığını düşünüyor, ama farklı nedenler gösteriyor.\n**Saran**, asgari ücretin gerçek bir pazarlıkla değil, iktidarın uygun gördüğü rakamla belirlendiğini yazıyor. Yüksek zammın kayıt dışı çalışmayı artırabileceği ve işleri azaltabileceği konusunda uyarıyor. Kalıcı çözümü, işçi başına üretimin ve eğitimin iyileştirilmesinde görüyor. En düşük memur maaşının asgari ücretin 2,2-2,5 katına çıktığını, gelişmiş Batı ülkelerinde farkın ortalama yüzde 30 olduğunu belirtiyor, ama kaynak göstermiyor. Bu farkı adaletsiz buluyor.\n**Eş**, muhalif Cumhuriyet'te, yeni asgari ücretin açlık sınırının altında kaldığını vurguluyor. 2027'de işsizliğin ve iflasların artmasını bekliyor. ABD ve Avrupa faiz artırırsa, yüksek faiz için gelen kısa vadeli yabancı paranın Türkiye'den çıkabileceğini yazıyor. Ona göre ekonominin temel sorunu hukuksuzluk ve güven eksikliği.",
+      "y": [
+       [
+        "Asgari ücret miktarı: Sorumlu piyasa mı, devlet mi?",
+        "Ulvi Saran",
+        "Karar",
+        "1 Ocak",
+        "",
+        "https://www.karar.com/yazarlar/ulvi-saran/asgari-ucret-miktari-sorumlu-piyasa-mi-devlet-mi-1610400"
+       ],
+       [
+        "Bizi bekleyenler...",
+        "Sertaç Eş",
+        "Cumhuriyet",
+        "1 Ocak",
+        "",
+        "https://www.cumhuriyet.com.tr/yazarlar/sertac-es/bizi-bekleyenler-2569692"
+       ]
+      ]
+     },
      {
       "i": "faiz",
       "h": "Enflasyon 2027'de de yüksek kalacak, seçim riski artırıyor",
@@ -303,7 +358,7 @@
      {
       "i": "gelir",
       "h": "Yaşam iyileşti mi? TÜİK'in verisi sokağın sözüyle çelişiyor",
-      "p": "**Aktaş**, TÜİK'in 2026 yoksulluk ve yaşam koşulları araştırmasını inceliyor. Bir haftalık tatil masrafını karşılayabilenlerin oranı 2006'da yüzde 0,8'di, 2026'da yüzde 22,8 oldu. Yeterince et, tavuk veya balık yiyebilenler yüzde 36'dan yüzde 73'e çıktı. Yazar, 62 bine yakın kişiyi kapsayan araştırmayı yeterince geniş buluyor. İnsanların mikrofona anlattıklarıyla ankete verdikleri yanıtların birbirini tutmadığını yazıyor. Aynı araştırmada gelir yoksulluğunun arttığını da belirtiyor.\n**Aydoğanoğlu**, yüzde 30'luk asgari ücret artışına “sıfır zam” diyor ve büyüyen pastadan payın işçiye değil sermayeye gittiğini savunuyor.",
+      "p": "**Aktaş**, TÜİK'in 2026 yoksulluk ve yaşam koşulları araştırmasını inceliyor. Bir haftalık tatil masrafını karşılayabilenlerin oranı 2006'da yüzde 0,8'di, 2026'da yüzde 22,8 oldu. Yeterince et, tavuk veya balık yiyebilenler yüzde 36'dan yüzde 73'e çıktı. Yazar, 62 bine yakın kişiyi kapsayan araştırmayı yeterince geniş buluyor. İnsanların mikrofona anlattıklarıyla ankete verdikleri yanıtların birbirini tutmadığını yazıyor. Aynı araştırmada gelir yoksulluğunun arttığını da belirtiyor.",
       "y": [
        [
         "Ya söylenenler ezber ya bu veriler boş!",
@@ -312,29 +367,6 @@
         "30 Aralık",
         "",
         "https://ekonomim.com/kose-yazisi/ya-soylenenler-ezber-ya-bu-veriler-bos/940572"
-       ],
-       [
-        "Asgari ücret çıpası",
-        "Erkan Aydoğanoğlu",
-        "Evrensel",
-        "24 Aralık",
-        "Sayfanın tamamı açılmadı; açıklama, yazının okunabilen bölümünden derlendi.",
-        "https://www.evrensel.net/yazi/100636/asgari-ucret-cipasi"
-       ]
-      ]
-     },
-     {
-      "i": "para",
-      "h": "Hazine'nin borç yükü büyüyor: 2027'de 6,1 trilyon lira",
-      "p": "**Aktaş**, devletin iç borç ödemelerini hesaplıyor. Hazine 2027'de 3 trilyon lira anapara, 3,1 trilyon lira da faiz ödeyecek. Sonraki yıllar da eklenince anapara 10 trilyon, faiz 10,7 trilyon liraya ulaşıyor. Yani ödenecek faiz, borcun kendisini geçiyor.\nYazara göre Hazine genellikle geri ödediğinden fazlasını borçlanacağı için yük artacak. Kur veya enflasyon öngörüleni aşarsa 2027'deki ödeme de büyür, çünkü borcun bir bölümü dövize ve enflasyona bağlı.",
-      "y": [
-       [
-        "Bileğine kuvvet Hazine!",
-        "Alaattin Aktaş",
-        "Ekonomim",
-        "28 Aralık",
-        "",
-        "https://www.ekonomim.com/kose-yazisi/bilegine-kuvvet-hazine/940112"
        ]
       ]
      }
@@ -373,22 +405,6 @@
         "26 Aralık",
         "",
         "https://www.yenisafak.com/yazarlar/omer-lekesiz/hat-sanatinin-buyuk-ustasi-sami-efendi-4886092"
-       ]
-      ]
-     },
-     {
-      "i": "adalet",
-      "h": "İstanbul'da sergilenen Picasso'lar sahte miydi?",
-      "b": "2024 sonbaharında Kültür Bakanlığı'nın Kültür Yolu Festivali'nde Picasso, Warhol ve Leonardo da Vinci sergileri açılmıştı. Belçika polisinin başlattığı bir soruşturma var. Bu sergileri Belçikalı Jean-Christophe Hubert'in düzenlediği ve onun sahte eser şebekesinin önde gelen ismi olduğu öne sürülüyor. Hubert birkaç ay önce öldü.",
-      "p": "**Berkan**, şebekenin asıl kazancının sahte eserleri satmaktan değil, sergilere kiralamaktan gelmiş olabileceğini düşünüyor. Bakanlığın istemeden bu aldatmacaya aracı olduğunu yazıyor. Teftiş başlatılmasını ve sergilerin gelmesine aracılık eden İstanbul Lale Vakfı'nın bilgi vermesini istiyor.",
-      "y": [
-       [
-        "Bir sahte sanat yolsuzluğumuz eksikti, o da oldu",
-        "İsmet Berkan",
-        "Karar",
-        "24 Aralık",
-        "",
-        "https://www.karar.com/yazarlar/ismet-berkan/bir-sahte-sanat-yolsuzlugumuz-eksikti-o-da-oldu-1610311"
        ]
       ]
      }
@@ -500,30 +516,38 @@
    {
     "k": "Trump'ı destekleyen",
     "n": "Trump'ı destekleyen muhafazakârlar",
-    "o": "Schlichter: Muhafazakârlar karamsarlığı bırakıp 2028'e hazırlansın.",
+    "o": "Schlichter: 2027'de Demokratlar yasa çıkaracak, Trump veto edecek.",
     "t": [
      {
       "i": "secim",
-      "h": "Karamsarlığı bırakın, 2028'i yeni fikirlerle kazanın",
-      "b": "Trump'ın partisi Cumhuriyetçiler, 3 Kasım 2026'daki ara seçimi Demokratlara karşı kaybetti. Bir sonraki başkanlık seçimi 2028'de yapılacak. ABD'de muhafazakârlar, üniversitelerin ve büyük yayın kuruluşlarının solun etkisinde olduğunu uzun süredir savunuyor.",
-      "p": "**Schlichter**, Trump'ı destekleyen bir köşe yazarı. Seçim yenilgisine rağmen gidişatın muhafazakârlardan yana olduğunu savunuyor, ama buna veri göstermiyor. Sosyal medyanın büyük yayın kuruluşlarının etkisini kırdığını, yapay zekânın da üniversitelerdeki hatalı ve hileli çalışmaları ortaya çıkardığını yazıyor.\nCumhuriyetçilerin 2028'de seçmenin karşısına somut fikirlerle çıkmasını istiyor. 1992'de Bill Clinton'ın yaptığı gibi ortadaki seçmene seslenen kurnaz bir Demokrat adayın kazanabileceği konusunda uyarıyor. Göçmenleri topluca devlet parasını çalmakla suçluyor, bu suçlamasına da dayanak göstermiyor.",
+      "h": "2027'de Kongre'yle Trump çatışacak, ekonomi düzelecek",
+      "b": "Demokratlar 3 Ocak 2027'de Kongre'nin iki kanadında da çoğunluğu alıyor. Çıkaracakları yasaları Trump veto edebilir. ABD'de Kongre ile başkan bütçede anlaşamazsa devlet dairelerinin bir bölümü geçici olarak kapanıyor.",
+      "p": "**Schlichter**, Trump'ı destekleyen bir köşe yazarı. 2026 için yaptığı tahminlerin çoğunun tutmadığını, yaklaşık dörtte birinin doğru sayılabileceğini kabul ediyor.\n2027'de Trump'ın, Demokratların çıkaracağı yasaları veto etmesini bekliyor. Demokratların bütçeyi onaylamayıp devlet dairelerinin kapanmasına yol açacağını ve Savunma Bakanı Pete Hegseth için azil süreci başlatacağını öngörüyor. Göçmenlerin sınır dışı edilmesi sürdükçe kiraların düşeceğini ve ekonominin düzeleceğini savunuyor.\nİran savaşının Tahran'daki yönetimin çökmesi veya gücünü yitirmesiyle biteceğini, Küba yönetiminin ise ancak 2028'de devrileceğini düşünüyor. Bunların hepsi yazarın tahmini, dayanak göstermiyor.",
       "y": [
        [
-        "Karamsarlığı bir yana bırakın",
+        "2026 tahminlerimin sonucu ve 2027 için birkaç tahmin",
         "Kurt Schlichter",
         "Townhall",
-        "30 Aralık",
+        "31 Aralık",
         "",
-        "https://townhall.com/columnists/kurtschlichter/2026/12/30/put-away-the-pessimism-n2688801"
+        "https://townhall.com/columnists/kurtschlichter/2026/12/31/how-my-predictions-for-2026-went-and-some-predictions-for-2027-n2688878"
        ]
       ]
      },
      {
       "i": "savas",
-      "h": "Saldırıya karşı çıkanlar önce Küba'dan kaçanları dinlesin",
+      "h": "Küba gerçek bir tehdit, saldırıyı eleştirenler yanılıyor",
       "b": "ABD, 28 Aralık'ta gece Küba'nın başkenti Havana'nın limanındaki askerî tesisi vurdu. Trump, Küba'nın ABD'ye ulaşabilecek füze ve saldırı dronları ürettiğini söyledi. Küba bir kişinin yaralandığını açıkladı, ABD'ye saldıracak silahı olmadığını söyledi. ABD'nin Miami kentinde, Castro yönetiminden kaçan Kübalılar ve onların çocukları yaşıyor.",
-      "p": "İki yazar da Küba yönetiminin değişmesinden yana olanlara söz veriyor.\n**McCullough**, Miami'deki Kübalı sürgünlerin saldırıyı desteklediğini yazıyor. New York'ta saldırıyı protesto eden solcuları, Küba yönetiminin idamlarını ve baskısını görmezden gelmekle suçluyor. Saldırının ABD'ye pazarlıkta güç kazandırdığını, Rusya, Çin ve İran'ın Amerika kıtasından uzaklaştırılmasının da ABD'nin yararına olduğunu savunuyor. Miami'deki kutlamalardan bütün Kübalılar adına sonuç çıkarıyor, ama buna veri göstermiyor.\n**Camp**, saldırıyla yönetim değişikliğinin birbirini dışlamadığını düşünüyor. Yazısında en çok yeri Floridalı Cumhuriyetçi vekil Carlos **Gimenez**'e ayırıyor. Gimenez, yakın bir tehdidin ortadan kaldırıldığını söylüyor. Uzun vadeli hedefin özgür ve demokratik bir Küba olduğunu, bunun da diplomasiyle sağlanacağını savunuyor.",
+      "p": "Üç yazar da saldırıyı eleştirenlere karşı çıkıyor.\n**Elder**, basketbol takımı Golden State Warriors'ın koçu Steve **Kerr**'i eleştiriyor. Kerr, saldırı haberine çok şaşırdığını, Küba hakkında da pek bir şey bilmediğini söylemişti. Yazar, Küba'nın ABD için eskiden beri tehdit olduğunu savunuyor. Eski CIA görevlisi Rick de la Torre'nin, Küba'nın 1959'dan beri tehdit oluşturduğu yönündeki sözlerini aktarıyor. Silah şirketi Anduril'in kurucularından Palmer Luckey'nin, Küba'daki dronların ABD'ye ulaşabileceği görüşüne de yer veriyor. Bu hesabı doğrulayan bağımsız bir kaynak göstermiyor.\n**McCullough**, Miami'deki Kübalı sürgünlerin saldırıyı desteklediğini yazıyor. Saldırıyı protesto eden solcuları, Küba yönetiminin idamlarını ve baskısını görmezden gelmekle suçluyor. Miami'deki kutlamalardan bütün Kübalılar adına sonuç çıkarıyor, ama buna veri göstermiyor.\n**Camp**, saldırıyla yönetim değişikliğinin birbirini dışlamadığını düşünüyor. Yazısında en çok yeri Floridalı Cumhuriyetçi vekil Carlos **Gimenez**'e ayırıyor. Gimenez, yakın bir tehdidin ortadan kaldırıldığını, özgür ve demokratik bir Küba hedefine ise diplomasiyle ulaşılacağını söylüyor.",
       "y": [
+       [
+        "NBA koçu Steve Kerr: “Küba hakkında pek bir şey bilmiyorum”, ama Trump haksız diyor",
+        "Larry Elder",
+        "Townhall",
+        "31 Aralık",
+        "",
+        "https://townhall.com/columnists/larryelder/2026/12/31/nba-coach-steve-kerr-i-dont-know-much-about-cuba-but-trump-is-wrong-n2688976"
+       ],
        [
         "Küba'dan elinizi çekin mi? Bir de Kübalılara sorun",
         "Kevin McCullough",
@@ -634,8 +658,32 @@
    {
     "k": "Demokratlara yakın",
     "n": "Demokratlara yakın yazarlar",
-    "o": "Rubin: Küba saldırısı hukuka aykırı, Kongre harekete geçmeli.",
+    "o": "Reich: Seçim kazanıldı, ama demokrasi mücadelesi bitmedi.",
     "t": [
+     {
+      "i": "genel",
+      "h": "Seçmen Trump'ı reddetti, ama mücadele de zarar da sürüyor",
+      "b": "Demokratlar 3 Kasım 2026'daki ara seçimi büyük farkla kazandı ve Kongre'nin iki kanadında da çoğunluğu aldı. Trump'ın görev süresi ise Ocak 2029'a kadar sürüyor.",
+      "p": "İki yazar da seçim sonucunu halkın Trump'ı açıkça reddetmesi olarak okuyor, ama rahatlamak için erken olduğunu düşünüyor.\n**Reich**, eski ABD Çalışma Bakanı. Demokrasi ile diktatörlük arasındaki mücadelenin henüz kazanılmadığını yazıyor. Trump'ı Kongre'ye danışmadan savaşmakla, mahkeme kararlarını dinlememekle ve başkanlıktan kişisel kazanç sağlamakla suçluyor. Yazısında bu suçlamalar için veri vermiyor. Seçmenlerden, Kongre'yi devralan Demokratları mücadeleye zorlamalarını ve 2028'deki başkanlık seçimine şimdiden hazırlanmalarını istiyor.\n**Krugman**, Nobel ödüllü bir iktisatçı. Önümüzdeki iki yılın zor geçeceğini düşünüyor. Dış yardımların kesilmesini, deneyimli komutanların görevden alınmasını ve aşı karşıtlığıyla birlikte yayılan kızamığı Trump yönetiminin verdiği zararlara örnek gösteriyor. Trump'ın adaylarını onaylayan Cumhuriyetçi senatörleri korkaklıkla suçluyor. Kaybedilenlerin yasını tutmanın umudu kesmek anlamına gelmediğini yazıyor.",
+      "y": [
+       [
+        "Cehennem gibi bir yılın sonu",
+        "Robert Reich",
+        "Substack",
+        "31 Aralık",
+        "",
+        "https://robertreich.substack.com/p/the-end-of-a-hell-of-a-year"
+       ],
+       [
+        "Amerika'nın kaybettiklerinin yasını tutmak",
+        "Paul Krugman",
+        "Substack",
+        "28 Aralık",
+        "",
+        "https://paulkrugman.substack.com/p/grieving-what-america-has-lost"
+       ]
+      ]
+     },
      {
       "i": "savas",
       "h": "Kongre Trump'ı durdurmalı, ama azil konusunda anlaşamıyorlar",
@@ -665,38 +713,6 @@
         "28 Aralık",
         "",
         "https://paulkrugman.substack.com/p/war-as-a-form-of-self-medication"
-       ]
-      ]
-     },
-     {
-      "i": "genel",
-      "h": "Seçmen Trump'ı reddetti, ama verdiği zarar kolay silinmeyecek",
-      "b": "Demokratlar 3 Kasım 2026'daki ara seçimi büyük farkla kazandı ve Kongre'nin iki kanadında da çoğunluğu aldı. Trump'ın görev süresi ise Ocak 2029'a kadar sürüyor.",
-      "p": "**Krugman**, Nobel ödüllü bir iktisatçı. Seçim sonucunu, halkın Trump'ın siyasetini açıkça reddetmesi olarak okuyor. Yine de önümüzdeki iki yılın zor geçeceğini düşünüyor. Dış yardımların kesilmesini, orduda deneyimli komutanların görevden alınmasını ve aşı karşıtlığıyla birlikte yayılan kızamığı Trump yönetiminin verdiği zararlara örnek gösteriyor. Trump'ın adaylarını onaylayan Cumhuriyetçi senatörleri de korkaklıkla ve kendi koltuklarını düşünmekle suçluyor.\nTüketici güveninin seçimden sonra yükselip yeniden düşmesini, insanların sevinçten yasa geçmesine bağlıyor. Yas tutmanın umudu kesmek anlamına gelmediğini yazıyor.",
-      "y": [
-       [
-        "Amerika'nın kaybettiklerinin yasını tutmak",
-        "Paul Krugman",
-        "Substack",
-        "28 Aralık",
-        "",
-        "https://paulkrugman.substack.com/p/grieving-what-america-has-lost"
-       ]
-      ]
-     },
-     {
-      "i": "savas",
-      "h": "Trump Ukrayna'yı bırakıp Rusya'nın tarafını tutuyor",
-      "b": "Rusya Şubat 2022'de Ukrayna'yı işgale başladı. Ukrayna Devlet Başkanı Zelenski, ABD'nin füzeleri havada vuran savunma füzelerinin sevkiyatını durdurduğunu söyledi. ABD'nin ev sahipliğindeki G20 zirvesine Zelenski'nin katılma isteği reddedildi, Rusya Devlet Başkanı Putin ise zirveye görüntülü seslendi.",
-      "p": "**Reich**, eski ABD Çalışma Bakanı. Bu kararların Putin'in işine yaradığını savunuyor ve Trump'ı “hain” diye niteliyor. Trump'ın, Ukrayna ordusunun kullandığı uydu internetini kıstığını da öne sürüyor, ama bu iddiaya kaynak göstermiyor. NATO ülkelerinin saldırıya uğrarsa ABD'nin yardımına güvenemeyeceğinden kaygılı. Ocakta Kongre çoğunluğunu alacak Demokratlardan bu politikayı araştırıp değiştirmelerini istiyor.\n**Trump** ise Putin'in anlaşma istediğine inandığını, Zelenski'nin istediğine inanmadığını söylüyor.",
-      "y": [
-       [
-        "Trump'ın ihaneti",
-        "Robert Reich",
-        "Eurasia Review",
-        "24 Aralık",
-        "",
-        "https://www.eurasiareview.com/24122026-robert-reich-trumps-treason-oped/"
        ]
       ]
      }
