@@ -1,9 +1,25 @@
 {
- "tarih": "31 Aralık 2026",
+ "tarih": "2 Ocak 2027",
  "gr": [
   {
    "n": "Haberler",
    "t": [
+    {
+     "i": "bayrak",
+     "h": "2027'de yarışlar kısalıyor, motor kuralları da değişiyor",
+     "o": "Formula 1'de 2027 sezonunda yarışların uzunluğu yaklaşık 305 kilometreden 290 kilometreye iniyor; zaten daha kısa olan Monako yarışı aynı kalıyor. Araçlar benzinli motorla elektrik motorunu birlikte kullanıyor. Yeni kurallar benzinli motorun payını artırıyor, elektriğin payını biraz azaltıyor.",
+     "n": "Benzinli motorun payı artınca araçlar daha çok yakıt harcıyor. Kısaltma geçici: Motorsport.com'a göre 2028'de yeniden 305 kilometreye dönülecek.",
+     "k": [
+      [
+       "Motorsport.com",
+       "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/"
+      ],
+      [
+       "RaceFans",
+       "https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/"
+      ]
+     ]
+    },
     {
      "i": "para",
      "h": "FIA Başkanı, pilot maaşlarına sınır getirilmesini önerdi",
@@ -57,26 +73,6 @@
       [
        "Crash.net",
        "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and"
-      ]
-     ]
-    },
-    {
-     "i": "pilot",
-     "h": "Verstappen, Formula 1'i bırakmayı ciddi ciddi düşündüğünü anlattı",
-     "o": "Red Bull'un Hollandalı pilotu Max Verstappen, Almanca yayın yapan Motorsport-Total'e konuştu ve 2026'nın kariyerinin son yılı olabileceğini ailesine ve menajerine söylediğini anlattı. Nedeni, bu yıl değişen motor ve araç kurallarını sevmemesiydi. Sözleri 28 Aralık'ta başka yayınlarda da yer aldı.",
-     "n": "RacingNews365'e göre kurallar nisandaki arada kısmen değiştirildi, Verstappen de yazın yeni bir sözleşme imzaladı. Dört kez dünya şampiyonu olan pilot, sezonu ikinci sırada bitirdi.",
-     "k": [
-      [
-       "RacingNews365",
-       "https://racingnews365.com/max-verstappen-shares-just-how-close-he-came-to-quitting-f1-over-2026-rules"
-      ],
-      [
-       "F1inGenerale",
-       "https://f1ingenerale.com/en/formula-1-news/verstappen-retirement-2026-red-bull-decision/"
-      ],
-      [
-       "PlanetF1",
-       "https://www.planetf1.com/news/max-verstappen-f1-2026-rules-retirement"
       ]
      ]
     }

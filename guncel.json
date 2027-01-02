@@ -1,75 +1,67 @@
 {
- "tarih": "1 Ocak 2027",
- "saat": "06.45",
+ "tarih": "2 Ocak 2027",
+ "saat": "06.50",
  "gr": [
   {
    "n": "Türkiye",
    "t": [
     {
-     "i": "afet",
-     "h": "Erzurum'da tur otobüsü devrildi: 23 kişi öldü, 26 kişi yaralandı",
-     "o": "Yılbaşı tatili için Diyarbakır'dan Gürcistan'a giden tur otobüsü, 31 Aralık'ta saat 02.00-03.00 sıralarında Erzurum'un Tortum ilçesinde yoldan çıkarak uçuruma yuvarlandı. Yol karlı ve buzluydu. İçişleri Bakanı Mustafa Çiftçi, olayda bir “ihmaller zinciri” olduğunu söyledi ve kazayı incelemek için beş kişilik bir müfettiş heyeti görevlendirildi.",
-     "n": "Görgü tanıkları, yolcuların aşırı hız yüzünden şoförle tartıştığını anlattı; Çiftçi bu iddianın da araştırılacağını söyledi. Bakan, görgü tanıklarına dayanarak ölenlerin büyük bölümünün emniyet kemeri takmadığını da aktardı.",
+     "i": "diplomasi",
+     "h": "Ankara, İran savaşını durdurmak için Tahran'da görüşme planlıyordu",
+     "o": "Hürriyet'ten Hande Fırat'ın haberine göre Dışişleri Bakanı Hakan Fidan, ABD ile İran arasında görüşmelerin yeniden başlaması için Tahran'a gidecekti. İran da Türkiye'nin aralarında olduğu beş ülkenin dışişleri bakanlarıyla bir toplantı yapılacağını duyurmuştu. Ancak bu gece ABD ve İsrail İran'a yeniden saldırdı; ziyaretin yapılıp yapılmayacağı bu haber yazılırken belli değildi.",
+     "n": "Fırat, 3 Ocak'ı “en kritik tarih” olarak göstermişti. Ankara'ya göre görüşmelerin başlayabilmesi için önce iki taraf arasında güvenin yeniden kurulması gerekiyor.",
      "k": [
       [
-       "Habertürk",
-       "https://www.haberturk.com/gundem/son-dakika-erzurum-da-kaza-23-kisi-hayatini-kaybetti-3939091"
+       "Hürriyet",
+       "https://www.hurriyet.com.tr/dunya/live-abd-irana-yeniden-saldirabilir-turkiyeden-savasi-durdurma-atagi-43434749"
       ],
       [
-       "Haberler.com",
-       "https://www.haberler.com/guncel/bakan-ciftci-23-kisinin-oldugu-otobus-kazasinda-20579424-haberi/"
-      ],
-      [
-       "ANKA",
-       "https://ankahaber.net/haber/erzurum-daki-otobus-kazasi-icisleri-bakani-ciftci-kazanin-sebeplerinden-birisi-asiri-hizdan-kaynaklandigi-yonunde-651d7154"
-      ],
-      [
-       "A Haber",
-       "https://www.ahaber.com.tr/gundem/canli/erzurum-artvin-yolunda-yolcu-otobusu-sarampole-devrildi-olu-ve-yaralilar-var"
+       "Milli Nizam",
+       "https://www.millinizam.com/gundem/aksam-ozeti-1-ocak-2027/54385/"
       ]
      ]
     },
     {
-     "i": "savas",
-     "h": "Bakanlık, S-400'lerin hangi ülkeye verildiğini açıklamayacak",
-     "o": "Millî Savunma Bakanlığı (MSB), Türkiye'den ayrılan Rus yapımı S-400 hava savunma sistemlerinin hangi ülkeye devredildiğini güvenlik nedeniyle şimdilik açıklamayacağını dün duyurdu. Bakanlık, ABD'nin gerekli hukuki ve idari işlemleri bir an önce tamamlamasını ve “somut adımlar atmasını” beklediğini de söyledi.",
-     "n": "ABD, S-400'ler yüzünden Türkiye'yi F-35 savaş uçağı programından çıkarmış ve yaptırım uygulamıştı. MSB'ye göre öncelikli hedefler programa geri dönmek, uçakları almak ve Türk savunma sanayisinin üretime yeniden katılması.",
+     "i": "dunya",
+     "h": "Galata Köprüsü'nde Gazze için büyük yürüyüş yapıldı",
+     "o": "İstanbul'da dün, yılın ilk gününde, Galata Köprüsü'nde Filistin'e destek yürüyüşü düzenlendi. Yürüyüşü Türkiye Gençlik Vakfı (TÜGVA) organize etti. Katılım için kaynaklar farklı sayılar veriyor: Yeni Ankara yaklaşık 670 bin kişi, Milli Nizam ise “on binlerce” kişi diye yazdı.",
+     "n": "Ateşkese rağmen İsrail'in Gazze'ye saldırıları yılın ilk gününde de sürdü ve ölenler oldu. Türkiye Dışişleri Bakanlığı bu saldırıları kınadı.",
      "k": [
       [
-       "Euronews Türkçe",
-       "https://tr.euronews.com/2026/12/31/msbden-s-400-aciklamasi-hani-ulkeye-devredildigi-aciklanmayacak-abdden-somut-adim-bekliyor"
-      ],
-      [
-       "Sabah",
-       "https://www.sabah.com.tr/gundem/2026/12/31/son-dakika-s-400ler-hangi-ulkeye-gonderildi-msbden-f-35-tedarigi-aciklamasi"
-      ],
-      [
        "Yeni Ankara",
-       "https://www.yeniankara.com.tr/gundem/msb-s-400lerin-gonderildigi-ulkeyi-aciklamayacak-195820"
+       "https://www.yeniankara.com.tr/guncel/1-ocak-2027de-neler-oldu-gazze-yuruyusu-yeni-asgari-ucret-ve-gunun-ozeti-195947"
+      ],
+      [
+       "Milli Nizam",
+       "https://www.millinizam.com/gundem/aksam-ozeti-1-ocak-2027/54385/"
+      ],
+      [
+       "TGRT Haber",
+       "https://www.tgrthaber.com/gundem/israil-gazzeye-yilin-ilk-gununde-yine-olum-yagdirdi-turkiyeden-tepki-geldi-disisleri-3380624"
       ]
      ]
     },
     {
      "i": "para",
-     "h": "Bankadaki paranın devlet güvencesi 2027'de 1,6 milyon liraya çıktı",
-     "o": "Tasarruf Mevduatı Sigorta Fonu (TMSF), bankalardaki mevduat ve katılım fonları için sigorta üst sınırını 1 milyon 600 bin liraya yükseltti. Karar Resmî Gazete'de yayımlandı. Artış yüzde 33,3 oldu.",
-     "n": "TMSF, bankalardaki birikimi sigortalayan devlet kurumu. Bu sınır, bir banka batarsa paranın ne kadarının güvence altında olduğunu gösteriyor.",
+     "h": "Köprü ve otoyol geçiş ücretleri zamlandı",
+     "o": "Köprü ve otoyolların 2027 ücret tarifesi dün yürürlüğe girdi. Milli Nizam'ın haberine göre İstanbul'da Boğaz köprülerinden geçiş ücreti 75 lira oldu. Ücret, araç türüne ve kullanılan yola göre değişiyor.",
+     "n": "Yeni yılla birlikte başka ödemeler de değişti. Yeni Ankara'ya göre sabit damga vergisi tutarları yüzde 27,83 arttı, net asgari ücret ise 36.521 lira oldu.",
      "k": [
       [
-       "T24",
-       "https://t24.com.tr/ekonomi/resm-gazetede-yayimlandi-bankalardaki-mevduat-sigortasi-limiti-guncellendi,1364818"
+       "Euronews Türkçe",
+       "https://tr.euronews.com/2027/01/01/otoyol-ve-kopru-gecis-ucretlerine-zam-yeni-tarifeler-yururluge-girdi"
       ],
       [
-       "Cumhuriyet",
-       "https://www.cumhuriyet.com.tr/ekonomi/tmsf-nin-mevduat-sigortasi-limitini-yukseltme-karari-resmi-gazete-de-2565904"
+       "Karar",
+       "https://www.karar.com/ekonomi-haberleri/kopru-ve-otoyollara-yeni-yil-zammi-iste-2027-yili-gecis-ucretleri-2093955"
       ],
       [
-       "Son Dakika",
-       "https://www.sondakika.com/guncel/haber-mevduat-ve-katilim-fonlarinda-sigorta-ust-limiti-1-20536911/"
+       "Milli Nizam",
+       "https://www.millinizam.com/gundem/aksam-ozeti-1-ocak-2027/54385/"
       ],
       [
-       "Gazete Kritik",
-       "https://www.gazetekritik.com/ekonomi/tmsf-karari-resm-gazetede-yayimlandi-mevduat-sigortasi-ust-limiti-yuzde-333-artti/417757"
+       "Yeni Ankara",
+       "https://www.yeniankara.com.tr/guncel/1-ocak-2027de-neler-oldu-gazze-yuruyusu-yeni-asgari-ucret-ve-gunun-ozeti-195947"
       ]
      ]
     }
@@ -80,61 +72,61 @@
    "t": [
     {
      "i": "savas",
-     "h": "Trump, İran'a yeniden saldırı konusunda “karar vermedik” dedi",
-     "o": "ABD Başkanı Donald Trump, İran'a yönelik büyük saldırıları yeniden başlatıp başlatmayacağına henüz karar vermediğini dün ABD'li haber sitesi Axios'a söyledi. Trump, çarşamba günü ulusal güvenlik ekibiyle bu seçeneği görüşmüştü. İran Dışişleri Bakanı Abbas Arakçi ise ülkesinin silahlı kuvvetlerinin karşılık vermeye hazır olduğunu yazdı.",
-     "n": "ABD ile İran arasındaki savaş Şubat 2026'da başlamıştı; büyük çaplı çatışmalar şu an durmuş olsa da ABD'nin deniz ablukası sürüyor. Axios'a konuşan ABD'li yetkililer, Trump'ın önümüzdeki günlerde yeni bir askerî harekâtı değerlendirdiğini söylüyor.",
+     "h": "ABD ve İsrail İran'a yeniden saldırdı, İran füzelerle karşılık verdi",
+     "o": "ABD ve İsrail bu gece Türkiye saatiyle 02.00 sularında İran'a yeni saldırılar başlattı; Tahran, Meşhed, Bender Abbas ve Tebriz'de patlamalar duyuldu. İran, İsrail'e füze attı, ABD hedeflerine de saldırdığını açıkladı. İran basını farklı kentlerde ölümler bildirdi; devlet medyasına göre yalnızca Bender Abbas'ta dört kişi öldü, ancak kesin bir toplam yok.",
+     "n": "Aylardır durgun olan savaş böylece yeniden büyüdü. ABD Başkanı Donald Trump, New York Times'a İran'ın dinî lideri Mücteba Hamaney'in de bulunduğu sanılan bir toplantının vurulduğunu söyledi; Hamaney'in durumu doğrulanmadı. Suudi Arabistan, İran'dan atılan beş füzeyi düşürdüğünü açıkladı.",
      "k": [
       [
-       "Axios",
-       "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+       "ABC News (Avustralya)",
+       "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
       ],
       [
-       "CNN",
-       "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike"
+       "Hürriyet",
+       "https://www.hurriyet.com.tr/dunya/live-abd-irana-yeniden-saldirabilir-turkiyeden-savasi-durdurma-atagi-43434749"
       ],
       [
-       "The Defense Post",
-       "https://thedefensepost.com/2026/12/31/trump-aides-iran-strikes/"
+       "Horseed Media",
+       "https://horseedmedia.net/en/us-israel-new-strikes-iran/430062/"
       ]
      ]
     },
     {
      "i": "diplomasi",
-     "h": "Rusya ve Ukrayna esir takas etti, ateşkes ihlali suçlamaları sürüyor",
-     "o": "Özgür Avrupa Radyosu'na (RFE/RL) göre Rusya ve Ukrayna, 30 ve 31 Aralık'ta karşılıklı 700'er savaş esirini serbest bıraktı. Yılbaşı ateşkesi sürerken iki taraf birbirini yüzlerce, hatta binlerce ihlalle suçladı. Ukrayna ordusu, ateşkes başladığından beri saldırılarda üç kişinin öldüğünü açıkladı; iddialar bağımsız olarak doğrulanamadı.",
-     "n": "ABD'nin Avrupa'daki askerî komutanlığı, uzun menzilli saldırı bildirilmediğini ve ateşkesin yürürlükte olduğunu söyledi. Ateşkes Türkiye saatiyle bu gece 00.01'de bitiyor; sıradaki 6-7 Ocak'ta.",
+     "h": "ABD istihbaratı, Küba için “yakın tehdit” değerlendirmesi yapmamış",
+     "o": "ABD, 28 Aralık'ta Küba'nın başkenti Havana'da bir askerî tersaneyi vurmuş, Başkan Donald Trump oradaki füze ve insansız hava aracı (İHA) programının ülkesine doğrudan tehdit oluşturduğunu söylemişti. Dün çıkan haberlere göre istihbarat kurumları Kongre'ye bu programı anlattı, ama saldırıdan önce yakın bir tehdit tespiti yapmamıştı. Küba, İHA'larının yalnızca savunma amaçlı olduğunu söylüyor.",
+     "n": "Haberde bu saldırı, 1961'deki Domuzlar Körfezi çıkarmasından beri ABD'nin Küba'ya karşı bilinen en büyük askerî eylemi olarak tanımlanıyor. Küba, ABD ile kalan diplomatik ilişkilerini de kesti.",
      "k": [
       [
-       "RFE/RL",
-       "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+       "KSAT",
+       "https://www.ksat.com/news/politics/2027/01/01/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike/"
       ],
       [
-       "ABC News (Avustralya)",
-       "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+       "PBS",
+       "https://pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes"
       ],
       [
-       "Arab News",
-       "https://www.arabnews.com/world/russia-ukraine-new-year-truce-appears-to-hold-3018462"
+       "SBS",
+       "https://news.sbs.co.kr/english/article.do?news_id=N1008919907"
       ]
      ]
     },
     {
-     "i": "ticaret",
-     "h": "ABD, Çin otomobillerini en az 15 yıl yasaklayan yasayı onayladı",
-     "o": "ABD Başkanı Donald Trump, Çin bağlantılı araçların ülkeye sokulmasını, üretilmesini ve satılmasını yasaklayan yasayı çarşamba günü imzaladı. Yasak Rusya, İran ve Kuzey Kore bağlantılı araçları, ayrıca bazı otomobil yazılım ve parçalarını da kapsıyor. Çin Dışişleri Bakanlığı Sözcüsü Guo Jiakun, ABD'yi ticareti siyasileştirmeyi bırakmaya çağırdı.",
-     "n": "Yasa, ABD'li üreticileri ucuz elektrikli araçlarıyla hızla büyüyen Çin otomotiv sektörüne karşı koruyor. Çin, 2026'nın ilk 11 ayında 10 milyondan fazla araç ihraç etti.",
+     "i": "teknoloji",
+     "h": "Yapay zekâlı siber saldırılar: ABD'de beş eyalette acil durum",
+     "o": "ABD'de Virginia, yapay zekâ kullanılan siber saldırılar nedeniyle acil durum ilan eden beşinci eyalet oldu. CBS News'a göre saldırılar yüzünden birçok eyalet aralık ayında işsizlik ödemelerini durdurdu. Kanada'da da saldırı korkusuyla bankalardan nakit çekenler arttı.",
+     "n": "Siber güvenlik şirketi CrowdStrike, yapay zekâ destekli saldırıların temmuzda 5 iken kasımda 457'ye çıktığını söylüyor. Uzmanlara göre yapay zekâ, saldırganların kurumların tepki verebileceğinden daha hızlı davranmasını sağlıyor.",
      "k": [
       [
-       "ABC News",
-       "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+       "CBS News",
+       "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/"
       ],
       [
-       "Nikkei Asia",
-       "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years"
+       "Jerusalem Post",
+       "https://www.jpost.com/international/article-920032"
       ],
       [
-       "Gulf News",
-       "https://gulfnews.com/business/trump-signs-15-year-ban-on-chinese-cars-in-us-sparks-backlash-from-beijing-1.500801762"
+       "SBS",
+       "https://news.sbs.co.kr/english/article.do?news_id=N1008919907"
       ]
      ]
     }
